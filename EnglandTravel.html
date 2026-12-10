@@ -1,0 +1,2227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2027/4/9–4/15 London 與 England 七日紀行：逐日時間表、動線圖、預算、訂位與逐段交通。">
+<meta name="theme-color" content="#3e2723">
+<title>泰晤士河畔與古典石砌之間 — 2027 London (倫敦) 與 England (英格蘭) 七日紀行</title>
+<style>
+  :root {
+    --bg-page: #fdfdfc;
+    --bg-card: #ffffff;
+    --bg-accent: #faf6f0;
+    --bg-note: #f7f4ee;
+    --ink-main: #14110f;
+    --ink-sub: #332d28;
+    --ink-muted: #574f48;
+    --maple-red: #8c2f20;
+    --maple-gold: #9a6516;
+    --pine-green: #263d30;
+    --indigo-accent: #1d2d3d;
+    --border-soft: #d6cbb9;
+    --shadow-card: 0 8px 24px rgba(20, 17, 15, 0.08);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 18px;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink-main);
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    line-height: 1.9;
+    font-size: 1.05rem;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(145deg, #2b3a34 0%, #3e2723 58%, #6d2e23 100%);
+    color: #fbf8f3;
+    padding: 4rem 1rem 3.4rem;
+    text-align: center;
+    position: relative;
+    border-bottom: 4px solid var(--maple-gold);
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.4rem 1.15rem;
+    border: 1px solid rgba(251, 248, 243, 0.35);
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+    color: #ebd9be;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 4.4vw, 3.2rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.18rem;
+    color: #e6dccb;
+    letter-spacing: 0.05em;
+    max-width: 1120px;
+    margin: 0 auto 1.75rem;
+    line-height: 1.75;
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.25rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.98rem;
+    color: #f4eee7; 
+  }
+
+  .hero-meta span {
+    background: rgba(255, 255, 255, 0.09);
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+  }
+
+  /* Sticky Navigation Wrapper */
+  .sticky-nav-group {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-soft);
+    box-shadow: 0 2px 10px rgba(44, 40, 37, 0.04);
+  }
+
+  .day-nav {
+    padding: 0.55rem 0.75rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .day-nav + .day-nav {
+    border-top: 1px solid rgba(228, 220, 208, 0.65);
+    padding-top: 0.45rem;
+    padding-bottom: 0.55rem;
+  }
+
+  .day-nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--ink-sub);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.35rem 0.85rem;
+    margin: 0 0.15rem;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .day-nav a:hover {
+    background: var(--maple-red);
+    color: #fff;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1280px;
+    width: 96%;
+    margin: 0 auto;
+    padding: 2rem 0.75rem 4.5rem;
+  }
+
+  /* Intro & Cultural Preface */
+  .preface-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-left: 5px solid var(--maple-red);
+    border-radius: 12px;
+    padding: 1.75rem 1.85rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 6.5rem;
+  }
+
+  .preface-box h2 {
+    font-size: 1.55rem;
+    color: var(--maple-red);
+    margin-bottom: 0.95rem;
+    letter-spacing: 0.04em;
+  }
+
+  .preface-box h3 {
+    font-size: 1.22rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .preface-box p,
+  .preface-box ol li {
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+
+  .poem-card {
+    background: var(--bg-accent);
+    border-radius: 10px;
+    padding: 1.25rem 1.45rem;
+    margin: 1.2rem 0;
+    border: 1px solid #f4efe7;
+  }
+
+  .poem-card .poem-title {
+    font-weight: 700;
+    color: var(--pine-green);
+    font-size: 1.12rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .poem-card .poem-verse {
+    font-size: 1.18rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-main);
+    line-height: 1.9;
+  }
+
+  .poem-card .poem-note {
+    margin-top: 0.7rem;
+    font-size: 1.02rem;
+    color: var(--ink-sub);
+    line-height: 1.78;
+  }
+
+  /* Keyword Pills Grid */
+  .lexicon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin: 1.35rem 0 2.25rem;
+  }
+
+  .lexicon-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+  }
+
+  .lexicon-item h3 {
+    font-size: 1.2rem;
+    color: var(--maple-red);
+    margin-bottom: 0.3rem;
+  }
+
+  .lexicon-item .ruby-sub {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .lexicon-item p {
+    font-size: 1.02rem;
+    color: var(--ink-sub);
+    line-height: 1.75;
+  }
+
+  .lexicon-item p + p {
+    margin-top: 0.55rem;
+  }
+
+  /* Map Block */
+  .map-panel {
+    background: #ffffff;
+    border-radius: 12px;
+    scroll-margin-top: 6.5rem;
+  }
+
+  .map-panel-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .map-panel-header h3 {
+    color: var(--pine-green);
+    font-size: 1.24rem;
+    margin-bottom: 0;
+  }
+
+  .map-panel-meta {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+  }
+
+  .map-figure {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    margin: 0.9rem 0 1.1rem;
+    text-align: center;
+  }
+
+  .map-figure img {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 0;
+  }
+
+  .map-figure figcaption {
+    margin-top: 0.65rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.94rem;
+    color: var(--ink-sub);
+    line-height: 1.65;
+  }
+
+  .map-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 0.9rem;
+    margin-top: 0.75rem;
+  }
+
+  .map-summary-card {
+    background: #ffffff;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    padding: 0.95rem 1.1rem;
+    font-size: 0.98rem;
+    line-height: 1.72;
+    color: var(--ink-sub);
+  }
+
+  .map-summary-card strong {
+    color: var(--indigo-accent);
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 1.04rem;
+  }
+
+  /* Day Sections */
+  .day-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 1.85rem 1.9rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 6.5rem;
+  }
+
+  .day-header {
+    border-bottom: 2px solid var(--bg-accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .day-tag {
+    display: inline-block;
+    background: var(--maple-red);
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.85rem;
+    border-radius: 5px;
+    margin-bottom: 0.55rem;
+  }
+
+  .day-header h2 {
+    font-size: 1.75rem;
+    color: var(--ink-main);
+    line-height: 1.42;
+    margin-bottom: 0.4rem;
+  }
+
+  .day-route {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    color: var(--pine-green);
+    font-weight: 600;
+    line-height: 1.65;
+  }
+
+  .narrative {
+    color: #0f0d0b;
+  }
+  .narrative p,
+  .narrative > ul,
+  .narrative > h2,
+  .narrative > h3 {
+    margin-bottom: 1.1rem;
+    text-align: left;
+    font-size: 1.06rem;
+    color: #0f0d0b;
+  }
+  .narrative h2 {
+    font-size: 1.38rem;
+    color: var(--pine-green);
+    margin-top: 0.4rem;
+    margin-bottom: 0.65rem;
+  }
+  .narrative h3 {
+    font-size: 1.18rem;
+    color: var(--indigo-accent);
+    margin-top: 1.15rem;
+    margin-bottom: 0.45rem;
+  }
+  .narrative ul {
+    padding-left: 1.35rem;
+  }
+  .narrative li {
+    margin-bottom: 0.45rem;
+    line-height: 1.8;
+  }
+
+  /* Timetable & Cultural Sidebars */
+  .cultural-note {
+    background: var(--bg-note);
+    border-left: 4px solid var(--pine-green);
+    border-radius: 0 10px 10px 0;
+    padding: 1.2rem 1.35rem;
+    margin: 1.35rem 0;
+    color: #14110f;
+  }
+
+  .cultural-note h4 {
+    color: var(--pine-green);
+    font-size: 1.16rem;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .cultural-note p, .cultural-note li {
+    font-size: 1.03rem;
+    color: #14110f;
+    line-height: 1.8;
+  }
+
+  .cultural-note ul {
+    padding-left: 1.25rem;
+    margin-top: 0.4rem;
+  }
+
+  .cultural-note li {
+    margin-bottom: 0.4rem;
+  }
+
+  .cultural-note-footer {
+    margin-top: 0.75rem;
+  }
+
+  /* Stay & Practical Info Box */
+  .stay-box {
+    margin-top: 1.5rem;
+    background: linear-gradient(to right, #f4f1ed, #faf7f2);
+    border: 1px solid #f2ede5;
+    border-radius: 10px;
+    padding: 1.2rem 1.35rem;
+  }
+
+  .stay-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px dashed #cfc2ae;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .stay-title {
+    font-weight: 700;
+    color: var(--indigo-accent);
+    font-size: 1.2rem;
+  }
+
+  .stay-tag {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem;
+    color: var(--maple-gold);
+    font-weight: 700;
+  }
+
+  .stay-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.6rem 1.1rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.98rem;
+    color: var(--ink-sub);
+    line-height: 1.7;
+  }
+
+  .stay-details div strong {
+    color: var(--ink-main);
+  }
+
+  .schedule-strip {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e6dccd;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.96rem;
+    color: var(--pine-green);
+    font-weight: 600;
+    line-height: 1.65;
+  }
+
+  /* Reference Table */
+  .ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.85rem 0 1.2rem;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .ref-table th, .ref-table td {
+    border: 1px solid var(--border-soft);
+    padding: 0.7rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .ref-table th {
+    background: var(--bg-accent);
+    color: var(--ink-main);
+    font-weight: 700;
+    font-size: 1.04rem;
+  }
+
+  .ext-link {
+    color: var(--maple-red);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--maple-red);
+  }
+
+  .ext-link:hover {
+    border-bottom-style: solid;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2.25rem 0.75rem 3.25rem;
+    color: var(--ink-muted);
+    font-size: 0.98rem;
+    border-top: 1px solid var(--border-soft);
+  }
+
+  @media (max-width: 640px) {
+    html {
+      font-size: 17px;
+    }
+    .container {
+      width: 99%;
+      padding: 1.5rem 0.4rem 3.5rem;
+    }
+    .day-section, .preface-box {
+      padding: 1.25rem 0.95rem;
+    }
+    .hero {
+      padding: 3rem 0.75rem 2.5rem;
+    }
+  }
+  a:focus-visible { outline: 2px solid var(--maple-red); outline-offset: 2px; border-radius: 4px; }
+
+  .map-legend {
+    display: flex; flex-wrap: wrap; gap: 0.45rem 1.1rem;
+    margin: 0.2rem 0 0.85rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem; color: var(--ink-sub);
+  }
+  .map-legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .lg-line { display: inline-block; width: 24px; height: 4px; border-radius: 2px; }
+  .lg-dash { height: 0; background: none; border-top: 3px dashed var(--ink-muted); border-radius: 0; }
+  .lg-solid { background: var(--ink-muted); }
+
+  .map-scroll {
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--border-soft); border-radius: 10px; background: #fdfbf7;
+  }
+  .map-svg { display: block; width: 100%; height: auto; }
+  .map-svg text {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    paint-order: stroke; stroke: #fdfbf7; stroke-width: 4px; stroke-linejoin: round;
+  }
+  .map-svg text.num { fill: #fff; stroke: none; text-anchor: middle; dominant-baseline: central; font-weight: 700; }
+  .map-figure figcaption { text-align: left; }
+
+  @media (max-width: 760px) {
+    .map-svg { min-width: 720px; }
+  }
+  @media (max-width: 640px) {
+    .ref-table { font-size: 0.92rem; }
+    .ref-table th, .ref-table td { padding: 0.5rem 0.55rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  @media print {
+    .sticky-nav-group { display: none; }
+    body { background: #fff; }
+    .hero { padding: 1.5rem 1rem; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .day-section, .preface-box { box-shadow: none; }
+    .cultural-note, .map-figure, .map-summary-card, .stay-box, .ref-table tr { break-inside: avoid; }
+    .map-scroll { overflow: visible; border: none; }
+    .map-svg { min-width: 0; }
+    .ext-link { border-bottom: none; }
+  }
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-badge">2027 Spring Travelogue · London (倫敦) &amp; England (英格蘭)</div>
+  <h1>泰晤士河畔與古典石砌之間</h1>
+  <div class="hero-meta">
+    <span>📅 2027.04.09 (五) – 04.15 (四)</span>
+    <span>🏨 H10 London Waterloo (6 晚)</span>
+    <span>💷 規劃幣別：GBP (£) · 2026/12 校訂版</span>
+    <span>🇬🇷 Athens (雅典) 進 · 🇬🇧 London (倫敦) 出</span>
+  </div>
+</header>
+
+<div class="sticky-nav-group">
+  <nav class="day-nav" aria-label="每日行程導覽">
+    <a href="#preface">序章・四月英倫</a>
+    <a href="#trip-map">七日動線地圖</a>
+    <a href="#day1">Day 1 4/9 抵達 West End (西區)</a>
+    <a href="#day2">Day 2 4/10 西敏寺＋國會＋皇宮</a>
+    <a href="#day3">Day 3 4/11 大英博物館</a>
+    <a href="#day4">Day 4 4/12 溫莎＋伊頓公學</a>
+    <a href="#day5">Day 5 4/13 巨石陣＋巴斯</a>
+    <a href="#day6">Day 6 4/14 倫敦塔＋塔橋＋聖保羅</a>
+    <a href="#day7">Day 7 4/15 返美</a>
+  </nav>
+
+  <nav class="day-nav appendix-nav" aria-label="附錄導覽">
+    <a href="#appendix1">附錄一 七日預算</a>
+    <a href="#appendix2">附錄二 購票與訂位</a>
+    <a href="#appendix3">附錄三 交通指南</a>
+    <a href="#appendix4">附錄四 餐廳超市</a>
+    <a href="#appendix5">附錄五 英國入境</a>
+  </nav>
+</div>
+
+<main class="container">
+
+  <!-- Preface -->
+  <section id="preface" class="preface-box">
+    <h2>序章：四月英倫</h2>
+    <div class="lexicon-grid">
+      <div class="lexicon-item">
+        <h3>住宿基地</h3>
+        <span class="ruby-sub">H10 London Waterloo</span>
+        <p>4/9 入住、4/15 退房（共 6 晚）。<br>
+          地址：284–302 Waterloo Road, London SE1 8RQ<br>
+          電話：+44 20 7928 4062<br>
+          Hotel Official Site：<a class="ext-link" href="https://www.h10hotels.com/en/london-hotels/h10-london-waterloo" target="_blank" rel="noopener">官方網站 ↗</a></p>
+        <p>步行至 Lambeth North (蘭貝斯北站) 約 7–10 分鐘、Waterloo (滑鐵盧站) 約 10–15 分鐘、Southwark (南華克站) 約 10–12 分鐘。</p>
+      </div>
+      <div class="lexicon-item">
+        <h3>航班</h3>
+        <span class="ruby-sub">All Times Local</span>
+        <p>
+          <strong>4/9 (五)：</strong>ATH 13:30 → LHR 15:30<br>
+          <strong>4/15 (四)：</strong>LHR 13:00 → SFO 16:05
+        </p>
+        <p>Heathrow (LHR, 希斯洛機場) 官方網站：<a class="ext-link" href="https://www.heathrow.com/departures/checking-in" target="_blank" rel="noopener">報到時間建議 ↗</a></p>
+      </div>
+    </div>
+
+    <div id="trip-map" class="map-panel">
+      <div class="map-panel-header">
+        <h3>七日動線地圖</h3>
+        <span class="map-panel-meta">依地標實際座標簡化繪製．上為北．路線為示意，現場以導航為準</span>
+      </div>
+      <div class="map-legend"><span><i class="lg-line" style="background:#8c2f20"></i>4/9 (五) West End (西區)</span><span><i class="lg-line" style="background:#9a6516"></i>4/10 (六) 西敏寺國會皇宮</span><span><i class="lg-line" style="background:#1d2d3d"></i>4/11 (日) 博物館</span><span><i class="lg-line" style="background:#6b4a7d"></i>4/12 (一) 溫莎＋伊頓</span><span><i class="lg-line" style="background:#0f7c8a"></i>4/13 (二) 巨石陣＋巴斯</span><span><i class="lg-line" style="background:#263d30"></i>4/14 (三) 倫敦塔、南岸與聖保羅大教堂</span><span><i class="lg-line" style="background:#574f48"></i>4/9 抵達・4/15 返程</span><span><i class="lg-line lg-dash"></i>虛線＝地鐵／火車／團車</span><span><i class="lg-line lg-solid"></i>實線＝步行</span></div>
+
+      <figure class="map-figure">
+        <div class="map-scroll"><svg class="map-svg" viewBox="0 0 1000 700" role="img" aria-label="倫敦市區七日動線示意圖" xmlns="http://www.w3.org/2000/svg"><title>圖 A｜London (倫敦) 市區動線</title><defs><marker id="a-d9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8c2f20"/></marker><marker id="a-d10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2d3d"/></marker><marker id="a-d11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#263d30"/></marker><marker id="a-d12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b4a7d"/></marker><marker id="a-d13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f7c8a"/></marker><marker id="a-d14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a6516"/></marker><marker id="a-d15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#574f48"/></marker></defs><rect width="1000" height="700" fill="#fdfbf7" rx="10"/><ellipse cx="220" cy="353" rx="62" ry="20" fill="#e7f0df"/><ellipse cx="120" cy="327" rx="46" ry="24" fill="#e7f0df"/><path d="M-150,673 C-115,668 -10,658 62,646 C134,634 236,628 280,601 C324,574 316,519 324,484 C332,449 326,420 331,389 C336,359 345,321 353,300 C361,279 354,273 380,263 C406,253 479,243 510,240 C541,238 548,243 565,247 C582,250 592,257 610,261 C628,265 642,264 673,272 C704,281 758,297 796,312 C834,328 864,349 900,365 C936,381 992,401 1010,409" fill="none" stroke="#c3d6dd" stroke-width="20" stroke-linecap="round"/><text class="lbl" x="872" y="392" fill="#5d8a97" text-anchor="middle" font-size="14" font-weight="400" font-style="italic">River Thames (泰晤士河)</text><rect x="186" y="208" width="152" height="56" rx="12" fill="#8c2f20" fill-opacity="0.07" stroke="#8c2f20" stroke-width="1.6" stroke-dasharray="5 4"/><path d="M0,528 C150,540 320,486 446,429" fill="none" stroke="#574f48" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7" marker-end="url(#a-d15)"/><path d="M458,421 L330,290 L300,262" fill="none" stroke="#8c2f20" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7" marker-end="url(#a-d9)"/><path d="M458,421 L280,90" fill="none" stroke="#1d2d3d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7"/><path d="M791,271 L796,312 L640,312 L566,179 L578,271" fill="none" stroke="#263d30" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" marker-end="url(#a-d11)"/><path d="M458,421 L418,351" fill="none" stroke="#6b4a7d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/><path d="M418,351 C400,430 372,560 336,664" fill="none" stroke="#6b4a7d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7" marker-end="url(#a-d12)"/><path d="M458,421 L62,561" fill="none" stroke="#0f7c8a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7"/><path d="M62,561 L8,612" fill="none" stroke="#0f7c8a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" marker-end="url(#a-d13)"/><path d="M458,421 L277,410" fill="none" stroke="#9a6516" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7"/><path d="M277,410 L304,389 L131,378" fill="none" stroke="#9a6516" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/><path d="M131,378 L168,268" fill="none" stroke="#9a6516" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7"/><path d="M168,268 L282,248" fill="none" stroke="#9a6516" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/><rect x="445" y="408" width="26" height="26" rx="5" fill="#4a3f36" stroke="#fff" stroke-width="2"/><text class="num" x="458" y="421" font-size="16">⌂</text><text class="lbl" x="478" y="427" fill="#14110f" text-anchor="start" font-size="16" font-weight="700">H10 London Waterloo</text><circle cx="418" cy="351" r="11" fill="#6b4a7d" stroke="#fff" stroke-width="2"/><text class="num" x="418" y="351" font-size="14">W</text><text class="lbl" x="530" y="355" fill="#6b4a7d" text-anchor="end" font-size="14" font-weight="400">Waterloo Station</text><text class="lbl" x="246" y="196" fill="#8c2f20" text-anchor="start" font-size="14" font-weight="700">West End (西區)・詳見圖 B</text><circle cx="280" cy="90" r="12.5" fill="#1d2d3d" stroke="#fff" stroke-width="2"/><text class="num" x="280" y="90" font-size="14">1</text><text class="lbl" x="300" y="95" fill="#1d2d3d" text-anchor="start" font-size="15" font-weight="400">British Museum (大英博物館)</text><circle cx="791" cy="271" r="12.5" fill="#263d30" stroke="#fff" stroke-width="2"/><text class="num" x="791" y="271" font-size="14">1</text><text class="lbl" x="791" y="250" fill="#263d30" text-anchor="middle" font-size="15" font-weight="700">Tower of London (倫敦塔)</text><circle cx="796" cy="312" r="12.5" fill="#263d30" stroke="#fff" stroke-width="2"/><text class="num" x="796" y="312" font-size="14">2</text><text class="lbl" x="816" y="316" fill="#263d30" text-anchor="start" font-size="15" font-weight="700">Tower Bridge (塔橋)</text><circle cx="640" cy="312" r="12.5" fill="#263d30" stroke="#fff" stroke-width="2"/><text class="num" x="640" y="312" font-size="14">3</text><text class="lbl" x="700" y="344" fill="#263d30" text-anchor="middle" font-size="15" font-weight="700">Borough Market (波羅市集)</text><circle cx="566" cy="179" r="12.5" fill="#263d30" stroke="#fff" stroke-width="2"/><text class="num" x="566" y="179" font-size="14">4</text><text class="lbl" x="566" y="157" fill="#263d30" text-anchor="middle" font-size="15" font-weight="700">St Paul's Cathedral (聖保羅)</text><circle cx="578" cy="271" r="12.5" fill="#263d30" stroke="#fff" stroke-width="2"/><text class="num" x="578" y="271" font-size="14">5</text><text class="lbl" x="515" y="300" fill="#263d30" text-anchor="middle" font-size="15" font-weight="700">Shakespeare's Globe (環球劇場)</text><circle cx="277" cy="410" r="12.5" fill="#9a6516" stroke="#fff" stroke-width="2"/><text class="num" x="277" y="410" font-size="14">1</text><text class="lbl" x="275" y="444" fill="#9a6516" text-anchor="middle" font-size="15" font-weight="400">Westminster Abbey (西敏寺)</text><circle cx="304" cy="389" r="12.5" fill="#9a6516" stroke="#fff" stroke-width="2"/><text class="num" x="304" y="389" font-size="14">2</text><text class="lbl" x="324" y="392" fill="#9a6516" text-anchor="start" font-size="15" font-weight="400">Big Ben (大笨鐘)</text><circle cx="131" cy="378" r="12.5" fill="#9a6516" stroke="#fff" stroke-width="2"/><text class="num" x="131" y="378" font-size="14">3</text><text class="lbl" x="14" y="356" fill="#9a6516" text-anchor="start" font-size="15" font-weight="400">Buckingham Palace (白金漢宮)</text><circle cx="168" cy="268" r="12.5" fill="#9a6516" stroke="#fff" stroke-width="2"/><text class="num" x="168" y="268" font-size="14">4</text><text class="lbl" x="150" y="273" fill="#9a6516" text-anchor="end" font-size="15" font-weight="400">Fortnum &amp; Mason</text><circle cx="282" cy="248" r="11.5" fill="#9a6516" stroke="#fff" stroke-width="2"/><text class="num" x="282" y="248" font-size="13">5</text><text class="lbl" x="260" y="233" fill="#9a6516" text-anchor="start" font-size="14" font-weight="700">Côte St Martin's Lane</text><circle cx="62" cy="561" r="11" fill="#0f7c8a" stroke="#fff" stroke-width="2"/><text class="num" x="62" y="561" font-size="14">C</text><text class="lbl" x="82" y="571" fill="#0f7c8a" text-anchor="start" font-size="15" font-weight="400">Victoria Coach Station</text><text class="lbl" x="82" y="589" fill="#0f7c8a" text-anchor="start" font-size="13" font-weight="400">4/13 08:00 登車</text><text class="lbl" x="10" y="642" fill="#0f7c8a" text-anchor="start" font-size="14" font-weight="700">團車 → Stonehenge＋Bath</text><text class="lbl" x="342" y="684" fill="#6b4a7d" text-anchor="middle" font-size="14" font-weight="700">火車 → Windsor &amp; Eton Riverside（約 56 分）</text><text class="lbl" x="8" y="500" fill="#574f48" text-anchor="start" font-size="14" font-weight="700">← Heathrow (希斯洛)</text><text class="lbl" x="8" y="518" fill="#574f48" text-anchor="start" font-size="13" font-weight="400">4/9 抵達・4/15 返程</text><g transform="translate(956,610)"><path d="M0,34 L0,4" stroke="#574f48" stroke-width="2"/><path d="M0,0 L-7,14 L7,14 z" fill="#574f48"/><text class="num" x="0" y="52" font-size="14" fill="#574f48" style="fill:#574f48">N</text></g><path d="M780,660 h144" stroke="#574f48" stroke-width="3"/><path d="M780,654 v12 M924,654 v12" stroke="#574f48" stroke-width="2"/><text class="lbl" x="852" y="650" fill="#574f48" text-anchor="middle" font-size="13" font-weight="400">約 1 公里</text></svg></div>
+        <figcaption><strong>圖 A｜London (倫敦) 市區總覽：</strong>各日起點皆為 H10 London Waterloo。4/9 與 4/10 的 West End 段放大於圖 B；4/12 由 Waterloo Station 搭火車往西，4/13 由 Victoria Coach Station 搭團車往西。</figcaption>
+      </figure>
+
+      <figure class="map-figure">
+        <div class="map-scroll"><svg class="map-svg" viewBox="0 0 1000 760" role="img" aria-label="West End 西區動線放大圖" xmlns="http://www.w3.org/2000/svg"><title>圖 B｜West End (西區) 與劇院區</title><defs><marker id="b-d9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8c2f20"/></marker><marker id="b-d10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2d3d"/></marker><marker id="b-d11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#263d30"/></marker><marker id="b-d12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b4a7d"/></marker><marker id="b-d13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f7c8a"/></marker><marker id="b-d14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a6516"/></marker><marker id="b-d15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#574f48"/></marker></defs><rect width="1000" height="760" fill="#fdfbf7" rx="10"/><path d="M332,417 C373,403 523,397 580,333 C637,269 669,89 672,32 C675,-25 612,-3 600,-10" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M580,545 C579,509 587,424 576,333 C565,242 526,56 516,0" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M692,506 C682,465 644,341 632,256 C620,172 622,43 620,0" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M580,545 C610,534 707,503 760,481 C813,458 860,429 900,410 C940,391 983,373 1000,365" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M332,417 C309,435 247,488 192,525 C137,563 32,621 0,640" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M332,417 C302,387 199,304 150,240 C101,176 58,65 40,30" fill="none" stroke="#e8e0d1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text class="lbl" x="500" y="112" fill="#a39a8a" text-anchor="end" font-size="13" font-weight="400" font-style="italic">Shaftesbury Ave</text><text class="lbl" x="572" y="28" fill="#1d2d3d" text-anchor="start" font-size="14" font-weight="400">↑ British Museum (大英博物館)</text><path d="M800,288 L736,316 L660,378" fill="none" stroke="#8c2f20" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/><path d="M660,378 L596,397 L332,417" fill="none" stroke="#8c2f20" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/><circle cx="824" cy="237" r="5" fill="#574f48"/><text class="lbl" x="812" y="227" fill="#8c2f20" text-anchor="end" font-size="14" font-weight="700">Royal Opera House (皇家歌劇院)</text><circle cx="780" cy="263" r="5" fill="#574f48"/><text class="lbl" x="768" y="268" fill="#332d28" text-anchor="end" font-size="14" font-weight="400">St Paul's Church (演員教堂)</text><circle cx="648" cy="135" r="5" fill="#574f48"/><text class="lbl" x="660" y="140" fill="#332d28" text-anchor="start" font-size="14" font-weight="400">Neal's Yard (彩色小巷)</text><circle cx="632" cy="179" r="5" fill="#574f48"/><text class="lbl" x="620" y="184" fill="#332d28" text-anchor="end" font-size="14" font-weight="400">Seven Dials (七岔路口)</text><circle cx="596" cy="545" r="6.5" fill="#fdfbf7" stroke="#574f48" stroke-width="2.4"/><text class="lbl" x="582" y="569" fill="#332d28" text-anchor="end" font-size="14" font-weight="400">Trafalgar Square (特拉法加廣場)</text><circle cx="580" cy="333" r="5" fill="#574f48"/><text class="lbl" x="570" y="319" fill="#332d28" text-anchor="end" font-size="14" font-weight="400">Cambridge Circus</text><circle cx="800" cy="288" r="12.5" fill="#8c2f20" stroke="#fff" stroke-width="2"/><text class="num" x="800" y="288" font-size="14">1</text><text class="lbl" x="792" y="316" fill="#8c2f20" text-anchor="start" font-size="16" font-weight="700">Covent Garden (柯芬園)</text><circle cx="660" cy="378" r="12.5" fill="#8c2f20" stroke="#fff" stroke-width="2"/><text class="num" x="660" y="378" font-size="14">2</text><text class="lbl" x="750" y="360" fill="#8c2f20" text-anchor="end" font-size="15" font-weight="700">4/9 晚餐：Cora Pearl / Mildreds</text><circle cx="596" cy="397" r="12.5" fill="#8c2f20" stroke="#fff" stroke-width="2"/><text class="num" x="596" y="397" font-size="14">3</text><text class="lbl" x="650" y="420" fill="#8c2f20" text-anchor="end" font-size="15" font-weight="400">Leicester Square (萊斯特廣場)</text><circle cx="332" cy="417" r="12.5" fill="#8c2f20" stroke="#fff" stroke-width="2"/><text class="num" x="332" y="417" font-size="14">4</text><text class="lbl" x="280" y="441" fill="#8c2f20" text-anchor="start" font-size="15" font-weight="400">Piccadilly Circus (皮卡迪利圓環)</text><rect x="882" y="705" width="26" height="26" rx="5" fill="#4a3f36" stroke="#fff" stroke-width="2"/><text class="num" x="895" y="718" font-size="16">⌂</text><text class="lbl" x="872" y="723" fill="#14110f" text-anchor="end" font-size="15" font-weight="700">H10 London Waterloo (東南岸)</text><g transform="translate(944,640)"><path d="M0,34 L0,4" stroke="#574f48" stroke-width="2"/><path d="M0,0 L-7,14 L7,14 z" fill="#574f48"/><text class="num" x="0" y="52" font-size="14" style="fill:#574f48">N</text></g><path d="M24,728 h144" stroke="#574f48" stroke-width="3"/><text class="lbl" x="96" y="718" fill="#574f48" text-anchor="middle" font-size="13" font-weight="400">約 250 公尺</text></svg></div>
+        <figcaption><strong>圖 B｜West End (西區) 放大：</strong>紅線為 4/9 抵達夜：Covent Garden (柯芬園) 與 Royal Opera House (皇家歌劇院) → 晚餐（Cora Pearl 或 Mildreds 二選一）→ Leicester Square (萊斯特廣場) → Piccadilly Circus (皮卡迪利圓環)；右下標示 H10 London Waterloo 相對方位（泰晤士河東南岸）。</figcaption>
+      </figure>
+
+      <figure class="map-figure">
+        <div class="map-scroll"><svg class="map-svg" viewBox="0 0 1000 500" role="img" aria-label="兩天近郊行程路線示意圖" xmlns="http://www.w3.org/2000/svg"><title>圖 C｜4/12 與 4/13 近郊路線</title><defs><marker id="c-d9" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#8c2f20"/></marker><marker id="c-d10" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2d3d"/></marker><marker id="c-d11" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#263d30"/></marker><marker id="c-d12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6b4a7d"/></marker><marker id="c-d13" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0f7c8a"/></marker><marker id="c-d14" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a6516"/></marker><marker id="c-d15" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#574f48"/></marker></defs><rect width="1000" height="500" fill="#fdfbf7" rx="10"/><path d="M956,160 C950,162 932,168 920,170 C908,172 891,168 884,173 C877,178 877,191 876,199 C875,206 886,213 880,218 C874,223 854,233 840,231 C826,229 807,211 796,205 C785,199 782,201 776,196 C770,190 760,175 757,171" fill="none" stroke="#d4e2e7" stroke-width="8" stroke-linecap="round"/><path d="M956,160 C910,171 759,201 680,224 C601,248 546,278 480,301 C414,324 318,351 286,361" fill="none" stroke="#0f7c8a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" marker-end="url(#c-d13)"/><path d="M270,366 C251,356 193,328 160,308 C127,288 85,256 70,246" fill="none" stroke="#0f7c8a" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" marker-end="url(#c-d13)"/><path d="M56,236 C100,224 223,179 320,160 C417,141 537,122 640,122 C743,121 888,152 938,158" fill="none" stroke="#0f7c8a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" stroke-dasharray="9 7" marker-end="url(#c-d13)"/><path d="M956,160 C940,160 890,156 860,157 C830,158 788,166 774,168" fill="none" stroke="#6b4a7d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.95" marker-end="url(#c-d12)"/><text class="lbl" x="600" y="322" fill="#0f7c8a" text-anchor="middle" font-size="14" font-weight="400">巴士 約 2 小時</text><text class="lbl" x="206" y="322" fill="#0f7c8a" text-anchor="start" font-size="14" font-weight="400">約 1 小時</text><text class="lbl" x="500" y="146" fill="#0f7c8a" text-anchor="middle" font-size="14" font-weight="400">回程 London（虛線）</text><circle cx="818" cy="179" r="9" fill="#574f48" stroke="#fff" stroke-width="2"/><text class="num" x="818" y="179" font-size="12">✈</text><text class="lbl" x="834" y="209" fill="#574f48" text-anchor="start" font-size="13" font-weight="400">Heathrow</text><circle cx="956" cy="160" r="13" fill="#8c2f20" stroke="#fff" stroke-width="2"/><text class="num" x="956" y="160" font-size="14">L</text><text class="lbl" x="976" y="200" fill="#14110f" text-anchor="end" font-size="15" font-weight="700">London</text><text class="lbl" x="976" y="218" fill="#14110f" text-anchor="end" font-size="13" font-weight="700">(H10 Waterloo)</text><circle cx="757" cy="171" r="12.5" fill="#6b4a7d" stroke="#fff" stroke-width="2"/><text class="num" x="757" y="171" font-size="14">1</text><text class="lbl" x="727" y="145" fill="#6b4a7d" text-anchor="middle" font-size="15" font-weight="700">Windsor Castle (溫莎城堡)</text><text class="lbl" x="801" y="215" fill="#6b4a7d" text-anchor="end" font-size="14" font-weight="400">＋ Eton College (伊頓公學)</text><circle cx="270" cy="366" r="12.5" fill="#0f7c8a" stroke="#fff" stroke-width="2"/><text class="num" x="270" y="366" font-size="14">1</text><text class="lbl" x="290" y="371" fill="#0f7c8a" text-anchor="start" font-size="15" font-weight="700">Stonehenge (巨石陣)</text><text class="lbl" x="290" y="391" fill="#0f7c8a" text-anchor="start" font-size="13" font-weight="400">約 1.5 小時・非內環入場</text><circle cx="56" cy="236" r="12.5" fill="#0f7c8a" stroke="#fff" stroke-width="2"/><text class="num" x="56" y="236" font-size="14">2</text><text class="lbl" x="40" y="210" fill="#0f7c8a" text-anchor="start" font-size="15" font-weight="700">Bath (巴斯)</text><text class="lbl" x="40" y="276" fill="#0f7c8a" text-anchor="start" font-size="13" font-weight="400">Roman Baths (羅馬浴場)</text><text class="lbl" x="40" y="294" fill="#0f7c8a" text-anchor="start" font-size="13" font-weight="400">＋ Bath Abbey (巴斯修道院)</text><text class="lbl" x="24" y="452" fill="#6b4a7d" text-anchor="start" font-size="14" font-weight="700">4/12 (一) Waterloo Station 09:33 火車（約 56 分）→ Windsor &amp; Eton Riverside 10:29；16:53／17:23 回程</text><text class="lbl" x="24" y="476" fill="#0f7c8a" text-anchor="start" font-size="14" font-weight="700">4/13 (二) Victoria Coach Station 08:00 登車、08:30 出發；回程約 18:30–19:00</text><g transform="translate(40,40)"><path d="M0,34 L0,4" stroke="#574f48" stroke-width="2"/><path d="M0,0 L-7,14 L7,14 z" fill="#574f48"/><text class="num" x="0" y="52" font-size="14" style="fill:#574f48">N</text></g><path d="M720,420 h288" stroke="#574f48" stroke-width="3"/><text class="lbl" x="864" y="410" fill="#574f48" text-anchor="middle" font-size="13" font-weight="400">約 50 公里</text></svg></div>
+        <figcaption><strong>圖 C｜近郊兩日：</strong>紫線為 4/12 自行搭火車往 Windsor Castle (溫莎城堡)＋Eton College (伊頓公學)，當日往返；青綠線為 4/13 Stonehenge (巨石陣)＋Bath (巴斯) 一日團，虛線為返回 London 的路段，實際順序與集合點依最終憑證。</figcaption>
+      </figure>
+
+      <div class="map-summary-grid">
+        <div class="map-summary-card">
+          <strong style="color:#8c2f20">4/9 (五) 抵達與 West End (西區) 夜線</strong>
+          Heathrow (希斯洛) → H10 London Waterloo → ① Covent Garden (柯芬園) 與 Royal Opera House (皇家歌劇院) → ② 晚餐（Cora Pearl 或 Mildreds 二選一）→ ③ Leicester Square (萊斯特廣場) → ④ Piccadilly Circus (皮卡迪利圓環) → Bakerloo 回 H10。街道細節見圖 B。
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#9a6516">4/10 (六) 西敏寺 國會 皇宮</strong>
+          ① Westminster Abbey (西敏寺，09:30 入場) → ② Big Ben (大笨鐘) &amp; UK Parliament 導覽 (12:00) → ③ Buckingham Palace (白金漢宮外觀) → ④ Fortnum &amp; Mason → ⑤ Côte St Martin's Lane (18:00 晚餐)。
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#1d2d3d">4/11 (日) British Museum (大英博物館)</strong>
+          ① British Museum（08:50 Out-of-hours 導覽・11:30 90 分鐘精華導覽・館內午餐・午後下午茶）
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#6b4a7d">4/12 (一) Windsor (溫莎)＋Eton (伊頓)</strong>
+          H10 步行至 Waterloo Station → 09:33 直達車 → Windsor &amp; Eton Riverside 10:29 → ① Windsor Castle → Duchess of Cambridge 午餐 → ② Eton College → 16:53／17:23 回 Waterloo → Olivelli Waterloo 晚餐。見圖 C。
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#0f7c8a">4/13 (二) Stonehenge (巨石陣)＋Bath (巴斯)</strong>
+          Victoria Coach Station 08:00 登車、08:30 出發 → ① Stonehenge → ② Bath（Roman Baths・Sally Lunn's・Bath Abbey）→ 約 18:30–19:30 返回 London → 晚餐。
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#263d30">4/14 (三) Tower of London (倫敦塔)、南岸與聖保羅</strong>
+          ① Tower of London（09:00 入場・王冠珠寶・10:00 Yeoman Warder 導覽）→ 步行過 ② Tower Bridge（11:00–11:25）→ ③ Borough Market（11:30–12:45 午餐與逛市集）→ 過千禧橋步行至 ④ St Paul's Cathedral（13:30–15:15 參觀）→ ⑤ Shakespeare's Globe 外觀與河岸散步（15:30–16:15）→ Honest Burgers Waterloo 晚餐（19:30）。
+        </div>
+        <div class="map-summary-card">
+          <strong style="color:#574f48">4/15 (四) 返美</strong>
+          H10 → 08:00 預約接送 → Heathrow (希斯洛)，10:00 前到航廈 → 13:00 LHR → SFO。
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- DAY 1 -->
+  <article id="day1" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 1 · 2027/04/09 (週五)</span>
+      <h2>Athens (雅典) 飛抵 London (倫敦)：West End (西區) 街廓與晚間散步</h2>
+      <div class="day-route">Athens Airport (ATH / 雅典機場 13:30) ➔ Heathrow Airport (LHR / 希斯洛機場 15:30) ➔ H10 London Waterloo ➔ Covent Garden (柯芬園) &amp; Royal Opera House (皇家歌劇院) ➔ 晚餐（Cora Pearl / Mildreds）➔ Leicester Square (萊斯特廣場) ➔ Piccadilly Circus (皮卡迪利圓環)</div>
+    </div>
+
+    <div class="narrative">
+      <p>自 Athens (雅典) 搭機於英國當地時間 15:30 抵達 Heathrow Airport (LHR / 希斯洛機場)，預留約 1 小時 45 分鐘辦理入境與提領行李，建議預約接送前往位於 Waterloo (滑鐵盧) 的 H10 London Waterloo，辦理入住與短暫休息。若 19:30 後才到飯店，取消 Covent Garden (柯芬園) 前段，直接前往晚餐，飯後只逛一個廣場。</p>
+      <p>傍晚至晚間以感受 West End (西區) 街區、Royal Opera House (皇家歌劇院) 外觀與劇院區燈火為主，不把購物或街頭演出視為保證。晚餐候選安排在 Covent Garden／St Martin's Lane 一帶（<strong>Cora Pearl</strong> 或 <strong>Mildreds</strong> 二選一），每人預算 £35–50（服務費與酒水另計），選蔬菜、蛋奶或義麵類餐點，不點咖哩。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/9 (五) 參考時間表與交通備忘</h4>
+      <ul>
+        <li><strong>13:30–15:30：</strong>Athens (雅典 ATH) → London (倫敦 LHR)，英國抵達時間 15:30。</li>
+        <li><strong>15:30–17:15：</strong>入境、領行李（約 1 小時 45 分鐘規劃緩衝，依實際排隊調整）。</li>
+        <li><strong>17:15–18:45：</strong>Heathrow Airport (希斯洛機場) → H10 London Waterloo，建議預約接送，每趟每車預留 £100–180（非報價，依車型與行李數確認）。</li>
+        <li><strong>18:45–19:15：</strong>入住、休息，放行李、加外套。</li>
+        <li><strong>19:15–20:30：</strong>前往 Covent Garden (柯芬園) 與 Royal Opera House (皇家歌劇院)：步行至 Lambeth North (蘭貝斯北站)，搭 Bakerloo (貝克盧線) 北行至 Charing Cross (查令十字站)，步行至 Covent Garden 廣場周邊欣賞 Royal Opera House 建築與街廓。</li>
+        <li><strong>20:30–21:30：</strong>晚餐（二選一，近 Covent Garden 與 Royal Opera House）：<br>
+          • <strong>Cora Pearl</strong>（<a class="ext-link" href="https://www.corapearl.co.uk" target="_blank" rel="noopener">官方網站 ↗</a>）：30 Henrietta Street, London WC2E 8NA<br>
+          • <strong>Mildreds</strong>（<a class="ext-link" href="https://www.mildreds.com/our-story/" target="_blank" rel="noopener">官方網站 ↗</a>）：79 St Martin's Lane, London WC2N 4AA</li>
+        <li><strong>21:30–21:50：</strong>Leicester Square (萊斯特廣場)，晚餐後步行約 5–10 分鐘，停留拍照；非固定表演。</li>
+        <li><strong>21:50–22:10：</strong>步行至 Piccadilly Circus (皮卡迪利圓環)，約 8–12 分鐘，欣賞燈光看板、拍照。</li>
+        <li><strong>22:10–22:50：</strong>地鐵返回 H10：Piccadilly Circus (皮卡迪利圓環) 搭 Bakerloo (貝克盧線) 南行至 Lambeth North，再步行回飯店；公車 139 為備案。</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🛍️ Covent Garden (柯芬園) 與 🎼 Royal Opera House (皇家歌劇院)</h4>
+      <p>Covent Garden (柯芬園) 並非一座真正的花園，而是融合歷史建築、傳統市場、街頭表演、精品商店、餐廳與劇院的街區（<a class="ext-link" href="https://www.coventgarden.london/about/faqs" target="_blank" rel="noopener">官方FAQ ↗</a>, 廁所, 地鐵, 商店時間）。</p>
+      <ul>
+        <li><strong>Royal Opera House (皇家歌劇院)：</strong>英國著名歌劇與芭蕾場地，The Royal Opera 與 The Royal Ballet 的所在地，傍晚至晚間可繞行欣賞劇院建築與廣場周邊氛圍。</li>
+        <li><strong>St Paul's Church (聖保羅教堂／演員教堂)：</strong>座落廣場西側的歷史教堂，常被稱為 Actors' Church。 <a class="ext-link" href="https://www.actorschurch.org/about/church-and-theatre" target="_blank" rel="noopener">關於演員教堂 ↗</a></li>
+        <li>Walk around Seven Dials (七岔路口), Neal's Yard (彩色小巷) and Henrietta Street (亨麗埃塔街). You'll get a better sense of London's everyday dining culture, rather than just eating in a tourist-oriented setting.</li>
+      </ul>
+      <p class="cultural-note-footer"><strong>名稱小知識：</strong>Covent Garden 源自中世紀 Westminster Abbey (西敏寺) 所屬修道院土地，原意接近「修道院的花園」（Convent Garden），與今日市集購物沒有直接關聯。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>⛲ Leicester Square (萊斯特廣場) 與 Piccadilly Circus (皮卡迪利圓環)</h4>
+      <p><strong>Leicester Square</strong>（讀作 LES-ter Square）是 London (倫敦) 最知名的公共廣場之一，也是娛樂與活動樞紐，長期作為電影首映與名人活動場地（<a class="ext-link" href="https://leicestersquare.london/about" target="_blank" rel="noopener">官方網站 ↗</a>）。廣場中央大理石噴泉上有 19 世紀的 Shakespeare (莎士比亞) 雕像，另有 Charlie Chaplin (卓別林) 雕像。四月花園關園時間約 20:00。</p>
+      <p><strong>Piccadilly Circus</strong> 是 West End (西區) 最熱鬧的角落之一：人潮、劇院、餐廳、街頭藝人與發光看板（<a class="ext-link" href="https://www.visitlondon.com/things-to-do/place/77552-piccadilly-circus" target="_blank" rel="noopener">官方網站 ↗</a>）。<strong>Circus</strong> 源自拉丁文，意為圓形或環形空間。</p>
+      <p>噴泉上方的翅翼雕像正式身分是 <strong>Anteros (安忒洛斯)</strong>，希臘神話中與相互之愛、回報之愛有關的神，大眾熟悉的暱稱則是 <strong>Eros (愛神厄洛斯)</strong>。周邊可看 <strong>Regent Street Quadrant (攝政街弧形街區)</strong> 的優雅曲面建築，以及 <strong>Piccadilly Lights</strong> 巨型廣告看板（<a class="ext-link" href="https://www.piccadillylights.co.uk/en" target="_blank" rel="noopener">官方網站 ↗</a>）。</p>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 1 晚 / 共 6 晚）</span>
+        <span class="stay-tag">284–302 Waterloo Road, London SE1 8RQ</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>聯絡電話：</strong>+44 20 7928 4062</div>
+        <div><strong>晚餐候選：</strong>Cora Pearl 或 Mildreds（待訂位確認）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/10)：07:30–08:30 飯店早餐 ｜ 08:40 出發前往 Westminster Abbey (西敏寺)（09:30 目標入場）</div>
+    </div>
+  </article>
+
+  <!-- DAY 2 -->
+  <article id="day2" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 2 · 2027/04/10 (週六)</span>
+      <h2>教堂 國會 皇宮：Westminster (西敏區)、Westminster Abbey (西敏寺)、UK Parliament (英國國會)、Buckingham Palace (白金漢宮)</h2>
+      <div class="day-route">Westminster (西敏區) ➔ Westminster Abbey (西敏寺) ➔ Big Ben (大笨鐘)・Palace of Westminster (國會大廈) ➔ Downing Street (唐寧街) &amp; Horse Guards (騎兵衛隊) ➔ Buckingham Palace (白金漢宮) 外觀 ➔ Fortnum &amp; Mason (181 Piccadilly) ➔ Côte St Martin's Lane</div>
+    </div>
+
+    <div class="narrative">
+      <p>9:00 入內參觀 Westminster Abbey (西敏寺) (<a class="ext-link" href="WestminsterAbbey.html" target="_blank" rel="noopener">參觀重點</a>)<br>
+      預計 10:00 <font color="red">Verger-guided Tour</font>  (90 mins， 20 people), 時間不定，儘量早到，早進場 嘗試登記. The tour should be finished around 11:30<br>
+      Freetime between 11:30 - 12:15: We can have light lunch at 西敏寺 or visit Big Ben (大笨鐘) and Parliament Square (國會廣場 directly opposite the 國會大廈). If we are not able to attend the Verger-guided Tour, go go a nicer place for lunch.
+       <div class="stay-tag">
+        Big Ben 原名 The Clock Tower <a class="ext-link" href="https://virtualtour.parliament.uk/bigben" target="_blank" rel="noopener">Virtual Tour</a> (<a class="ext-link" href="BigBen.html" target="_blank" rel="noopener">參觀重點</a>)<br>
+       In 2012, Big Ben was renamed Elizabeth Tower to commemorate Queen Elizabeth II's Diamond Jubilee (60 years on the throne).</div>
+    </p>
+        
+      <p>12:15 - 12:20 arrive Palace of Westminster (國會大廈, <a class="ext-link" href="https://www.parliament.uk/visiting/venue-hire/lords/planning/entrance-opening-times/" target="_blank" rel="noopener">Cromwell Green</a>, Visitor entrance ) 安檢，參加 12:40 Guided tours of the Palace of Westminster (英國國會導覽)。</p>
+      <p>12:40 - 14:10 英國國會導覽 .  <a class="ext-link" href="https://virtualtour.parliament.uk/palaceofwestminster" target="_blank" rel="noopener">Virtual Tour</a> (<a class="ext-link" href="UKParliament.html" target="_blank" rel="noopener">參觀重點</a>)</p>
+      <p>導覽完畢步行至 唐寧街 10 號，接續往北步行至 Horse Guards courtyard (騎兵衛隊庭院)， 16:00 觀賞 Dismounted inspection of the guard (下馬衛兵檢閱）英國皇家騎兵衛隊每天 16:00 在 Horse Guards 庭院舉行的正式軍事檢閱儀式。</p>
+        
+      <p>儀式後步行至 Buckingham Palace (白金漢宮) 看外觀（2027 年出發前可再確認週六 15:00 是否有 Captain’s Inspection 衛隊隊長檢閱儀式，如果有可以先去 白金漢宮）。</p>
+      <p>傍晚前往 Fortnum &amp; Mason 總店採購茶葉與餅乾鐵盒，18:00 於 Côte St Martin's Lane 晚餐。</p>
+    </div>
+
+    <div id="westminster-overview" class="cultural-note">
+      <h4>🗺️ Westminster (西敏區) 區域導覽與慢行重點</h4>
+      <p>Westminster (西敏區) 位於泰晤士河北岸核心地帶，自中世紀起便是英國王權、教會與議會政治的重心；從 Westminster Station 步行至 Parliament Square、Whitehall 與 St James's Park 都能以平緩節奏串連，非常適合用步行感受石砌建築與皇家綠地交錯的尺度（<a class="ext-link" href="https://www.visitlondon.com/things-to-do/london-areas/westminster" target="_blank" rel="noopener">Visit London 指南 ↗</a>）。</p>
+      <ul>
+        <li><strong>Parliament Square (國會廣場) 周邊：</strong>西敏寺與國會大廈隔街相望，廣場周邊分布歷代政治人物雕像，也是眺望 Elizabeth Tower (伊莉莎白塔／大笨鐘) 與泰晤士河畔視角的經典起點。</li>
+        <li><strong>中世紀靜謐角落（Westminster Hall / Jewel Tower / College Garden）：</strong>若想避開主幹道人潮，可留意國會建築群中的 Westminster Hall 中世紀木構屋頂、南側的 Jewel Tower（約 1365 年中世紀皇室寶庫遺構），或西敏寺旁擁有近 900 年歷史的 College Garden。</li>
+        <li><strong>Whitehall (白廳街) 與 Downing Street (唐寧街)：</strong>由 Parliament Street 向北延伸即為 Whitehall，沿線集中政府部會與紀念碑；10 Downing Street 位於街西側，外圍設有安全門禁，通常需於外圍區域觀看。</li>
+        <li><strong>Horse Guards (騎兵衛隊) 與 St James's Park (聖詹姆士公園)：</strong>Horse Guards 面向 Whitehall 設有拱門與庭院，穿過拱門即可走入 St James's Park 湖畔步道，一路往西接向 Buckingham Palace 與 Victoria Memorial。</li>
+        <li><strong>慢行節奏提醒：</strong>四月倫敦早晚仍帶涼意，西敏至白金漢宮一帶多為石板路與公園碎石／柏油步道，建議穿好走的鞋；部分衛兵儀式與內部參觀場次會依王室活動或季節調整，行前以官方公告為準（<a class="ext-link" href="https://www.royalparks.org.uk/visit/parks/st-jamess-park" target="_blank" rel="noopener">The Royal Parks ↗</a>）。</li>
+      </ul>
+    </div>
+   
+    <div class="cultural-note">
+      <h4>🏛️ Westminster Abbey (西敏寺) <a class="ext-link" href="https://www.westminster-abbey.org" target="_blank" rel="noopener">官方網站 ↗</a></h4>
+      現在屬於 Royal Peculiar（王室特別管轄區）， 不歸當地主教（Bishop）管轄，而是直接隸屬於英國君主（Sovereign）。 不是倫敦教區的 Cathedral. <br>
+      <a class="ext-link" href="https://www.westminster-abbey.org/faq" target="_blank" rel="noopener">官方FAQ ↗</a>/<strong>注意事項</strong>：<br>
+      1. <font color=red>Small bags up to 40x30x20cm （24L）</font> are permitted inside Westminster Abbey. (Capacity: approximately 20L) <font color=red>沒有包包存放設施</font><br>
+      2. Toilets located in the Cloisters and the lobby of the Queen's Diamond Jubilee Galleries.<br>
+      3. Bottled water is welcome. Outside food and drink are not permitted.
+      <div class="narrative">
+      <table class="ref-table">
+        <thead>
+          <tr><th style="width: 15%;">Saturday</th><th>細節 </th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>9.00am - 3.00pm<br>
+              Opening Time <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/opening-times-and-prices" target="_blank" rel="noopener">官方網站 ↗</a> </td>
+            <td>Arrive 15–20 minutes early (08:45–08:50 for 9.00am ticket) to go through <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/security-at-the-abbey" target="_blank" rel="noopener">security</a>.<br>
+              Westminster Abbey General Admittance (£32.00). This includes the Cloisters /ˈklɔɪ.stərz/, College Garden, Chapter House and the Pyx Chamber /pɪks ˈtʃeɪm.bər/ (<a class="ext-link" href="WestminsterAbbey.html" target="_blank" rel="noopener">參觀重點</a>)<br>
+            If you miss your timed entry slot, please let a member of staff know so that they can assist you with entry to the Abbey.</td>
+          </tr>
+                  <tr>
+          <td>90 mins Guided Tour 時間不定</td>
+          <td><font color=red>Verger-guided Tour</font>: (£10, 90 mins), can only be booked when you arrive at the Abbey. 
+            <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/what-to-see-and-do/guided-tours" target="_blank" rel="noopener">導覽 ↗</a> (Optional)<br>
+            Verger（ 約讀作「VER-jer」）是英國聖公會教堂中的一種職務，中文通常譯作「教堂執事」或「教堂管理員」。
+          </td>
+        </tr>
+          <tr>
+            <td>9.30am - 2.30pm <br>(Optional)</td>
+            <td>The Queen's Diamond Jubilee Galleries (女王登基鑽禧紀念展廊)<br>
+              加購 £5.00 Entry to the Galleries is via the Weston Tower, located at the south-eastern corner of Westminster Abbey (next to Poet's Corner).<br> 
+              <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/the-queens-diamond-jubilee-galleries" target="_blank" rel="noopener">官方網站 ↗</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+   </div>
+
+   <div class="cultural-note">
+      <h4>🇬🇧 Palace of Westminster (國會大廈)</h4>
+      英國國會所在地，包含下議院與上議院；Elizabeth Tower (大笨鐘) 是其建築群的一部分. 
+      Palace of Westminster - Widely known as the Houses of Parliament has served as a center of English and British power for nearly 1,000 years. <br>
+      The UK Parliament is the institution that operates within it, also commonly called the Houses of Parliament.<br>
+      UK Parliament (英國國會) <a class="ext-link" href="https://www.parliament.uk" target="_blank" rel="noopener">官方網站 ↗</a>. <a class="ext-link"  href="https://www.parliament.uk/visiting/access/security/" target="_blank" rel="noopener">Security/注意事項</a>
+      <br>
+      1. <font color=green>帶護照</font><br>
+      2. Luggage larger than 60cm x 40cm is not allowed. 隨身包大小 參照 西敏寺 規格<br>
+      3. 不可以帶 鎖頭, 刀類, 工具<br>
+      4. 不可以帶 open liquids or semi-liquid foods with the <font color=green>exception of water</font>, or food<br>
+      <p>Cafe and Shop (Saturday: 10:00am to 5:00pm) <a class="ext-link" href="https://www.parliament.uk/visiting/access/facilities/jubilee-cafe/" target="_blank" rel="noopener">官方網站 ↗</a></p>
+      <div class="narrative">
+      <table class="ref-table">
+        <thead>
+          <tr><th style="width: 22%;">時間  (<a class="ext-link" href="https://www.parliament.uk/visiting/visiting-and-tours/" target="_blank" rel="noopener">All Tour Time</a>)</th><th>細節</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>12.40pm</td>
+            <td>Guided tours of the Palace of Westminster (UK Parliament Guided Tour) (£40.00 Adult advance): 90 mins Guided Tour (Please arrive <span style="color:#b91c1c;font-weight:700;">at least 20 minutes before the time</span> on your ticket so you can pass through the airport-style security checks)。 <a class="ext-link" href="https://www.parliament.uk/visiting/visiting-and-tours/" target="_blank" rel="noopener">官方售票 ↗</a><br>
+              takes you through the main parliamentary areas, including the House of Commons and House of Lords.
+            </td>
+          </tr>
+          <tr>
+            <td>TBD</td>
+            <td>The State Apartments Of Speaker's House Tour (£23.00): 75 mins Guided Tour <a class="ext-link" href="https://tickets.parliament.uk/timeslot/the-state-apartments-of-speaker-s-house-tour" target="_blank" rel="noopener">官方售票 ↗</a><br>
+              focuses on the Speaker’s private and ceremonial rooms, showing the more formal, historic and residential side of Parliament<br>
+              Monday to Saturday during specific Easter and Summer recess periods. Morning and afternoon tours are available.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+   </div>
+
+   <div class="cultural-note">
+      <h4>🏰 Buckingham Palace (白金漢宮) <a class="ext-link" href="https://www.rct.uk/visit/buckingham-palace" target="_blank" rel="noopener">官方網站 ↗</a></h4>
+      <p>The King's official London residence and a working royal palace.</p>
+      <p><strong>Changing the Guard</strong> is usually held at 11:00 AM <a class="ext-link" href="https://www.householddivision.org.uk/changing-the-guard" target="_blank" rel="noopener">官方網站 ↗</a>, Captain’s Inspection（衛隊隊長檢閱儀式） is usually held at 15:00 <a class="ext-link" href="https://www.householddivision.org.uk/changing-the-guard-calendar" target="_blank" rel="noopener">Schedule</a><br>
+        1. King's Guard - Monday, Wednesday, Friday (白金漢宮) <br>
+        2. Captain’s Inspection（衛隊隊長檢閱儀式）- Tuesday, Thursday, Saturday (視月份與駐防排程而定，2027 年行前再核對官網月曆)<br>
+        3. Horse Guards Parade - 11am and 4pm Daily <a href="https://www.householddivision.org.uk/king-life-guard?utm_source=chatgpt.com">官方網站 ↗</a> <br>
+        16:00 daily Dismounted inspection of the guard （下馬衛兵檢閱儀式）在 Horse Guards 面向 白廳街 的庭院內舉行 </p><br>
+
+      <p>10 April 2026 - 18 April 2027 （£24.00）: Queen Elizabeth II: Her Life in Style <a class="ext-link" href="https://www.rct.uk/visit/the-kings-gallery-buckingham-palace#book_tickets" target="_blank" rel="noopener">官方售票 ↗</a> （Sold Out）</p>
+   </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/10 (六) 參考時間表與開放提醒</h4>
+      <ul>
+        <li><strong>07:30–08:05：</strong>早餐；攜帶教堂門票、水與輕便外套，預留 10 分鐘整裝。</li>
+        <li><strong>08:15–08:45：</strong>前往 Westminster Abbey (西敏寺)：步行至 Waterloo，搭 Jubilee 西行 1 站至 Westminster，再步行 5–10 分鐘。</li>
+        <li><strong>08:45–08:50：</strong>安檢、報到（目標預約週六首場 09:00）。</li>
+        <li><strong>09:00–11:30：</strong>Westminster Abbey (西敏寺) 入內 90–120 分鐘（£32）<br>
+          10:00 Verger-guided Tour（£10）如果登記成功，90 mins<br>
+          (Optional) The Queen's Diamond Jubilee Galleries (女王登基鑽禧紀念展廊)（£5）。</li>
+        <li>11:30 - 12:15: Light lunch at 西敏寺 or visit Big Ben (大笨鐘) and Parliament Square (國會廣場), 45 mins</li>
+        <li><strong>12:15–12:40：</strong><strong>Guided tours of the Palace of Westminster (英國國會導覽)</strong> 報到與安檢（須提前至少 20 分鐘）。</li>
+        <li><strong>12:40–14:10：</strong><strong>英國國會導覽</strong>，90 mins。</li>
+        <li><strong>14:10–15:00：</strong>Snack, Coffee, rest at Jubilee Café (<a class="ext-link" href="https://www.parliament.uk/visiting/access/facilities/toilets/">廁所</a> target="_blank" rel="noopener") inside Parliament, 40 mins</li>
+        <li><strong>15:00-15:15：</strong>Walk from Parliament to Downing Street （首相官邸). 沿著 Parliment > Whitehall 走，就能看到 Downing Street No. 10 的安全大門。 （Parliament Street 向北延伸 成為 Whitehall Street/白廳街）</li>
+        <li><strong>15:15-15:20：</strong> 在白廳街 觀看 首相官邸 No. 10 外圍 </li>
+        <li><strong>15:20–15:35：</strong> 沿著 白廳街 往北 to Horse Guards courtyard （騎兵衛隊庭院）and find a viewing position on 白廳街</li>
+        <li><strong>15:35–15:55：</strong>Look around Horse Guards, 20 mins</li>
+        <li><strong>16:00 onwards：</strong>下午 4:00  Dismounted inspection of the guard（下馬衛兵檢閱儀式）是在 Horse Guards 面向 白廳街 的庭院（Front Yard）舉行, 10 mins</li>
+        <li><strong>16:15–16:40：</strong>Walk through St James’s Park towards Buckingham Palace(白金漢宮)</li>
+        <li><strong>16:40–17:00：</strong>Photograph Buckingham Palace and the Victoria Memorial</li>
+        <li><strong>17:00–17:20：</strong>經 Green Park 步行前往 Fortnum &amp; Mason（約 15–20 分鐘）。</li>
+        <li><strong>17:20 onwards：</strong>Fortnum &amp; Mason (福特納姆與梅森) 總店 45–50 分鐘：茶葉、餅乾鐵盒與 tote bag，含結帳。</li>
+        <li><strong>18:00–19:30：</strong>晚餐：TBD, Côte St Martin's Lane（50–51 St Martin's Lane）。</li>
+        <li><strong>19:30–20:15：</strong>返回 H10：步行至 Charing Cross，Bakerloo 南行（Elephant &amp; Castle 方向）至 Lambeth North，步行 7–10 分鐘回飯店。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 2 晚）</span>
+        <span class="stay-tag">西敏寺＋國會入內</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>午餐：</strong>TBD。</div>
+        <div><strong>購物：</strong>Fortnum &amp; Mason，181 Piccadilly（16:45–17:35，自費）。</div>
+        <div><strong>晚餐：</strong>Côte St Martin's Lane（50–51 St Martin's Lane）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/11)：06:30–07:30 飯店早餐 ｜ 07:40 出發前往 British Museum (大英博物館)（08:20 安檢候場）</div>
+    </div>
+  </article>
+
+  <!-- DAY 3 -->
+  <article id="day3" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 3 · 2027/04/11 (週日)</span>
+      <h2>British Museum (大英博物館) 精華導覽</h2>
+      <div class="day-route">H10 London Waterloo ➔ British Museum (大英博物館) 08:20 入場安檢 ➔ Out-of-hour tour 08:50 ➔ Around the World in 90 Minutes 導覽 11:30 ➔ Great Court Restaurant 午餐 ➔ 下午茶 15:45/16:00 ➔ 返回 H10</div>
+    </div>
+
+    <div class="narrative">
+      <p>1. Main entrance – Great Russell Street (WC1B 3DG). Bring your email confirmation.<br>
+        2. 隨身包包 dimention 小於 40cm x 40cm x 50cm. 隨身包大小 參照 西敏寺 規格. 
+        包包重量 小於 8kg<br>
+      3. Visitors are not allowed to consume food and drink inside the Museum. </p>
+      <table class="ref-table">
+        <thead>
+          <tr><th style="width: 20%;">時間</th><th>細節</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>08:20</td>
+            <td>Out-of-hour tour 集合 過安檢</td>
+          </tr>
+          <tr>
+            <td>08:50</td>
+            <td>Out-of-hour tour<br>
+              Option 1: An introduction to ancient Egypt (£35.00, <a class="ext-link" href="https://ticketing.britishmuseum.org/28580/29722" target="_blank" rel="noopener">預約系統 ↗</a>)<br>
+              Option 2: Life and death in ancient Egypt (£35.00, <a class="ext-link" href="https://ticketing.britishmuseum.org/28817/29222" target="_blank" rel="noopener">預約系統 ↗</a>)<br>
+              10:00 之後就可以直接留在博物館內繼續參觀，不需要離場或重新排隊。
+            </td>
+          </tr>
+          <tr>
+            <td>10:00</td>
+            <td>General Admission (一般入場, Free，根據預約時間分批進入，建議 £5.00 Donation <a class="ext-link" href="https://ticketing.britishmuseum.org/28629/29570" target="_blank" rel="noopener">場次預約 ↗</a>)<br>
+              Audio app: Full bundle per language £6 (<a class="ext-link" href="https://www.britishmuseum.org/visit/audio-app" target="_blank" rel="noopener">Audio app ↗</a>)</td>
+          </tr>
+          <tr>
+            <td>11:20</td>
+            <td>Great Court (大中庭) Information Desk 集合</td>
+          </tr>
+          <tr>
+            <td>11:30–13:00</td>
+            <td>Around the World in 90 Minutes (90分鐘英文精華導覽 £15, <a class="ext-link" href="https://www.britishmuseum.org/events/around-world-90-minutes-tour" target="_blank" rel="noopener">預約系統 ↗</a>)</td>
+          </tr>
+          <tr>
+            <td>13:00–14:15</td>
+            <td>館內 Court Cafés, Pizzeria, or Great Court Restaurant (Lunch or Afternoon Tea <a class="ext-link" href="https://www.britishmuseum.org/visit/food-and-drink/great-court-restaurant" target="_blank" rel="noopener">Menu ↗</a> <strong>待訂。</strong>)</td>
+          </tr>
+          <tr>
+            <td>14:15–15:20</td>
+            <td>自由活動：補看展品、逛禮品店</td>
+          </tr>
+          <tr>
+            <td>15:30</td>
+            <td>離開，禮拜日閉館時間 05:00 PM</td>
+          </tr>
+          <tr>
+            <td>15:45/16:00</td>
+            <td>Afternoon tea 下午茶（週日營業時段見附錄四，建議優先選 The Montague on the Gardens 或 Brasserie Max）</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/11 (日) 參考時間表與預算</h4>
+      <ul>
+        <li><strong>06:30–07:30：</strong>飯店早餐；帶水、輕便包及舒適鞋。</li>
+        <li><strong>07:40–08:20：</strong>步行約 10–15 分至 Waterloo 站搭黑色 Northern Line / North Bound（注意選擇經過 Charing Cross branch，而非 Bank branch）至 Tottenham Court Road 站下車，再步行約 10–15 分至主入口（<a class="ext-link" href="https://maps.app.goo.gl/4yqHhxYyFpCy5KmD9" target="_blank" rel="noopener">Google Map ↗</a>）。<br>
+        <strong>在 Waterloo 月台上，直接看電子顯示屏是否列出 Charing Cross</strong><br>
+        Waterloo → Embankment → Charing Cross → Leicester Square → Tottenham Court Road</li>
+        <li><strong>08:20：</strong>候場、安檢。</li>
+        <li><strong>08:50–10:00：</strong>Out-of-hour tour。</li>
+        <li><strong>10:00–11:10：</strong>趁剛開館人潮較少，優先看羅塞塔石碑（Rosetta Stone）、帕德嫩神廟雕塑或阿述浮雕。</li>
+        <li><strong>11:10–11:20：</strong>洗手間、前往 Great Court Information Desk（集合處，導覽前 10 分鐘報到）。</li>
+        <li><strong>11:30–13:00：</strong>Around the World in 90 Minutes 館方英文精華導覽。</li>
+        <li><strong>13:00–13:15：</strong>前往館內餐廳、洗手間，Great Court Restaurant 在大中庭上層。</li>
+        <li><strong>13:15–14:15：</strong>午餐：Great Court Restaurant，£25–40／人，註明蛋奶素；若訂不到改館內簡餐。</li>
+        <li><strong>14:15–14:45：</strong>自由看展、走向商店，選最想補看的古文明作品。</li>
+        <li><strong>14:45–15:10：</strong>禮品店買書（Treasures of the British Museum、Masterpieces of the British Museum、建築款 tote bag）。</li>
+        <li><strong>15:10–15:30：</strong>排隊結帳、整理、離館（15:30 準時離館）。</li>
+        <li><strong>15:45–16:00：</strong>下午茶（預訂週日營業場次）。</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏛️ British Museum (大英博物館) 特展、導覽和購票</h4>
+      <ul>
+        <li>April 11, 8:50 Out-of-hour tour: <strong>Option 1</strong> Life and death in ancient Egypt (<a class="ext-link" href="https://ticketing.britishmuseum.org/28817/29222" target="_blank" rel="noopener">Ticketing ↗</a>)</li>
+        <li>April 11, 8:50 Out-of-hour tour: <strong>Option 2</strong> An introduction to ancient Egypt (<a class="ext-link" href="https://ticketing.britishmuseum.org/28580/29722" target="_blank" rel="noopener">Ticketing ↗</a>)</li>
+        <li>April 11, 10:00 General Admission：透過非開放時段導覽（Out-of-hours tour）進入館內，10:00 之後就可以直接留在博物館內繼續參觀，不需要離場或重新排隊。提早入館（08:50）比一般大眾開放時間（10:00）早了一個多小時；10:00 後續留館內，即可自由參觀常設展廳（例如尼巴蒙墓室壁畫 Nebamun wall paintings 或羅塞塔石碑 Rosetta Stone）。</li>
+        <li><strong style="color:#1d4ed8;">April 11, 2027 特別展：</strong>The Bayeux Tapestry（貝葉掛毯，<a class="ext-link" href="https://www.britishmuseum.org/exhibitions/bayeux-tapestry" target="_blank" rel="noopener">官方網站 ↗</a>）。它記錄了 1066 年英格蘭歷史的重大轉變——諾曼征服英格蘭（Norman Conquest），徹底改變了英格蘭的王室、語言、文化及建築風格。嚴格來說，它是約 1070 年（11 世紀、近 1,000 年歷史）的中世紀刺繡作品（Embroidery），原收藏於法國諾曼第的貝葉（Bayeux），此次特別借展至大英博物館。<br>
+        <strong style="color:#b91c1c;">第一批門票很快便售罄。根據當時公布的售票資訊，2027 年 3 月以前的門票已售完，博物館計劃於 2027 年 1 月再釋出 4 月至 7 月的門票</strong>（已訂閱 British Museum 電子報追蹤釋票通知）。</li>
+        <li>博物館提供多個導覽行程（<a class="ext-link" href="https://www.britishmuseum.org/visit/tours-and-talks" target="_blank" rel="noopener">Tours and talks ↗</a>），包括 Around the World in 90 Minutes Tour（90 分鐘精華導覽，<a class="ext-link" href="https://www.britishmuseum.org/events/around-world-90-minutes-tour" target="_blank" rel="noopener">官方網站 ↗</a>）：週五、六、日 11:30 與 14:00，每場 90 分鐘，英文，最多 20 人，£15／人。</li>
+        <li>Exhibitions and events：<a class="ext-link" href="https://ticketing.britishmuseum.org/" target="_blank" rel="noopener">官方售票系統 ↗</a></li>
+        <li>Plan your visit：購票、時間、交通、Audio app（有中文語音）、Museum Map（<a class="ext-link" href="https://www.britishmuseum.org/visit" target="_blank" rel="noopener">官方網站 ↗</a>）</li>
+        <li>請提早約 30 分鐘準備取票與過安檢，離館後通常不能重新進入（<a class="ext-link" href="https://www.britishmuseum.org/terms-use/tickets-and-e-tickets" target="_blank" rel="noopener">票務條款 ↗</a>）。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 3 晚）</span>
+        <span class="stay-tag">餐費不含酒水與服務費</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>午餐地點：</strong>Great Court Restaurant（待訂位）</div>
+        <div><strong>待預約：</strong>08:50 Out-of-hour、11:30 90-minute 導覽、週日下午茶。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/12)：07:00–08:45 早餐 ｜ 08:50 離開 H10，步行至 Waterloo Station（09:33 火車往 Windsor）</div>
+    </div>
+  </article>
+
+  <!-- DAY 4 -->
+  <article id="day4" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 4 · 2027/04/12 (週一) · 自行前往</span>
+      <h2>Windsor Castle (溫莎城堡) ＋ Eton College (伊頓公學)</h2>
+      <div class="day-route">H10 London Waterloo ➔ Waterloo Station ➔ Windsor &amp; Eton Riverside ➔ Windsor Castle (溫莎城堡) ➔ Duchess of Cambridge 午餐 ➔ Eton College (伊頓公學) ➔ 返回 Waterloo ➔ Olivelli Waterloo</div>
+    </div>
+
+    <div class="narrative">
+      <p>星期一自行搭火車前往 Windsor，參觀 Windsor Castle (溫莎城堡，<a class="ext-link" href="https://www.rct.uk/visit/windsor-castle" target="_blank" rel="noopener">官方網站 ↗</a>；The Royal Collection <a class="ext-link" href="https://www.rct.uk/collection" target="_blank" rel="noopener">官方網站 ↗</a>)。時間 09:30，最後入場 15:30。門票含多媒體導覽，提供英文、中文等語言（<a class="ext-link" href="https://cmsadmin.rct.uk/sites/default/files/images/main/WC%20map.jpg" target="_blank" rel="noopener">Floorplan／地圖 ↗</a>）。城堡仍是運作中的皇家宮殿，出發前請先查<a class="ext-link" href="https://www.rct.uk/visit/windsor-castle#times" target="_blank" rel="noopener">休館日 ↗</a>。</p>
+      <p>城堡段停留約 2 小時，入內參觀 State Apartments (國事廳) 與 St George's Chapel (聖喬治禮拜堂) 約 35 分鐘，欣賞拱頂、木雕與旗幟，略過墓葬；午餐在 Windsor (溫莎) 古鎮的 Duchess of Cambridge 酒館（£20–30／人，<a class="ext-link" href="https://www.mcmullens.co.uk/local-pub/duchess-of-cambridge" target="_blank" rel="noopener">官方網站 ↗</a>，以傳統英式酒館料理為主）。下午步行過橋到 Eton，看 Eton High Street (伊頓大街) 與 Eton College (伊頓公學) 校園外觀、古老街道和泰晤士河景色。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏰 Windsor Castle (溫莎城堡) - closed on Tuesdays and Wednesdays</h4>
+       隨身包包 dimention 網站只說 大型. 隨身包大小 參照 西敏寺 規格
+      <ul>
+        <li><strong>Royal Residences</strong>（<a class="ext-link" href="https://www.royal.uk/royal-residences-windsor-castle" target="_blank" rel="noopener">官方網站 ↗</a>）：現今溫莎城堡經常用來舉行授勳儀式（Investitures），王室成員會在大接待廳（Grand Reception Room）親自為獲頒榮譽勳銜的人士授勳。Queen Elizabeth II 在 2021 年 Prince Philip 去世後，將 Windsor Castle 作為主要住所；參觀城堡可走過女王曾經生活、接待賓客及舉行王室活動的歷史空間，私人居住區則不對遊客開放。</li>
+        <li><strong>Highlights of Windsor Castle</strong>（<a class="ext-link" href="https://www.rct.uk/visit/windsor-castle/highlights-of-windsor-castle" target="_blank" rel="noopener">看點 ↗</a>）：</li>
+        <li><strong>State Apartments（國事廳）：</strong>溫莎城堡的「王室正式接待區」，非日常起居私室；17 世紀由 Charles II（查理二世）參考法國凡爾賽宮廷風格重新設計，是了解王室禮儀、歷史與藝術收藏的核心區域。</li>
+        <li><strong>Queen Mary's Dolls' House (瑪麗王后的娃娃屋)：</strong>約百年歷史、一戰後完成，是世界上最大也最著名的娃娃屋，整座迷你皇家宅邸擺滿縮小的家具（<a class="ext-link" href="https://www.rct.uk/collection/topics/queen-marys-dolls-house" target="_blank" rel="noopener">官方網站 ↗</a>）。</li>
+        <li><strong>St George's Chapel (聖喬治禮拜堂)：</strong>英格蘭最精緻的哥德式建築之一；Queen Elizabeth II 長眠於禮拜堂內的 King George VI Memorial Chapel。</li>
+        <li><strong>Undercroft Café (地窖咖啡館)：</strong>位於 Edward III 的中世紀地窖，原為城堡主酒窖，存放啤酒與葡萄酒桶，是城堡內現存最古老的空間之一；2020 年整修為遊客咖啡館（<a class="ext-link" href="https://www.rct.uk/visit/windsor-castle/castle-cafe-at-windsor-castle" target="_blank" rel="noopener">官方網站 ↗</a>）。</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏫 Eton College (伊頓公學)</h4>
+      <p>英國最著名的私立男子寄宿學校之一，創立於 1440 年，創辦人為英格蘭國王 Henry VI。歷史上培養過多位英國首相，包括 David Cameron 與 Boris Johnson。它是中學，不是一般意義上的大學 (college)。</p>
+      <p><strong>參觀提醒：</strong>Eton College 是運作中的學校，不是開放的博物館，不能假設可自由進入校舍或禮拜堂；以外圍與 Eton High Street 散步為主。</p>
+      <ul>
+        <li><strong>Eton College's free museums</strong>（<a class="ext-link" href="https://collections.etoncollege.com/museums/museum-of-eton-life/" target="_blank" rel="noopener">官方網站 ↗</a>）：開放時間為週日下午 Sunday afternoons between 1:30 and 4:00 PM。</li>
+        <li><strong>Exhibitions</strong>（<a class="ext-link" href="https://collections.etoncollege.com/whats-on/future-exhibitions/" target="_blank" rel="noopener">官方網站 ↗</a>）：<strong style="color:#1d4ed8;">By appointment</strong>；可寄信至 collections@etoncollege.org.uk 或致電 01753 370 590 洽詢平日安排。<br>
+        Picturing Eton（Verey Gallery）：展覽日期 26 September 2026 – 17 April 2027，開放時間為週日 1:30 PM – 4:00 PM，或依預約。</li>
+      </ul>
+    </div>
+
+    <div class="map-figure">
+      <div class="map-scroll">
+        <svg class="map-svg" viewBox="0 0 1000 800" width="1000" height="800" font-family="Arial, Helvetica, sans-serif">
+          <defs>
+            <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+              <feDropShadow dx="1" dy="2" stdDeviation="2.5" flood-color="#1e293b" flood-opacity="0.18" />
+            </filter>
+            <pattern id="parkHatch" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="16" stroke="#bbf7d0" stroke-width="2" />
+            </pattern>
+            <linearGradient id="thamesGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#38bdf8" />
+              <stop offset="50%" stop-color="#0ea5e9" />
+              <stop offset="100%" stop-color="#38bdf8" />
+            </linearGradient>
+          </defs>
+
+          <rect width="1000" height="800" fill="#f8fafc" />
+
+          <path d="M 590 325 Q 775 285 960 325 L 960 760 L 605 760 Q 565 550 590 325 Z" fill="#dcfce7" />
+          <path d="M 590 325 Q 775 285 960 325 L 960 760 L 605 760 Q 565 550 590 325 Z" fill="url(#parkHatch)" opacity="0.5" />
+          <text x="795" y="560" fill="#15803d" font-size="18" font-weight="bold" letter-spacing="2" opacity="0.7">HOME PARK</text>
+
+          <path d="M 60 370 Q 200 350 330 340 L 310 470 L 80 480 Z" fill="#dcfce7" />
+          <text x="145" y="425" fill="#15803d" font-size="13" font-weight="bold" opacity="0.8">Alexandra Gardens</text>
+
+          <path d="M 380 20 L 940 20 L 940 230 Q 700 220 450 180 Z" fill="#dcfce7" />
+          <text x="640" y="95" fill="#15803d" font-size="15" font-weight="bold" letter-spacing="1" opacity="0.75">ETON PLAYING FIELDS</text>
+
+          <rect x="315" y="585" width="110" height="60" rx="8" fill="#dcfce7" />
+          <text x="370" y="620" fill="#15803d" font-size="11" font-weight="bold" text-anchor="middle">Bachelor's Acre</text>
+
+          <path d="M -20 355 Q 180 345 355 315 Q 520 285 710 250 Q 860 225 1020 265" fill="none" stroke="url(#thamesGrad)" stroke-width="46" stroke-linecap="round" />
+          <path d="M -20 355 Q 180 345 355 315 Q 520 285 710 250 Q 860 225 1020 265" fill="none" stroke="#bae6fd" stroke-width="4" stroke-dasharray="18,14" opacity="0.7" />
+
+          <text x="160" y="352" fill="#ffffff" font-size="14" font-weight="bold" letter-spacing="3" transform="rotate(-5, 160, 352)">RIVER THAMES</text>
+          <text x="720" y="258" fill="#ffffff" font-size="14" font-weight="bold" letter-spacing="3" transform="rotate(-10, 720, 258)">RIVER THAMES</text>
+
+          <g stroke="#cbd5e1" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 110 20 L 140 350 L 130 560 L 150 780" />
+            <path d="M 435 40 L 420 180 L 385 310 L 362 455 L 395 555 L 475 635 L 495 780" />
+            <path d="M 380 365 L 540 330 L 760 275 L 980 285" />
+            <path d="M 378 505 L 250 540 L 135 555" />
+            <path d="M 475 635 L 555 620 L 580 780" />
+            <path d="M 435 90 L 320 50 L 240 20" />
+          </g>
+
+          <g stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 110 20 L 140 350 L 130 560 L 150 780" stroke="#fef08a" />
+            <path d="M 435 40 L 420 180 L 385 310 L 362 455 L 395 555 L 475 635 L 495 780" />
+            <path d="M 380 365 L 540 330 L 760 275 L 980 285" />
+            <path d="M 378 505 L 250 540 L 135 555" />
+            <path d="M 475 635 L 555 620 L 580 780" />
+            <path d="M 435 90 L 320 50 L 240 20" />
+          </g>
+
+          <line x1="555" y1="620" x2="585" y2="780" stroke="#16a34a" stroke-width="16" opacity="0.25" />
+          <line x1="555" y1="620" x2="585" y2="780" stroke="#ffffff" stroke-width="5" />
+          <text x="595" y="715" fill="#15803d" font-size="11" font-weight="bold" transform="rotate(79, 595, 715)">THE LONG WALK</text>
+
+          <rect x="372" y="294" width="26" height="36" rx="3" fill="#64748b" transform="rotate(-14, 385, 312)" />
+          <text x="310" y="296" fill="#334155" font-size="10" font-weight="bold">Windsor Bridge</text>
+          <text x="315" y="308" fill="#64748b" font-size="9">(Pedestrian)</text>
+
+          <path d="M 40 250 Q 170 280 235 465" fill="none" stroke="#475569" stroke-width="4" />
+          <path d="M 40 250 Q 170 280 235 465" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6,6" />
+
+          <path d="M 980 215 Q 760 225 460 335" fill="none" stroke="#475569" stroke-width="4" />
+          <path d="M 980 215 Q 760 225 460 335" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6,6" />
+
+          <g filter="url(#shadow)">
+            <path d="M 378 398 L 582 372 L 602 512 L 502 545 L 392 505 Z" fill="#fef3c7" stroke="#d97706" stroke-width="3" />
+            <rect x="388" y="424" width="48" height="64" rx="4" fill="#f59e0b" />
+            <rect x="398" y="438" width="28" height="36" fill="#fef3c7" />
+            <circle cx="474" cy="452" r="32" fill="#d97706" stroke="#fffbeb" stroke-width="2.5" />
+            <circle cx="474" cy="452" r="19" fill="#b45309" />
+            <rect x="516" y="396" width="68" height="104" rx="4" fill="#f59e0b" />
+            <rect x="530" y="412" width="40" height="70" fill="#fef3c7" />
+          </g>
+          <text x="488" y="364" fill="#92400e" font-size="17" font-weight="bold" text-anchor="middle">WINDSOR CASTLE</text>
+          <text x="492" y="562" fill="#b45309" font-size="11" font-weight="bold" text-anchor="middle">St George's Chapel, Round Tower &amp; State Apartments</text>
+
+          <g filter="url(#shadow)">
+            <rect x="445" y="95" width="125" height="90" rx="6" fill="#e0e7ff" stroke="#4338ca" stroke-width="2.5" />
+            <rect x="460" y="110" width="95" height="24" rx="2" fill="#4f46e5" />
+            <rect x="460" y="145" width="38" height="30" rx="2" fill="#6366f1" />
+            <rect x="512" y="145" width="43" height="30" rx="2" fill="#6366f1" />
+          </g>
+          <text x="508" y="84" fill="#312e81" font-size="15" font-weight="bold" text-anchor="middle">ETON COLLEGE</text>
+          <text x="508" y="201" fill="#4338ca" font-size="11" font-weight="bold" text-anchor="middle">Historic Boarding School (Founded 1440)</text>
+
+          <g filter="url(#shadow)">
+            <rect x="195" y="392" width="152" height="44" rx="7" fill="#be185d" stroke="#ffffff" stroke-width="2" />
+            <text x="271" y="410" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">Duchess of Cambridge 酒館</text>
+            <text x="271" y="424" fill="#fce7f3" font-size="9" text-anchor="middle">3-4 Thames St • Opposite Castle</text>
+            <line x1="347" y1="416" x2="362" y2="420" stroke="#be185d" stroke-width="2.5" />
+            <circle cx="363" cy="420" r="4.5" fill="#be185d" stroke="#ffffff" stroke-width="1.5" />
+          </g>
+
+          <g filter="url(#shadow)">
+            <rect x="205" y="468" width="95" height="36" rx="6" fill="#dc2626" stroke="#ffffff" stroke-width="2" />
+            <text x="252" y="484" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">RAIL STATION</text>
+            <text x="252" y="497" fill="#fee2e2" font-size="9" text-anchor="middle">GWR (Slough)</text>
+          </g>
+          <text x="252" y="518" fill="#991b1b" font-size="12" font-weight="bold" text-anchor="middle">Windsor &amp; Eton</text>
+          <text x="252" y="531" fill="#991b1b" font-size="12" font-weight="bold" text-anchor="middle">Central Station</text>
+
+          <g filter="url(#shadow)">
+            <rect x="425" y="314" width="95" height="36" rx="6" fill="#dc2626" stroke="#ffffff" stroke-width="2" />
+            <text x="472" y="330" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">RAIL STATION</text>
+            <text x="472" y="343" fill="#fee2e2" font-size="9" text-anchor="middle">SWR (London)</text>
+          </g>
+          <text x="530" y="324" fill="#991b1b" font-size="12" font-weight="bold">Windsor &amp; Eton</text>
+          <text x="530" y="337" fill="#991b1b" font-size="12" font-weight="bold">Riverside Station</text>
+
+          <path d="M 300 486 L 372 486 L 382 480 L 362 455 L 385 310 L 420 180 L 445 150" fill="none" stroke="#ea580c" stroke-width="4.5" stroke-dasharray="10,7" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 388 456 L 366 446 L 363 424" fill="none" stroke="#e11d48" stroke-width="4.5" stroke-dasharray="6,4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="388" cy="456" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="1.5" />
+          <path d="M 455 350 L 380 365 L 372 405" fill="none" stroke="#0d9488" stroke-width="4" stroke-dasharray="6,6" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 405 555 L 475 635 L 555 620 L 580 760" fill="none" stroke="#9333ea" stroke-width="4" stroke-dasharray="8,6" stroke-linecap="round" stroke-linejoin="round" />
+
+          <g filter="url(#shadow)">
+            <rect x="278" y="435" width="76" height="19" rx="9.5" fill="#e11d48" />
+            <text x="316" y="448" fill="#ffffff" font-size="9.5" font-weight="bold" text-anchor="middle">Castle → Pub 2m</text>
+            <rect x="310" y="492" width="66" height="19" rx="9.5" fill="#ea580c" />
+            <text x="343" y="505" fill="#ffffff" font-size="9.5" font-weight="bold" text-anchor="middle">3 min walk</text>
+            <rect x="285" y="232" width="104" height="22" rx="11" fill="#ea580c" />
+            <text x="337" y="246" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">12-15 min walk</text>
+            <rect x="405" y="362" width="72" height="20" rx="10" fill="#0d9488" />
+            <text x="441" y="375" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">5 min walk</text>
+            <rect x="425" y="648" width="98" height="22" rx="11" fill="#9333ea" />
+            <text x="474" y="662" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">Long Walk (10m)</text>
+          </g>
+
+          <g fill="#475569" font-size="11" font-weight="bold">
+            <text x="406" y="245" transform="rotate(-75, 406, 245)">Eton High St</text>
+            <text x="353" y="395" transform="rotate(-80, 353, 395)">Thames St</text>
+            <text x="366" y="535" transform="rotate(55, 366, 535)">High St</text>
+            <text x="422" y="602" transform="rotate(47, 422, 602)">Sheet St</text>
+            <text x="245" y="553" transform="rotate(-17, 245, 553)">Peascod St</text>
+            <text x="640" y="315" transform="rotate(-14, 640, 315)">Datchet Rd (B470)</text>
+            <text x="122" y="200" transform="rotate(-85, 122, 200)">Royal Windsor Way (A332)</text>
+          </g>
+
+          <g filter="url(#shadow)">
+            <rect x="24" y="24" width="275" height="82" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+            <text x="42" y="54" fill="#0f172a" font-size="20" font-weight="bold">Windsor &amp; Eton, UK</text>
+            <text x="42" y="75" fill="#475569" font-size="12">Landmarks, Dining, Rail &amp; Walking Routes</text>
+            <text x="42" y="93" fill="#94a3b8" font-size="10">Schematic Visitor Map • Not to Exact Scale</text>
+          </g>
+
+          <g transform="translate(935, 65)" filter="url(#shadow)">
+            <circle cx="0" cy="0" r="26" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+            <polygon points="0,-18 5,0 0,-4 -5,0" fill="#dc2626" />
+            <polygon points="0,18 5,0 0,4 -5,0" fill="#64748b" />
+            <text x="0" y="-20" fill="#0f172a" font-size="10" font-weight="bold" text-anchor="middle">N</text>
+          </g>
+
+          <g filter="url(#shadow)">
+            <rect x="24" y="556" width="275" height="222" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" />
+            <text x="40" y="580" fill="#0f172a" font-size="13" font-weight="bold">MAP LEGEND</text>
+            <line x1="40" y1="588" x2="280" y2="588" stroke="#e2e8f0" stroke-width="1" />
+            <rect x="40" y="598" width="18" height="12" rx="2" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+            <text x="68" y="608" fill="#334155" font-size="11" font-weight="bold">Major Historic Landmarks</text>
+            <rect x="40" y="619" width="18" height="12" rx="3" fill="#be185d" />
+            <text x="68" y="629" fill="#334155" font-size="11" font-weight="bold">Duchess of Cambridge 酒館</text>
+            <rect x="40" y="640" width="18" height="12" rx="3" fill="#dc2626" />
+            <text x="68" y="650" fill="#334155" font-size="11" font-weight="bold">National Rail Stations</text>
+            <line x1="40" y1="666" x2="58" y2="666" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round" />
+            <line x1="40" y1="666" x2="58" y2="666" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+            <text x="68" y="670" fill="#334155" font-size="11" font-weight="bold">Main Roads &amp; High Streets</text>
+            <line x1="40" y1="687" x2="58" y2="687" stroke="#e11d48" stroke-width="3.5" stroke-dasharray="5,3" />
+            <text x="68" y="691" fill="#334155" font-size="11" font-weight="bold">Castle → Duchess of Cambridge 酒館</text>
+            <line x1="40" y1="708" x2="58" y2="708" stroke="#ea580c" stroke-width="3.5" stroke-dasharray="5,3" />
+            <text x="68" y="712" fill="#334155" font-size="11" font-weight="bold">Main Walk: Central → Castle → Eton</text>
+            <line x1="40" y1="729" x2="58" y2="729" stroke="#0d9488" stroke-width="3.5" stroke-dasharray="4,3" />
+            <text x="68" y="733" fill="#334155" font-size="11" font-weight="bold">Riverside Station → Castle Link</text>
+            <line x1="40" y1="750" x2="58" y2="750" stroke="#9333ea" stroke-width="3.5" stroke-dasharray="5,3" />
+            <text x="68" y="754" fill="#334155" font-size="11" font-weight="bold">Scenic Walk to The Long Walk</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/12 (一) 參考時間表與執行提醒</h4>
+      <ul>
+        <li><strong>07:00–08:45：</strong>飯店早餐；準備水、點心與舒適步行鞋（當天步行量較多）。</li>
+        <li><strong>08:50–09:25：</strong>離開 H10，步行 10–15 分至 Waterloo Station；在站內買票或核對電子票、找月台。</li>
+        <li><strong>09:33：</strong>Waterloo 發車，直達 Windsor，約 56 分。</li>
+        <li><strong>10:29：</strong>抵達 Windsor &amp; Eton Riverside (WNR)；單程票約 £9。</li>
+        <li><strong>10:30–10:40：</strong>由車站步行上坡至 Windsor Castle（坡度較陡）。</li>
+        <li><strong>11:00–13:00：</strong>參觀 Windsor Castle：State Apartments、St George's Chapel（視當日開放而定）與皇家收藏。</li>
+        <li><strong>13:00–14:15：</strong>午餐：Duchess of Cambridge 酒館，3–4 Thames Street, Windsor, Berkshire SL4 1PL；營業 12:00–23:00。</li>
+        <li><strong>14:15–16:30：</strong>步行過 Windsor Bridge 到 Eton：逛 Eton High Street (伊頓大街)、Eton College (伊頓公學) 外圍。</li>
+        <li><strong>16:30–16:50：</strong>步行回 Windsor &amp; Eton Riverside 站。</li>
+        <li><strong>16:53／17:23：</strong>搭直達車回 Waterloo；16:53 班較趕，17:23 班較從容。</li>
+        <li><strong>約 18:00–18:30：</strong>抵達 London Waterloo，休息後 20:00 前往晚餐。</li>
+      </ul>
+      <p class="cultural-note-footer"><strong>備註：</strong>實際班次與票價以 <a class="ext-link" href="https://www.southwesternrailway.com" target="_blank" rel="noopener">South Western Railway ↗</a>（London Waterloo 至 Windsor 的實際營運業者）與 <a class="ext-link" href="https://www.nationalrail.co.uk" target="_blank" rel="noopener">National Rail ↗</a>（全國鐵路資訊）查詢為準。</p>
+      <p>星期一安排 Windsor Castle (溫莎城堡)，因城堡現行週二、三關閉；St George's Chapel (聖喬治禮拜堂) 週日不開放一般觀光。</p>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 4 晚）</span>
+        <span class="stay-tag">備選團參考：Windsor Castle &amp; Oxford Small Group Tour（<a class="ext-link" href="https://evanevanstours.com/en-gb/tours/windsor-castle-oxford-small-group-tour" target="_blank" rel="noopener">官方購票網站 ↗</a>，£129）</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>午餐：</strong>Duchess of Cambridge，3–4 Thames Street, Windsor SL4 1PL（£20–30／人，建議訂位）。</div>
+        <div><strong>晚餐：</strong>Olivelli Waterloo，61 The Cut, London SE1 8LL（預約目標 20:00，可調整）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/13)：06:15–06:40 早餐 ｜ 06:50 前往 Victoria Coach Station (08:00 登車、08:30 出發)</div>
+    </div>
+  </article>
+
+  <!-- DAY 5 -->
+  <article id="day5" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 5 · 2027/04/13 (週二) · 當地一日團</span>
+      <h2>Stonehenge (巨石陣) ＋ Bath (巴斯) 當地一日團</h2>
+      <div class="day-route">H10 London Waterloo ➔ Victoria Coach Station (164 Buckingham Palace Road, 08:00 登車 / 08:30 出發) ➔ Stonehenge (巨石陣) ➔ Bath (巴斯)：Roman Baths (羅馬浴場)・Bath Abbey (巴斯修道院) ➔ 返回 London (倫敦) ➔ Dinner</div>
+    </div>
+
+    <div class="narrative">
+      <h2>🚌 巴士一日遊</h2>
+      <p>跟 tour operator 購買 Tour + Entry 較划算（自行於官網分別購買兩處入場券，至少 £54 以上，且個別場次時間較難配合團車節奏）。</p>
+      <h3>Operator: Premium Tours (Recommanded by ChatGPT and Gemini based on itinerary)</h3>
+      Location, details from <a class="ext-link" href="https://www.tripadvisor.co.uk/AttractionProductReview-g186338-d11447332-Stonehenge_and_Bath_Tour_from_London-London_England.html" target="_blank" rel="noopener">TripAdvior</a>:<br>
+      164 Buckingham Palace Road, Victoria, London, SW1W 9TP <a class="ext-link" href="https://www.google.com/maps/search/?api=1&query=51.4924955%2C-0.14865989999999998" target="_blank" rel="noopener">Google Map</a>, approximately 7 minute walk from Victoria Underground and Railway station. Tour departs inside the building at Gate 19 at 8:15am (Boarding starts at 8:00am)
+
+    </div>
+
+    <div class="cultural-note">
+      <h4>🗿 Stonehenge（巨石陣）參觀 
+      （<a class="ext-link" href="https://www.english-heritage.org.uk/visit/places/stonehenge/" target="_blank" rel="noopener">官方網站 ↗</a>）</h4>
+            <ul>
+        <li><strong>Audio Tour：</strong>免費下載 <a class="ext-link" href="https://www.english-heritage.org.uk/visit/places/stonehenge/plan-your-visit/stonehenge-audio-guides/" target="_blank" rel="noopener">audio tour ↗</a>，提供 12 種語言。</li>
+        <li><strong>Orientation map：</strong><a class="ext-link" href="https://www.english-heritage.org.uk/siteassets/home/visit/group-visits/_group-visit-site-webpages/stonehenge/map_stonehenge-orientation.pdf" target="_blank" rel="noopener">Stonehenge orientation map ↗</a></li>
+        <li><strong>Understand Stonehenge：</strong><a class="ext-link" href="https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/" target="_blank" rel="noopener">官方網站 ↗</a></li>
+        <li><strong>Discover more about the Stonehenge：</strong><a class="ext-link" href="https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/stone-circle/stones-of-stonehenge/" target="_blank" rel="noopener">官方網站 ↗</a></li>
+        <li>有門票，可以進入巨石陣（Stonehenge）的石柱圓環區域，沿著指定步道近距離環繞整個巨石陣參觀。無票，則只能在付費參觀區外的公共觀景點遠遠欣賞巨石陣</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>♨️ Roman Baths 考觀</h4>
+      <ul>
+        <li><strong>到達與安檢</strong>（<a class="ext-link" href="https://www.romanbaths.co.uk/visit" target="_blank" rel="noopener">官方網站 ↗</a>）：僅允許容量上限 30L 以內（約 50×30×20 cm）的後背包攜帶入內。</li>
+        <li><strong>Audioguides：</strong>包含於入場門票內。</li>
+        <li><strong>Bath Abbey (巴斯修道院)：</strong>緊鄰 The Roman Baths，一般觀光入內門票為 <strong>£9.00</strong>；建議停留至少 45 分鐘參觀 Bath Abbey。 <font color="red">團只給 30分時， 時間不允許入內參觀</font><br>
+          Bath Abbey is an Anglican parish church and former Benedictine monastery in Bath, Somerset, England. Founded in the 7th century, it was reorganised in the 10th century and rebuilt in the 12th and 16th centuries.</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/13 (二) 參考時間表與執行提醒</h4>
+      Location, details from <a class="ext-link" href="https://www.tripadvisor.co.uk/AttractionProductReview-g186338-d11447332-Stonehenge_and_Bath_Tour_from_London-London_England.html" target="_blank" rel="noopener">TripAdvior</a>. max 75 travellers
+      <ul>
+        <li><strong>06:15–06:40：</strong>早餐（前晚先備好）</li>
+        <li><strong>06:40–06:50：</strong>整裝、離開飯店；帶門票憑證、水、點心、外套</li>
+        <li><strong>06:50–07:50：</strong>前往 Victoria Coach Station <a class="ext-link" href="https://www.google.com/maps/search/?api=1&query=51.4924955%2C-0.14865989999999998" target="_blank" rel="noopener">Google Map</a>：Bakerloo 北行至 Embankment，轉 District 西行至 Victoria，步行 15–20 分鐘至 164 Buckingham Palace Road。<strong>不是火車站。</strong></li>
+        <li><strong>07:50–08:00：</strong>找 Gate 19、報到、登車（08:00 開始）</li>
+        <li><strong>08:30</strong>發車。</li>
+        <li><strong>隨團時段：</strong>Stonehenge (巨石陣) 停留約 90 mins</li>
+        <li>經過 Pulteney Bridge (普爾特尼橋)</li>
+        <li>經過 No. 1 Royal Crescent</li>
+        <li><strong>隨團時段：</strong> Bath Abbey 停留約 30 mins.</li>
+        <li><strong>隨團時段：</strong>The Roman Baths (羅馬浴場) 停留約 90 分鐘（古羅馬浴場、神廟遺址及文物，含門票版本，此處不可下水）：
+          <table class="ref-table">
+            <colgroup>
+              <col style="width: 30%;">
+              <col style="width: 70%;">
+            </colgroup>
+            <thead>
+              <tr><th>Time</th><th>Area</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>20 min</td><td>Great Bath and surrounding Roman architecture</td></tr>
+              <tr><td>15 min</td><td>Sacred Spring and Temple area</td></tr>
+              <tr><td>20 min</td><td>Roman bathing rooms and heated floors</td></tr>
+              <tr><td>30 min</td><td>Museum and archaeological collections</td></tr>
+            </tbody>
+          </table>
+        </li>
+        <li><strong>約 19:00–19:30：</strong>返回 Gloucester Road Station 、晚餐（可選 Waterloo 周邊或 M&amp;S Foodhall 外帶）。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 5 晚）</span>
+        <span class="stay-tag">一日遊團待預訂</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>團費：</strong>£128／人（打折價)</div>
+        <div><strong>自行購買：</strong>Bath Abbey (巴斯修道院) 一般入場 £9</div>
+        <div><strong>晚餐：</strong>Waterloo 周邊簡餐或 M&amp;S Foodhall（視回程時間調整）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/14)：07:00–08:00 飯店早餐 ｜ 08:00 前往 Tower of London (倫敦塔)（09:00 目標入場）</div>
+    </div>
+  </article>
+
+  <!-- DAY 6 -->
+  <article id="day6" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 6 · 2027/04/14 (週三)</span>
+      <h2>Tower of London (倫敦塔)、Tower Bridge (塔橋)、Borough Market 與 St Paul's Cathedral (聖保羅大教堂)</h2>
+      <div class="day-route">Tower of London (倫敦塔) 與 Crown Jewels (王冠珠寶) ➔ Tower Bridge (塔橋) 過橋 ➔ Borough Market (波羅市集) ➔ Millennium Bridge (千禧橋) ➔ St Paul's Cathedral (聖保羅大教堂) ➔ Shakespeare's Globe (莎士比亞環球劇場外觀) ➔ Honest Burgers Waterloo</div>
+    </div>
+
+    <div class="narrative">
+      <p><strong>1.</strong> 星期三前往 Tower of London (倫敦塔，<a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/" target="_blank" rel="noopener">官方網站 ↗</a>)（目標 09:00 入場，參觀至 11:00），優先參觀 The Crown Jewels (王冠珠寶)，再看 White Tower (白塔) 等區域；入場票含王冠珠寶與 Yeoman Warder tour。</p>
+      <p><strong>Yeoman Warder tours</strong>（<a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/whats-on/yeoman-warder-tours/" target="_blank" rel="noopener">官方網站 ↗</a>）：Tuesday to Saturday 首場導覽於 10:00 開始，每 30 分鐘一班（末班 14:30；週三為平日場次），無法事先預約，於主入口附近的 Bell Tower 集合。</p>
+      <p><strong>2.</strong> 🌉 上午 11:00 步行至 Tower Bridge（塔橋，<a class="ext-link" href="https://www.towerbridge.org.uk" target="_blank" rel="noopener">官方網站 ↗</a>），沿下層人行步道免費過橋欣賞泰晤士河景致（若想登高走玻璃地板步道與引擎室，可現場或線上加購 Entry to Tower Bridge 成人 £18.00 / 60+ £13.50，<a class="ext-link" href="https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge" target="_blank" rel="noopener">官方購票網站 ↗</a>）。</p>
+      <ul>
+        <li><strong>Bridge Lifts：</strong>Tower Bridge 每年開合超過 500 次，可至<a class="ext-link" href="https://www.towerbridge.org.uk/bridge-lifts" target="_blank" rel="noopener">開橋時刻頁 ↗</a>查詢最新時段。</li>
+      </ul>
+
+      <p><strong>3.</strong> 11:30 沿南岸步行至 Borough Market (波羅市集，<a class="ext-link" href="https://boroughmarket.org.uk/visit-us/" target="_blank" rel="noopener">官方網站 ↗</a>) 午餐（La Tua Pasta 熱食區，或市場攤位自選，<a class="ext-link" href="https://boroughmarket.org.uk/visit-us/#split-content-block_600303ec493ee" target="_blank" rel="noopener">Map ↗</a>），避開 12:30 後的上班族尖峰。週三開放時間：10:00–17:00，地址：8 Southwark Street, London SE1 1TL。</p>
+      
+      <p><strong>4.</strong> ⛪ 餐後沿河岸步行過 Millennium Bridge (千禧橋) 至 <strong>St Paul's Cathedral (聖保羅大教堂) (<a <a class="ext-link" href="StPaulC.html" target="_blank" rel="noopener" >參觀重點</a>)</strong>（<a class="ext-link" href="https://www.stpauls.co.uk/planning-your-visit" target="_blank" rel="noopener">官方網站 ↗</a>），目標 13:30 入場參觀主堂大殿（Cathedral Floor）與地下墓室（Crypt），含多媒體導覽器（平日最後觀光入場為 16:00，16:30 閉館）。</p>
+
+      <p><strong>5.</strong> 🎭 15:15 離開聖保羅大教堂，走回千禧橋至南岸 <strong>Shakespeare's Globe (莎士比亞環球劇場)</strong>，地址：21 New Globe Walk, SE1 9DT（<a class="ext-link" href="https://www.shakespearesglobe.com/visit/opening-hours/" target="_blank" rel="noopener">官方網站 ↗</a>），欣賞木構圓形劇場外觀與河岸散步（若臨時想入內參加 90 分鐘 <a class="ext-link" href="https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/" target="_blank" rel="noopener">Globe Theatre Guided Tour ↗</a>，成人 £31，最晚場次通常為 16:00/16:30，依官網當日場次為準）。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏰 Tower of London（倫敦塔）與 👑 Crown Jewels（王冠珠寶）</h4>
+      <p>它不只是一座古城堡，更是英國王室歷史、王位爭奪、政治陰謀、監禁與處決故事的集中地。</p>
+      <ul>
+        <li>一般票 £38（65+ 優惠票 £30.30）</li>
+        <li><strong>👑 The Crown Jewels（英國王冠珠寶）</strong>（<a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/whats-on/the-crown-jewels/" target="_blank" rel="noopener">官方網站 ↗</a>）</li>
+        <li><strong>🏰 White Tower（白塔）</strong></li>
+        <li><strong>🛡️ Tour the Tower of London with a famous Yeoman Warder：</strong>Yeoman Warders（亦稱 Beefeaters）負責守衛倫敦塔及執行相關職務，導覽自主入口附近的 Bell Tower 出發，分享千年歷史故事（<a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/history-and-stories/yeoman-warders-at-the-tower-of-london/" target="_blank" rel="noopener">官方網站 ↗</a>）。</li>
+        <li><strong>🌿 Tower Green（塔內綠地及處決紀念地）：</strong>Anne Boleyn（安妮・博林，亨利八世第二任王后，1536 年處決）、Catherine Howard（凱瑟琳・霍華德，亨利八世第五任王后，1542 年處決）、Lady Jane Grey（珍・格雷，1554 年處決）。</li>
+        <li><strong>🗝️ Bloody Tower（血腥塔）：</strong>最著名的故事為「塔中兩位王子」（Princes in the Tower）——Edward V（愛德華五世）與弟弟 Richard（理查）於 1483 年被安置在倫敦塔後神秘失蹤，至今仍為歷史未解之謎。</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>⛪ St Paul's Cathedral (聖保羅大教堂)</h4>
+      <p>是倫敦教區（Diocese of London）的 Cathedral， 也是 Church。它是主教座堂。屬於英國聖公會（Church of England），不是羅馬天主教（Roman Catholic Church）。 (<a <a class="ext-link" href="StPaulC.html" target="_blank" rel="noopener" >參觀重點</a>)</p>
+      <p>The tickets give you access to the Cathedral Floor and Crypt, the Dome Galleries  (<a class="ext-link" href="https://www.stpauls.co.uk/guided-and-self-guided-tours" target="_blank" rel="noopener">導覽 ↗</a>)</p>
+      <ul>
+        <li><strong>Highlights Tour</strong> Free for ticket holders between 11am and 3pm，當天到 Guiding Desk 報名，名額視乎現場安排<br>
+        導覽時間約 20–30 分鐘，由英文導覽員帶領，介紹教堂的歷史、建築及重要特色。</li>
+        <li><strong>Cathedral floor and Crypt tour (90 mins)</strong> Free for ticket holders.<br>
+          When: Monday to Saturday at various times usually between 11am and 3pm.  <font color="red">導覽時間不固定，碰運氣!!</font><br>
+          How to book: On the day, subject to availability – ask at the Guiding Desk <br>
+          Our more extensive Cathedral tour covers the Cathedral Floor and Crypt, as well as the Geometric Staircase and the Quire – areas not usually open to visitors.
+        </li>
+        <li><strong>Treasures tour (60 mins)</strong> Price: £16 at 10:00, 不能參加<br></li>
+        <li>Bags maximum  45cm x 30cm x 25cm including handles, wheels and pockets cannot be brought into the Cathedral. <font color=red>There is no cloakroom facility</font></li>
+        
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/14 (三) 參考時間表與優先序</h4>
+      <ul>
+        <li><strong>07:00–08:00：</strong>飯店早餐（備水及小點心）。</li>
+        <li><strong>08:00–08:40：</strong>前往 Tower of London (倫敦塔)：Lambeth North 搭 Bakerloo 北行至 Embankment (堤岸站)，轉 District (區域線) 東行至 Tower Hill (塔丘站)，再步行 5–10 分鐘。</li>
+        <li><strong>08:45–09:00：</strong>安檢、候場（星期三目標 09:00 首場入場）。</li>
+        <li><strong>09:00–09:50：</strong>Crown Jewels (王冠珠寶)；一開門先看王冠珠寶避開人潮，再看白塔等。</li>
+        <li><strong>10:00–10:45：</strong>Yeoman Warder tour（目標 10:00 首場，於 Bell Tower 集合）。</li>
+        <li><strong>10:45–11:00：</strong>Explore the Ravens, Tower Green and exterior highlights。</li>
+        <li><strong>11:00–11:25：</strong>步行過 Tower Bridge (塔橋) 下層步道至南岸（免費；若加購玻璃步道展覽 £18 則預留 45–60 分鐘並順延後續時段）。</li>
+        <li><strong>11:25–12:45：</strong>沿 Tooley Street 步行至 Borough Market (波羅市集)，趁午餐尖峰前享用 La Tua Pasta 或市場攤位美食（每人 £15–25）。</li>
+        <li><strong>12:45–13:15：</strong>沿泰晤士河南岸經過 Clink Street 步行過 Millennium Bridge (千禧橋) 至 St Paul's Cathedral (聖保羅大教堂)。</li>
+        <li><strong>13:15–13:30：</strong>St Paul's Cathedral 驗票與安檢。</li>
+        <li><strong>13:30–15:15：</strong>參觀 St Paul's Cathedral (聖保羅大教堂)：主堂大殿（Cathedral Floor）與地下墓室（Crypt），不登塔。</li>
+        <li><strong>15:15–16:15：</strong>走回 Millennium Bridge 至南岸 Shakespeare's Globe (莎士比亞環球劇場) 欣賞外觀與禮品店，之後沿南岸散步或搭車返回 H10 休息。</li>
+        <li><strong>19:15–20:45：</strong>晚餐：步行前往 Honest Burgers Waterloo（39 The Cut，預約 19:30，每人 £15–25）。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：H10 London Waterloo（第 6 晚）</span>
+        <span class="stay-tag">倫敦塔＋聖保羅入內 · 塔橋與環球劇場以外觀為主</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>午餐：</strong>La Tua Pasta 波羅市集熱食區（11:30 避開尖峰）。</div>
+        <div><strong>晚餐：</strong>Honest Burgers Waterloo，39 The Cut（19:30）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (4/15)：06:45–07:30 早餐 ｜ 07:30–08:00 退房 ｜ 08:00 預約接送前往 Heathrow (希斯洛)</div>
+    </div>
+  </article>
+
+  <!-- DAY 7 -->
+  <article id="day7" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 7 · 2027/04/15 (週四)</span>
+      <h2>退房，前往 Heathrow (希斯洛機場) 返美</h2>
+      <div class="day-route">H10 London Waterloo 退房 ➔ Heathrow Airport (LHR / 希斯洛機場，10:00 前抵達目標) ➔ 13:00 LHR → SFO 16:05</div>
+    </div>
+
+    <div class="narrative">
+      <p>上午完成退房與機場接送：建議預先約車於 08:00 在 H10 大廳集合，07:50 前完成退房，10:00 前抵達正確航廈（長途航班依 Heathrow 建議提前三小時抵達，航空公司規定優先）。航空公司與航廈尚未提供，因此本版不猜航廈、登機門或機場餐廳名稱。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🕒 4/15 (四) 參考時間表</h4>
+      <ul>
+        <li><strong>06:45–07:30：</strong>早餐（若飯店尚未供餐，預備外帶早餐）。</li>
+        <li><strong>07:30–08:00：</strong>最後整理、退房；護照、手機、充電器、行李逐項確認。</li>
+        <li><strong>08:00–10:00：</strong>預約接送至 Heathrow，每車每趟先預留 £100–180（依車型、人數、行李與等待條件詢價）。</li>
+        <li><strong>10:00–11:15：</strong>報到、托運、安檢。</li>
+        <li><strong>11:15–11:45：</strong>機場輕午餐（每人 £15–25；依確定航廈選英式／歐式簡餐及標示素食餐點）。</li>
+        <li><strong>11:45–12:15：</strong>前往登機門（以機場螢幕與登機證為準）。</li>
+        <li><strong>12:15–13:00：</strong>候機、登機。</li>
+        <li><strong>13:00：</strong>LHR → SFO 起飛；若需要機上素食餐，向航空公司提前申請。</li>
+        <li><strong>16:05：</strong>抵達 San Francisco (舊金山 SFO)，舊金山當地時間。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🎒 同行者隨身資訊</span>
+        <span class="stay-tag">離線截圖・集合點・聯絡電話</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>飯店：</strong>H10 London Waterloo｜+44 20 7928 4062</div>
+        <div><strong>地址：</strong>284–302 Waterloo Road, London SE1 8RQ</div>
+        <div><strong>插座：</strong>英國為 Type G，請攜帶相容轉接頭。</div>
+        <div><strong>印前可手填：</strong>航空公司／航班號 ____________ 出發航廈 ________</div>
+        <div><strong>接送公司／電話：</strong>____________ 同行聯絡人：____________</div>
+      </div>
+      <div class="schedule-strip">✈️ 若返程改公共交通：早餐改 06:00–06:30，06:30–07:00 退房，07:15 離開，09:30 前到航廈為目標。</div>
+    </div>
+  </article>
+
+  <!-- APPENDIX 1: COMBINED SEVEN-DAY BUDGET -->
+  <section id="appendix1" class="preface-box" style="border-left-color: var(--maple-gold);">
+    <h2 style="color: var(--maple-gold);">附錄一：倫敦七日旅行預算總覽（每人／GBP）</h2>
+    <p>每人英鎊（GBP）估算。行程日期為 2027/4/9–4/15，共 7 天；下列均為規劃預留（Based on Official Prices from late 2026；同行若有 60+ 或 65+ 長者，多數景點可享敬老優惠票）。</p>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">一、景點門票、一日遊及城際火車</h3>
+    <table class="ref-table">
+      <thead><tr><th>項目</th><th>官方參考價格</th><th>每人預留</th><th>說明</th></tr></thead>
+      <tbody>
+        <tr><td>Westminster Abbey (西敏寺)</td><td>£32（65+ £29）</td><td>£35–40</td><td>成人一般觀光票；加購鑽禧展廊另加 £5。</td></tr>
+        <tr><td>St Paul's Cathedral (聖保羅大教堂)</td><td>£27（65+ £24）</td><td>£30–35</td><td>成人觀光票（含語音導覽）。</td></tr>
+        <tr><td>Tower of London (倫敦塔，含 Crown Jewels)</td><td>£38（65+ £30.30）</td><td>£40–45</td><td>一般票；不含遊船。</td></tr>
+        <tr><td>Tower Bridge (塔橋內部展覽)</td><td>£18（60+ £13.50）</td><td>£0–20</td><td>僅走橋面免費；若入內參觀玻璃步道則預留 £18–20。</td></tr>
+        <tr><td>Windsor Castle (溫莎城堡)</td><td>£33</td><td>£33</td><td>2027 預購一般入場；Great Kitchen Tour 另計。</td></tr>
+        <tr><td>Waterloo–Windsor 來回火車</td><td>約 £17.80</td><td>£18</td><td>South Western Railway；實際票價依購票日期及票種而定。</td></tr>
+        <tr><td>Stonehenge (巨石陣)＋Bath (巴斯) 一日遊</td><td>£132</td><td>£142</td><td>含 Stonehenge 與 Roman Baths 入場（discount price £128）。</td></tr>
+        <tr><td>Roman Baths Guided Tour（羅馬浴場導覽）</td><td>約 £8</td><td>£8</td><td>依現有行程資料列入；請確認是否與團費所含服務重複。</td></tr>
+        <tr><td>Bath Abbey (巴斯修道院)</td><td>£9</td><td>£9</td><td>另行購票。</td></tr>
+        <tr><td>British Museum Out-of-hours Tour</td><td>£35</td><td>£35</td><td>大英博物館一般入場免費；此為付費非開放時段導覽。</td></tr>
+        <tr><td>British Museum Around the World in 90 Minutes</td><td>£15</td><td>£15–20</td><td>付費英文導覽。</td></tr>
+        <tr><td>UK Parliament Guided Tour</td><td>£40</td><td>£40</td><td>Palace of Westminster 國會預購導覽（現場 £43）。</td></tr>
+        <tr style="background-color:#f8fafc;font-weight:600;"><td>景點、團費及溫莎火車小計</td><td>—</td><td>£391–434</td><td>依是否加購塔橋內部展覽而定；未含下列選擇性 Globe Theatre 導覽。</td></tr>
+        <tr><td>Globe Theatre Guided Tour（選擇性）</td><td>£31</td><td>另加 £31</td><td>目前行程以外觀參觀為主；若決定入內導覽才加入。</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">二、餐飲預算（7 天）</h3>
+    <table class="ref-table">
+      <thead><tr><th>項目</th><th>每日估算</th><th>7 日每人預留</th><th>說明</th></tr></thead>
+      <tbody>
+        <tr><td>早餐</td><td>£4–9</td><td>£28–63</td><td>以 M&amp;S 超市簡單早餐、優格、水果、燕麥或麵包為估算。</td></tr>
+        <tr><td>午餐＋晚餐</td><td>£37–54</td><td>£259–378</td><td>Comfortable casual restaurant 等級；飲料、服務費及特別餐飲可能增加支出。</td></tr>
+        <tr style="background-color:#f8fafc;font-weight:600;"><td>餐飲合計</td><td>£41–63</td><td>£287–441</td><td>以 7 天計算；下午茶及額外點心不另含。</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">三、住宿費、倫敦市區交通與機場接送</h3>
+    <table class="ref-table">
+      <thead><tr><th>項目</th><th>每人預留</th><th>估算方式與備註</th></tr></thead>
+      <tbody>
+        <tr><td>H10 London Waterloo 住宿（3 間房 × 6 晚）</td><td>£457.50</td><td>三間房總價 £2,745；每房六晚 £915；六人平均每人 £457.50（每人每晚 £76.25）。假設 £2,745 為訂房確認頁的含稅總價，VAT 不再另加。</td></tr>
+        <tr><td>倫敦市區 Tube／Bus</td><td>£25–35</td><td>依 4/9–4/15 行程估算；多數景點步行串連，主要用於往返 West End、大英博物館、倫敦塔及旅行團集合點。2027 車資可能調整。</td></tr>
+        <tr><td>Heathrow 機場接送（單程共乘）</td><td>約 £14.92</td><td>接送報價 USD 116.51 ÷ 6 人 = 每人 USD 19.42；按約 1 USD = £0.7683 換算，整車約 £89.50，每人約 £14.92。此處只計一趟共乘接送。</td></tr>
+        <tr><td>4/13 Stonehenge＋Bath 團車</td><td>£0 另計</td><td>團費已列於一日遊項目；不重複計算團車交通。只把前往／離開 Victoria Coach Station 的市區交通納入 Tube／Bus 預算。</td></tr>
+        <tr><td>4/12 Waterloo–Windsor 來回火車</td><td>£18</td><td>已列入第一部分「景點、團費及溫莎火車小計」，不在此重複加總。</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">四、七日總預算合計</h3>
+    <table class="ref-table">
+      <thead><tr><th>預算類別</th><th>每人估算</th><th>計算說明</th></tr></thead>
+      <tbody>
+        <tr><td>住宿（3 間房 × 6 晚）</td><td>£457.50</td><td>£2,745 ÷ 6 人；每人每晚 £76.25。</td></tr>
+        <tr><td>景點門票、一日遊及溫莎來回火車</td><td>£391–431</td><td>已含 £18 溫莎來回火車。</td></tr>
+        <tr><td>餐飲（早餐、午餐、晚餐）</td><td>£287–441</td><td>7 天。</td></tr>
+        <tr><td>倫敦市區 Tube／Bus</td><td>£25–35</td><td>不含溫莎火車及團車。</td></tr>
+        <tr><td>Heathrow 共乘接送</td><td>約 £14.92</td><td>假設 USD 116.51 是六人共乘的一趟接送。</td></tr>
+        <tr style="background-color:#f8fafc;font-weight:700;"><td>七日預算總計（含住宿）</td><td>約 £1,189–1,393</td><td>不含選擇性 Globe 導覽；未計額外下午茶、購物及其他個人消費。</td></tr>
+        <tr><td>選擇性 Globe Theatre Guided Tour</td><td>另加 £31</td><td>若決定入內參觀，總額約 £1,220–1,424。</td></tr>
+      </tbody>
+    </table>
+
+    <div class="poem-card" style="margin-top:1.1rem;">
+      <h4>💷 建議準備金額與計算假設</h4>
+      <p>建議每人以 <strong>£1,450</strong> 作為含住宿的七日基本預算準備額，留約 £68 緩衝。六人合計約 £8,700。若安排選擇性 Globe Theatre 導覽，另加每人 £31。</p>
+      <p>機場接送目前只按 USD 116.51 的一趟、六人共乘計算。若此報價只涵蓋 4/9 接機，而 4/15 送機也需另付同等費用，則每人再增加約 £14.92，估算總額約 £2,204–1,408；建議每人準備約 £1,472。</p>
+      <p><strong>住宿稅費說明：</strong>英國旅館住宿一般適用 20% VAT，但面向消費者顯示的訂房總價通常已含 VAT；若 £2,745 是訂房確認頁的 Total price／含稅總額，不要再加 20%。截至 2026 年 12 月，英格蘭 Visitor Levy 法案仍在國會審議，倫敦是否及何時實施尚未確定；2027 年 4 月入住前，請再檢查飯店訂單的 Taxes and charges 欄位及飯店通知。</p>
+      <p>本總額已含所列住宿費，不含國際機票、購物、紀念品、額外下午茶、酒水、未列入行程的表演、旅行保險及個人支出。英鎊兌美元匯率與 2027 年實際票價均可能變動；訂購前請再次核對官方價格。</p>
+    </div>
+  </section>
+
+  <!-- APPENDIX 2: 門票與一日團-->
+  <section id="appendix2" class="preface-box" style="border-left-color: var(--pine-green);">
+    <h2 style="color: var(--pine-green);">附錄二：門票與一日遊 - 購票與訂位</h2>
+    <table class="ref-table">
+      <thead>
+        <tr><th style="width: 25%;">日期／要完成的預訂</th><th>確認內容、目標與連結</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>4/10 西敏寺</td>
+          <td>目標 09:00 首場。£32.00 Standard Sightseeing Ticket：<a class="ext-link" href="https://tickets.westminster-abbey.org/Ticketing/index" target="_blank" rel="noopener">官方購票 ↗</a>（一次開放3個月）</td>
+        </tr>
+        <tr>
+          <td>4/10 西敏寺 Verger-guided Tour</td>
+          <td>目標 10:00 or 10:30 (時間無法確定)。£10.00, can only be booked when you arrive at the Abbey. 
+            <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/what-to-see-and-do/guided-tours" target="_blank" rel="noopener">導覽 ↗</a><br>
+            Verger（ 約讀「VER-jer」）是英國聖公會教堂中的一種職務，譯作「教堂執事」或「教堂管理員」。
+          </td>
+        </tr>
+        <tr>
+          <td>4/10 西敏寺 加購（optional）</td>
+          <td>目標 09:30。£5.00 Diamond Jubilee Galleries Ticket（女王登基鑽禧紀念展廊）</td>
+        </tr>
+        <tr>
+          <td>4/10 UK Parliament</td>
+          <td>12:40pm Guided Tour of the Palace of Westminster（英國國會導覽）/ 6 人 £240-paid, 22 people group <font color=green>BOOKING REFERENCE 132077687</font> (<a class="ext-link"  href="https://tickets.parliament.uk/customerservice?returnUrl=%2Fcustomerservice%2Fdownloadtickets" target="_blank" rel="noopener">Download Tickets</a>)</td>
+        </tr>
+        <tr>
+          <td>4/11 British Museum (大英博物館)<br>
+          目標：11:30 （90 Minutes 導覽）</td>
+          <td>
+          08:50 An introduction to ancient Egypt / 2 人 £70-paid: <font color=green>Order number: 12077273</font>， 20 people group 
+ <a class="ext-link"  href="https://www.britishmuseum.org/events/out-hours-tour-introduction-ancient-egypt" target="_blank" rel="noopener">Tour Details</a><br>
+          08:50 Life and death in ancient Egypt / 4 人 £140-paid: <font color=green>Order number: 12077273</font>，14 people group 
+ <a class="ext-link" href="https://www.britishmuseum.org/events/out-hours-tour-life-and-death-ancient-egypt" target="_blank" rel="noopener">Tour Details</a><br>
+          11:30 Around the World in 90 Minutes 導覽：£15 <a class="ext-link" href="https://www.britishmuseum.org/events/around-world-90-minutes-tour" target="_blank" rel="noopener">官方售票 ↗</a> (20 people, 售票一次開放3個月）</td>
+        </tr>
+        <tr>
+          <td>4/12 Windsor Castle (溫莎城堡) ＋ Eton College (伊頓公學)</td>
+          <td>
+            1. <strong>火車票與時刻：</strong><a class="ext-link" href="https://www.southwesternrailway.com" target="_blank" rel="noopener">South Western Railway ↗</a>（<a class="ext-link" href="https://www.southwesternrailway.com/train-tickets/how-to-get-your-ticket/apple-pay" target="_blank" rel="noopener">Apple Pay 付款說明 ↗</a>；可用 SWR App）・<a class="ext-link" href="https://www.nationalrail.co.uk" target="_blank" rel="noopener">National Rail ↗</a>。<br>
+            2. 目標 11:00，£33.00 <strong>Windsor Castle Standard Admission 2027：</strong> <a class="ext-link" href="https://tickets.rct.uk/product/date" target="_blank" rel="noopener">官方售票 ↗</a>（場次每 30 分鐘一梯至 15:30）<br>
+            或 £42.00 Windsor Castle admission plus a Great Kitchen Tour <a class="ext-link" href="https://www.rct.uk/visit/windsor-castle#book_tickets" target="_blank" rel="noopener">官方售票 ↗</a>
+          </td>
+        </tr>
+        <tr>
+          <td>4/13 Stonehenge (巨石陣) ＋ Bath (巴斯)</td>
+          <td><font color=green>Reference Number: 1470471891<br>
+            Confirmation Number: 1852307487</font><br>
+            <font color="red">Free cancellation before 08:15 on 12 April (tour local time)</font><br>
+            Book Through Tripadvisor (<a class="ext-link" href="https://www.tripadvisor.co.uk/Bookings" target="_blank" rel="noopener">My Booking</a>), Your Apple Pay account will be automatically charged GBP £766.80 on April 11, 2027 (APP102026 code - total saved £85.20)<br>
+            Email and Tripadvisor account: pharoah2000@yahoo.com
+          </td>
+        </tr>
+        <tr>
+          <td>4/13 Bath Abbey (巴斯修道院)</td>
+          <td>確認有 35–45 分鐘入內空檔及開放，自購入場 £9.00（no Tower Tour）：<a class="ext-link" href="https://bathabbey.digitickets.co.uk/tickets" target="_blank" rel="noopener">官方購票 ↗</a></td>
+        </tr>
+        <tr>
+          <td>4/14 Tower of London (倫敦塔)</td>
+          <td>目標 09:00 一般入場（£38 / 65+ £30.30），The Crown Jewels (王冠珠寶) 和 Yeoman Warder tour 已含：<a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/" target="_blank" rel="noopener">官方購票 ↗</a></td>
+        </tr>
+        <tr>
+          <td>4/14 Tower Bridge (塔橋)</td>
+          <td>免費走下層人行步道過橋；若想參觀高空玻璃步道與引擎室（£18 / 60+ £13.50）：<a class="ext-link" href="https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge" target="_blank" rel="noopener">官方入口 ↗</a></td>
+        </tr>
+        <tr>
+          <td>4/14 St Paul's Cathedral (聖保羅大教堂)</td>
+          <td>Monday to Saturday 8.30am to 4.30pm（最後入場 4.00pm）。目標 13:30 入場<br>
+          Sightseeing tickets : £27.00（65+ £24.00） <a class="ext-link" href="https://www.stpauls.co.uk/book-tickets" target="_blank" rel="noopener">官方購票 ↗</a>, <a class="ext-link" href="https://www.stpauls.co.uk/booking-tickets-faq" target="_blank" rel="noopener">票務FAQ ↗</a></td>
+        </tr>
+        <tr>
+          <td>4/14 Shakespeare's Globe (莎士比亞環球劇場，外觀為主)</td>
+          <td>以外觀與河岸散步為主；若臨時欲參加 90 分鐘 Guided Tour（£31）：<a class="ext-link" href="https://www.shakespearesglobe.com/whats-on/globe-theatre-guided-tour/" target="_blank" rel="noopener">官方購票 ↗</a> 場次最晚 4:30pm</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <table class="ref-table">
+      <thead>
+        <tr><th style="width: 25%;">預訂</th><th>確認內容、目標與連結</th><th>負責人，價錢</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>住宿</td>
+          <td>H0 Waterloo 經訂</td>
+          <td>陳嘉明 £ 2,745 </td>
+        </tr>
+        <tr>
+          <td>4/9 機場接機</td>
+          <td>Heathrow Booking.com</td>
+          <td>陳嘉明 USD116.51 </td>
+        </tr>
+        <tr>
+          <td>4/15 機場送機</td>
+          <td>Heathrow</td>
+          <td>TBD</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="poem-card">
+      <div class="poem-title">行前最後核對（出發前 7–14 天）</div>
+      <p class="poem-note">
+        再核宗教活動、臨時休館、火車工程、餐廳菜單及天氣；前一天確認集合點與預約憑證。仍需補入：飯店早餐是否含房價、團員人數、航班號／航廈、各訂單號。
+      </p>
+    </div>
+  </section>
+
+  <!-- APPENDIX 3: TRANSPORT -->
+  <section id="appendix3" class="preface-box" style="border-left-color: var(--indigo-accent);">
+    <h2 style="color: var(--indigo-accent);">附錄三：交通路線與搭乘指南</h2>
+    <p>
+      Tube <a class="ext-link" href="https://tfl.gov.uk/maps/track/tube" target="_blank" rel="noopener">TFL ↗</a>, <a class="ext-link" href="https://content.tfl.gov.uk/large-print-tube-map.pdf" target="_blank" rel="noopener">PDF ↗</a><br>
+      DLR <a class="ext-link" href="https://tfl.gov.uk/maps/track/dlr" target="_blank" rel="noopener">TFL ↗</a>
+    </p>
+    <p>本附錄保留逐日交通路線、轉乘方式及門到門時間，供現場移動查閱；各項交通費用已統一併入「附錄一：倫敦七日旅行預算總覽」，此處不再另行加總。讀法：北行／南行、東行／西行以月台顯示為準；所有時間為門到門估算，含步行與候車，不代表特定列車時刻。</p>
+
+    <div class="poem-card" style="margin-top: 1rem;">
+      <h4>🏨 旅館｜H10 London Waterloo (以下稱 <strong>H10</strong>) 步行至各站</h4>
+      <p>H10 至各站步程與可搭地鐵線路如下（皆為同行步速預留，非導航保證時間；實際路線與營運狀況以 TfL 現場為準）：</p>
+      <ul>
+        <li><strong>Lambeth North (蘭貝斯北站)</strong>（約 7–10 分鐘）：<strong>Bakerloo line (棕色線)</strong>。</li>
+        <li><strong>Waterloo (滑鐵盧站)</strong>（約 10–15 分鐘）：<strong>Jubilee line (銀灰色線)</strong>、<strong>Northern line (黑色線，Charing Cross 分支與 Bank 分支)</strong>、<strong>Bakerloo line (棕色線)</strong>、<strong>Waterloo &amp; City line (藍綠線)</strong>（另可搭 National Rail 往返 Windsor）。</li>
+        <li><strong>Southwark (南華克站)</strong>（約 10–12 分鐘）：<strong>Jubilee line (銀灰色線)</strong>。</li>
+      </ul>
+    </div>
+
+    <div class="poem-card" style="margin-top: 1rem;">
+      <h4>🚉 車站｜Waterloo (滑鐵盧站) 路線與站內餐飲資訊</h4>
+      <p>London Waterloo 是兼具 National Rail（國鐵）與 London Underground（倫敦地鐵）轉乘功能的樞紐車站，步行至 H10 約 10–15 分鐘：</p>
+      <ul>
+        <li><strong>鐵路與地鐵路線：</strong>National Rail（由 South Western Railway 營運，可搭往返 Windsor &amp; Eton Riverside 等路線）；London Underground 交會 <strong>Jubilee line (銀灰色線)</strong>、<strong>Northern line (黑色線，Charing Cross 分支與 Bank 分支)</strong>、<strong>Bakerloo line (棕色線)</strong> 與 <strong>Waterloo &amp; City line (藍綠線)</strong>。</li>
+        <li><strong>站內外帶與輕食（約二十多家，多為快速取餐）：</strong>Pret A Manger、Greggs、Upper Crust、Delice de France、The Pasty Shop 等三明治與烘焙輕食；Starbucks、Costa Coffee、Krispy Kreme 等咖啡與甜點；McDonald's、Burger King、Popeyes、Wasabi 等速食與亞洲簡餐。</li>
+        <li><strong>坐下來用餐建議：</strong>若想悠閒坐下來用餐或找更多現做與蔬食／素食選項，可往站外 <strong>The Cut</strong>、<strong>Lower Marsh</strong> 或 <strong>South Bank (南岸)</strong> 走幾步路選擇（實際營業與菜單以現場為準）。</li>
+      </ul>
+    </div>
+
+    <div class="poem-card" style="margin-top: 1.2rem;">
+      <h4>🎫 交通卡與感應付款</h4>
+      <p>倫敦地鐵 (London Underground / The Tube) 與公車 (London Bus) 可用支援 contactless 的信用卡／金融卡或 Apple Pay 感應，不必先買 Oyster card。<strong>National Rail 並非全部都可直接刷 Apple Pay</strong>，而是視路線與車站是否支援 <strong>Pay As You Go with Contactless（感應扣款）</strong>；以 4/12 (一) 從 Waterloo 搭 South Western Railway 往返 Windsor &amp; Eton Riverside 而言，通常可直接用 Apple Pay 進出站感應。</p>
+      <ul>
+        <li><strong>進出站皆需感應與同卡／同裝置規則：</strong>地鐵與支援 contactless 的 National Rail 路線進出站都要刷一下（即使閘門開著也建議感應，以免被系統視為未完成旅程而扣較高票價）；<strong>進出必須用同一部裝置、同一張卡</strong>，切勿進站刷實體卡、出站刷手機，或把多張感應卡放一起造成衝突。公車只在上車感應一次；每日有收費上限，達上限後仍照常感應。</li>
+        <li><strong>電量與同行者各自感應：</strong>回程若手機沒電可能無法順利感應出站；同行者請各自使用自己的手機或感應卡刷進刷出（無法一人刷多人）。</li>
+        <li><strong>什麼情況需要先買票：</strong>跨出 contactless 感應範圍的長途／城際火車路線，或適用特定 Railcard 折扣／多人同行洽詢 GroupSave 團體票優惠時，需依票種規則提前或現場購票；出發前可再核對 National Rail / South Western Railway 即時資訊。</li>
+      </ul>
+      <p class="cultural-note-footer">查路線：<a class="ext-link" href="https://tfl.gov.uk/plan-a-journey/" target="_blank" rel="noopener">TfL Journey Planner ↗</a> ・ <a class="ext-link" href="https://tfl.gov.uk/tube-dlr-overground/status/" target="_blank" rel="noopener">即時營運狀態 ↗</a> ・ <a class="ext-link" href="https://www.southwesternrailway.com" target="_blank" rel="noopener">South Western Railway ↗</a> ・ <a class="ext-link" href="https://www.nationalrail.co.uk" target="_blank" rel="noopener">National Rail ↗</a></p>
+    </div>
+    
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/9 (五)｜Athens (雅典) 抵達、West End (西區) 夜線</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>Heathrow (希斯洛) → H10</td><td>主方案預約接送，航廈待提供。地鐵備案：正確航廈 Heathrow 站 → Piccadilly 東行至 Green Park → Jubilee 東行（Stratford 方向）至 Waterloo → 步行 10–15 分；大行李不優先選此方案。</td><td>公共交通約 100–130 分</td></tr>
+        <tr><td>H10 → Covent Garden &amp; Royal Opera House</td><td>步行至 Lambeth North；Bakerloo 北行至 Charing Cross；步行至 Covent Garden (柯芬園) 與 Royal Opera House (皇家歌劇院) 周邊。</td><td>40–45 分</td></tr>
+        <tr><td>Covent Garden → 晚餐</td><td>步行至 Cora Pearl（30 Henrietta Street, WC2E 8NA）或 Mildreds（79 St Martin's Lane, WC2N 4AA）。</td><td>5–15 分</td></tr>
+        <tr><td>餐廳 → 兩廣場</td><td>步行至 Leicester Square (萊斯特廣場) 約 5–10 分；廣場 → Piccadilly Circus 沿 Coventry Street 約 8–12 分。</td><td>步行</td></tr>
+        <tr><td>Piccadilly → H10</td><td>首選 Bakerloo 南行（Elephant &amp; Castle 方向）至 Lambeth North，步行回 H10。公車備案：139 往 Waterloo，下車後步行 10–15 分。</td><td>地鐵 30–40 分；公車 40–60 分</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/10 (六)｜教堂 國會 皇宮</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → Westminster Abbey (西敏寺)</td><td>步行 10–15 分至 Waterloo → Jubilee 西行（Stanmore 方向）1 站 Westminster → 步行 5–10 分至一般觀光入口（09:10 前到安檢）。</td><td>08:40–09:10</td></tr>
+        <tr><td>西敏寺 → Big Ben &amp; 國會導覽</td><td>出西敏寺步行至 Parliament Square／Bridge Street 拍大笨鐘，11:35 前往國會遊客入口安檢（12:00 導覽）。</td><td>步行 5–10 分</td></tr>
+        <tr><td>國會導覽 → 午餐 → Buckingham Palace (白金漢宮)</td><td>13:30 導覽結束後用餐，午後沿 Birdcage Walk 或 Buckingham Gate 步行至宮前 Victoria Memorial (維多利亞紀念碑)；只看外觀。</td><td>步行 20–25 分</td></tr>
+        <tr><td>白金漢宮 → Fortnum &amp; Mason</td><td>穿過 Green Park（綠園）步行往北至 Piccadilly 大街 181 號總店。</td><td>步行 15–20 分</td></tr>
+        <tr><td>Fortnum &amp; Mason → Côte St Martin's Lane</td><td>沿 Piccadilly 走回 Piccadilly Circus → Coventry Street → Leicester Square → 50–51 St Martin's Lane（18:00 晚餐）。</td><td>步行 20–25 分</td></tr>
+        <tr><td>Côte St Martin's Lane → H10</td><td>步行 5–10 分至 Charing Cross → Bakerloo 南行（Elephant &amp; Castle 方向）至 Lambeth North → 步行 7–10 分回 H10。</td><td>35–45 分</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/11 (日)｜British Museum (大英博物館)</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → 大英博物館</td><td>步行約 10–15 分至 Waterloo 站搭黑色 Northern Line / North Bound（注意選擇經過 Charing Cross branch，而非 Bank branch）至 Tottenham Court Road 站下車，再步行約 10–15 分至主入口（<a class="ext-link" href="https://maps.app.goo.gl/4yqHhxYyFpCy5KmD9" target="_blank" rel="noopener">Google Map ↗</a>）。<br>
+        <strong>在 Waterloo 月台上，直接看電子顯示屏是否列出 Charing Cross</strong><br>
+        Waterloo → Embankment → Charing Cross → Leicester Square → Tottenham Court Road。</td><td>約 40 分</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/12 (一)｜Windsor Castle (溫莎城堡) ＋ Eton College (伊頓公學)</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → Waterloo Station</td><td>步行 10–15 分；站內買票或核對電子票、找月台。08:50 離開 H10。</td><td>約 25–35 分</td></tr>
+        <tr><td>Waterloo → Windsor &amp; Eton Riverside</td><td>South Western Railway 直達車，09:33 開、10:29 到；實際班次與票價用 <a class="ext-link" href="https://www.nationalrail.co.uk" target="_blank" rel="noopener">National Rail ↗</a> 查詢。</td><td>約 56 分</td></tr>
+        <tr><td>車站 → Windsor Castle</td><td>Windsor &amp; Eton Riverside 與 Windsor &amp; Eton Central 兩站都在城堡 10 分鐘步行範圍內；從 Riverside 出發須走一段陡坡。</td><td>不到 10 分</td></tr>
+        <tr><td>Windsor → Eton</td><td>午餐後步行過 Windsor Bridge 到 Eton High Street 與 Eton College 外圍。</td><td>步行</td></tr>
+        <tr><td>Windsor → London</td><td>16:30 起步行回 Windsor &amp; Eton Riverside；16:53 或 17:23 直達車回 Waterloo（17:23 班較從容）。</td><td>約 55–60 分</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/13 (二)｜Stonehenge (巨石陣) ＋ Bath (巴斯)</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → 大巴集合處</td><td>Bakerloo 北行至 Embankment，轉 District 西行至 Victoria，再沿 Buckingham Palace Road 走至 Victoria Coach Station，164 號，步行 15–20 分。<strong>不是火車站。</strong>07:50 到、08:00 起登車。</td><td>06:50–07:50</td></tr>
+        <tr><td>返城 → 晚餐</td><td>若 Victoria 區下車，搭 District 東行至 Embankment，再轉 Bakerloo 南行至 Lambeth North；若 Gloucester Road 下車，District 東行至 Embankment 再轉 Bakerloo 回 H10 或 Waterloo 周邊用餐。</td><td>接駁 45–60 分，另步行 10–15 分</td></tr>
+      </tbody>
+    </table>
+    <p style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:0.98rem;color:#574f48;margin-top:0.6rem;">近郊兩天乘旅行團車接駁；<strong>不要自行搭火車去追團</strong>。當地停車點與順序由導遊指定。</p>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/14 (三)｜Tower of London (倫敦塔)、南岸與 St Paul's Cathedral (聖保羅大教堂)</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → Tower of London (倫敦塔)</td><td>Lambeth North → Bakerloo 北行至 Embankment → District 東行（Barking／Upminster 方向，須經 Tower Hill）至 Tower Hill → 依指示步行 5–10 分至入口。</td><td>45–55 分</td></tr>
+        <tr><td>倫敦塔 → Tower Bridge (塔橋)</td><td>步行 Tower Wharf／Tower Bridge Approach 走下層人行步道過橋至南岸（免費）。</td><td>15–20 分</td></tr>
+        <tr><td>塔橋 → Borough Market (波羅市集)</td><td>從南岸端沿 Tooley Street 朝 London Bridge，再到 Borough Market；La Tua Pasta 攤位位置依當日場內地圖。</td><td>15–20 分</td></tr>
+        <tr><td>波羅市集 → St Paul's Cathedral (聖保羅大教堂)</td><td>沿 Clink Street、Bankside 步行過 Millennium Bridge (千禧橋) 直達聖保羅大教堂南側入口（目標 13:30 入場）。</td><td>20–25 分</td></tr>
+        <tr><td>聖保羅 → Globe 外觀 → H10 → 晚餐</td><td>走回千禧橋至南岸 Shakespeare's Globe (莎士比亞環球劇場) 欣賞外觀，隨後沿泰晤士河南岸步行或搭車回 H10；19:15 步行至 Honest Burgers（39 The Cut，19:30 晚餐）。</td><td>步行約 25–35 分</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent); margin-top: 1.5rem;">4/15 (四)｜退房與 Heathrow (希斯洛) 返美</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">編號／路段</th><th>搭乘方式與到達地點</th><th style="width: 14%;">門到門預留</th></tr></thead>
+      <tbody>
+        <tr><td>H10 → Heathrow (希斯洛)</td><td>主方案 08:00 預約車，10:00 前到正確航廈。地鐵備案：07:15 離開 H10 → Lambeth North Bakerloo 北行至 Paddington → Elizabeth line (伊莉莎白線) 西行，只上顯示 Heathrow 且到正確航廈的車。</td><td>地鐵備案約 110–135 分</td></tr>
+      </tbody>
+    </table>
+    <p style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:0.98rem;color:#574f48;margin-top:0.6rem;">若返程改公共交通：早餐改 06:00–06:30，06:30–07:00 退房，07:15 離開，09:30 前到航廈為目標。</p>
+  </section>
+
+  <!-- APPENDIX 4: RESTAURANTS -->
+  <section id="appendix4" class="preface-box" style="border-left-color: var(--maple-red);">
+    <h2>附錄四：餐廳超市</h2>
+    <a class="ext-link" href="#london-breakfast-mands">早餐</a>&nbsp;&nbsp;&nbsp;<a class="ext-link" href="#afternoontea">Afternoon Tea</a>&nbsp;&nbsp;&nbsp;<a class="ext-link" href="#restaurants">餐廳</a>
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">H10 附近的店、餐廳 &amp; 外帶超市</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 25%;">時間/餐飲類別</th><th style="width: 18%;">餐廳</th><th>備註與連結</th></tr></thead>
+      <tbody>
+        <tr><td>Polish</td><td>Mamuska</td><td>Southbank Waterloo, 9 Addington St, London <a class="ext-link" href="https://www.mamuska.net" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>商店餐飲小區</td><td>The Cut</td><td>The Cut is a shopping street near Waterloo Station: local high street with restaurants, cafés, bakeries, and small supermarkets.</td></tr>
+        <tr><td>12pm–10pm</td><td>Pho</td><td>Waterloo Branch - 65A-67 The Cut. More than a third is vegan <a class="ext-link" href="https://www.phocafe.co.uk/locations/waterloo-the-cut/" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>Sicilian</td><td>Olivelli Waterloo</td><td>Waterloo Branch - 61 The Cut <a class="ext-link" href="https://ristoranteolivelli.co.uk/book-a-table/" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>French brasserie</td><td>Auberge</td><td>Opposite Waterloo Station - 1 Sandell St South Bank, London <a class="ext-link" href="https://www.auberge-restaurant.co.uk" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>Neapolitan Pizza</td><td>Pizza Pilgrims</td><td>82 Lower Marsh, London SE1 7AB, Near Waterloo Station <a class="ext-link" href="https://www.pizzapilgrims.co.uk" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>Italian</td><td>La Barca Ristorante</td><td>80-81 Lower Marsh, London SE1 7AB, Near Waterloo Station <a class="ext-link" href="https://labarca-ristorante.com/book-a-table/" target="_blank" rel="noopener">官方預訂 ↗</a> - Nice Restaurant tier</td></tr>
+        <tr><td>Monday - closed</td><td>Paladar</td><td>Near H10, 5 min walk, Area: St George's Circus. <a class="ext-link" href="https://paladarlondon.com" target="_blank" rel="noopener">官網 ↗</a>. Creative Latin American cuisine - Nice Restaurant tier</td></tr>
+        <tr><td>M - F: 7.30am - 6pm<br>
+        S - S: 8.00am – 6pm</td><td>Balance</td><td><a class="ext-link" href="https://www.balancekitchen.co.uk" target="_blank" rel="noopener">官網 ↗</a></td></tr>
+        <tr><td>平日 8:00 - 10:00 pm<br>Sunday 12:00 pm – 6:00 pm</td><td>M&amp;S Foodhall</td><td>15 min walking from H10, Near Waterloo Station <a class="ext-link" href="https://www.marksandspencer.com" target="_blank" rel="noopener">官網 ↗</a><br>有熟食外帶、即食餐盒、沙拉、三明治、麵包及熱食。適合買回飯店當晚餐，不只是買零食。價格中等偏高，但食物選擇和品質不錯 (<a class="ext-link" href="#london-breakfast-mands">早餐</a>)。</td></tr>
+      </tbody>
+    </table>
+</section>
+<section id="london-breakfast-mands" class="preface-box" style="border-left-color: var(--maple-red);">
+  <h2>早餐採購：M&amp;S Foodhall（瑪莎百貨超市）</h2>
+
+  <p>
+    住宿：H10 London Waterloo<br>
+    附近推薦超市：M&amp;S Foodhall – Southbank Place
+  </p>
+
+  <p>
+    M&amp;S Foodhall 是完整的食品超市，不只是便利商店。
+    可以購買新鮮水果、乳製品、優格、雞蛋、麵包、
+    即食早餐、咖啡及日常食品。
+    可以前一天晚上先買好早餐，隔天早上在飯店房間享用。
+  </p>
+
+  <h3>一、M&amp;S 早餐選擇</h3>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>1. Greek-style Yogurt / High-protein Yogurt</h3>
+      <ul>
+        <li>希臘式優格</li>
+        <li>高蛋白優格</li>
+        <li>優格搭配 Granola（穀物脆片）</li>
+        <li>草莓、香草等口味</li>
+      </ul>
+      適合搭配莓果及堅果，作為簡單的高蛋白早餐。
+  </div>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>2. Overnight Oats（隔夜燕麥）</h3>
+      <ul>
+        <li>Bircher Muesli</li>
+        <li>High-protein Overnight Oats</li>
+        <li>蘋果、焦糖等不同口味</li>
+      </ul>
+      已預先浸泡製作，開封即可食用，不需要烹煮。
+  </div>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>3. Fresh Fruit Pots（新鮮水果盒）</h3>
+      <ul>
+        <li>Mixed Berries（綜合莓果）</li>
+        <li>Melon（哈密瓜）</li>
+        <li>Mixed Fruit（綜合水果）</li>
+      </ul>
+      可以搭配優格或堅果，增加早餐的營養及纖維。
+  </div>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>4. Bakery Items（烘焙麵包）</h3>
+      <ul>
+        <li>Butter Croissant（奶油可頌）</li>
+        <li>Pain au Chocolat（巧克力可頌）</li>
+        <li>Muffins（瑪芬蛋糕）</li>
+        <li>其他新鮮麵包及糕點</li>
+      </ul>
+      適合搭配咖啡或茶。
+  </div>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>5. Porridge（燕麥粥）</h3>
+      <ul>
+        <li>Fresh Porridge（即食燕麥粥）</li>
+        <li>Plant Kitchen Oat &amp; Coconut Porridge</li>
+      </ul>
+      部分產品需要加熱，購買時請留意包裝上的食用說明。
+  </div>
+
+  <div class="poem-card" style="margin-top: 1.2rem;">
+      <h3>6. Hot Breakfast Rolls（熱早餐麵包）</h3>
+      <ul>
+        <li>Sausage Roll（香腸早餐麵包）</li>
+        <li>Bacon Roll（培根早餐麵包）</li>
+      </ul>
+      部分門市提供熱食櫃台，實際供應及時間依門市而異。
+  </div>
+
+  <h3>二、早餐組合與預算</h3>
+
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>早餐組合</th>
+        <th>購買內容</th>
+        <th>預估費用／人</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>A. 輕食早餐</td>
+        <td>高蛋白優格＋莓果</td>
+        <td>£4–6</td>
+      </tr>
+      <tr>
+        <td>B. 優格早餐</td>
+        <td>優格＋堅果＋咖啡</td>
+        <td>£5–7</td>
+      </tr>
+      <tr>
+        <td>C. 豐富早餐</td>
+        <td>優格＋水煮蛋＋水果</td>
+        <td>£6–8</td>
+      </tr>
+      <tr>
+        <td>D. 傳統早餐</td>
+        <td>可頌＋咖啡＋水果</td>
+        <td>£5–7</td>
+      </tr>
+      <tr>
+        <td>E. 熱早餐</td>
+        <td>早餐麵包＋咖啡</td>
+        <td>£6–9</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="note">
+    以上為預算估計，並非已確認的即時售價；
+    實際價格依門市及商品而異。
+  </p>
+
+  <h3>三、七天住宿的早餐採購建議</h3>
+
+  <p>如果希望在飯店房間簡單享用早餐，可以考慮購買：</p>
+
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>商品</th>
+        <th>建議數量</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>高蛋白優格</td>
+        <td>3–4 盒</td>
+      </tr>
+      <tr>
+        <td>新鮮水果／莓果盒</td>
+        <td>2–3 盒</td>
+      </tr>
+      <tr>
+        <td>水煮蛋</td>
+        <td>1 包</td>
+      </tr>
+      <tr>
+        <td>綜合堅果</td>
+        <td>1 小包</td>
+      </tr>
+      <tr>
+        <td>即溶咖啡</td>
+        <td>1 罐</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    其他日子可以再購買可頌、燕麥粥或熱早餐麵包，
+    讓七天早餐有一些變化。
+  </p>
+  <h3>四、飯店早餐的小提醒</h3>
+
+  <div class="tip">
+    <ul>
+      <li>H10 London Waterloo 客房提供電熱水壺，可沖泡即溶咖啡或茶。</li>
+      <li>H10 has a minibar, which is a small in-room refrigerator，可以冷藏優格、水果及雞蛋；請先確認房內冰箱是否適合存放食品。</li>
+      <li>優格、莓果及雞蛋等冷藏食品，購買後應盡快冷藏。</li>
+      <li>星期日 M&amp;S 開門時間較晚，早餐可以提前一天採購。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="afternoontea" class="preface-box" style="border-left-color: var(--maple-red);">
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">倫敦英式下午茶（供 4/11 週日下午參考）</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">營業時段</th><th style="width: 24%;">餐廳</th><th>備註與連結</th></tr></thead>
+      <tbody>
+        <tr><td>每日 13:00–17:00（每15分鐘一檔，含週日）</td><td>The Montague on the Gardens</td><td>用餐時間：1 小時 30 分鐘（可訂 15:45/16:00 場次）。位置：幾乎就在大英博物館對面，可在玻璃屋、茶室或面向花園的座位享用。傳統下午茶：每人 £55。<a class="ext-link" href="https://montaguehotel.com/dining-and-drinks/afternoon-tea" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>每日 13:00–16:45（含週日）</td><td>Brasserie Max at Covent Garden Hotel</td><td>用餐時間：1 小時 30 分鐘（可訂 15:45/16:00 場次）。服裝規定：Smart casual。位置：大英博物館步行 10 分鐘內。傳統下午茶：每人 from £45。<a class="ext-link" href="https://www.firmdalehotels.com/hotels/london/covent-garden-hotel/brasserie-max/" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>週六／部分週末 12:00–16:00（訂位時請確認週日場次）</td><td>Zetter Bloomsbury</td><td>位置：大英博物館步行 4–7 分鐘（<a class="ext-link" href="https://maps.app.goo.gl/Q49e9Jx7pV2ECg6x9" target="_blank" rel="noopener">Google Map ↗</a>）。Bloomsbury Afternoon Tea：每人 From £55。<a class="ext-link" href="https://thezetter.com/bloomsbury/" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>週六 14:00–15:30（週日通常未營業，僅作備案參考）</td><td>Café Le Cordon Bleu<br>(藍帶廚藝學院)</td><td>需提前至少 24 小時預訂。位置：大英博物館對面步行 3 分鐘（<a class="ext-link" href="https://www.google.com/maps/place/Café+Le+Cordon+Bleu/@51.5188482,-0.1263207,709m" target="_blank" rel="noopener">Google Map ↗</a>）。傳統下午茶：每人 £36。<a class="ext-link" href="https://www.cordonbleu.edu/news/afternoon-tea-cafe-le-cordon-bleu" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>週一至六 11:00–18:30<br>週日 11:30–19:30</td><td>Fortnum &amp; Mason <br>
+          Diamond Jubilee Tea Salon</td><td>4th floor Fortnum &amp; Mason, 181 Piccadilly, St James's, London。服裝規定：Smart casual（無強制嚴格著裝）。提供素食下午茶：約 £88–£90。<a class="ext-link" href="https://www.fortnumandmason.com/diamond-jubilee-tea-salon" target="_blank" rel="noopener">官方網站 ↗</a><br>
+        總店週六 10:00–20:00、週日 11:30–18:00 <a class="ext-link" href="https://www.fortnumandmason.com/pages/piccadilly" target="_blank" rel="noopener">總店資訊 ↗</a></td></tr>
+      </tbody>
+    </table>
+    </section>
+    <section id="restaurants" class="preface-box" style="border-left-color: var(--maple-red);">
+    <h3 style="color: var(--indigo-accent); margin-top: 1.1rem;">餐廳 LIST</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 22%;">日期／時間</th><th style="width: 24%;">餐廳</th><th>備註與連結</th></tr></thead>
+      <tbody>
+        <tr><td>4/9 20:30 候選 A</td><td>Cora Pearl</td><td>30 Henrietta Street, London WC2E 8NA（近 Covent Garden 與 Royal Opera House）。<a class="ext-link" href="https://www.corapearl.co.uk" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>4/9 20:30 候選 B</td><td>Mildreds</td><td>79 St Martin's Lane, London WC2N 4AA（近 Covent Garden 與 Royal Opera House）。<a class="ext-link" href="https://www.mildreds.com/our-story/" target="_blank" rel="noopener">官方網站 ↗</a></td></tr>
+        <tr><td>4/10 18:00</td><td>Côte St Martin's Lane</td><td>50–51 St Martin's Lane。Book a Table 不是外送訂餐。<a class="ext-link" href="https://www.cote.co.uk/book-a-table?brasserieId=175797" target="_blank" rel="noopener">訂位 ↗</a><br>
+          Côte St Martin's Lane can get quite busy, especially between 5:30 and 7:30 PM, when theatre audiences arrive for dinner.
+        </td></tr>
+        <tr><td>4/11 13:15</td><td>Great Court Restaurant, British Museum</td><td>大中庭上層；先訂導覽再訂午餐。若線上表單不顯示，可電郵 bmrestaurant@benugo.com 詢位。<a class="ext-link" href="https://www.benugo.com/sites/restaurants/great-court-restaurant-2/" target="_blank" rel="noopener">官方頁 ↗</a></td></tr>
+        <tr><td>4/12 約 13:00</td><td>Duchess of Cambridge</td><td>6 人同行，建議預訂午餐桌位。這家店有英式酒館氣氛，也能一次體驗 Fish &amp; Chips、Steak &amp; Ale Pie 等英國傳統料理。<a class="ext-link" href="https://www.mcmullens.co.uk/local-pub/duchess-of-cambridge/" target="_blank" rel="noopener">酒館官網 ↗</a></td></tr>
+        <tr><td>4/12 20:00</td><td>Olivelli Waterloo</td><td>選 Waterloo，61 The Cut（非 Mayfair 或 Dulwich）。<a class="ext-link" href="https://ristoranteolivelli.co.uk/book-a-table/" target="_blank" rel="noopener">訂桌 ↗</a></td></tr>
+        <tr><td>4/13 約 13:00</td><td>Sally Lunn's, Bath</td><td>一般午餐以現場候位為主；隊伍長就改外帶簡餐。<a class="ext-link" href="https://www.sallylunns.co.uk/menus/lunch/" target="_blank" rel="noopener">午餐菜單 ↗</a></td></tr>
+        <tr><td>4/14 11:30</td><td>La Tua Pasta, Borough Market</td><td>市場攤位，現場排隊點餐，不訂桌；挑不含肉、魚、海鮮的醬汁。<a class="ext-link" href="https://boroughmarket.org.uk/traders/la-tua-pasta/" target="_blank" rel="noopener">攤位資訊 ↗</a></td></tr>
+        <tr><td>4/14 19:30</td><td>Honest Burgers Waterloo</td><td>39 The Cut。<a class="ext-link" href="https://www.honestburgers.co.uk/locations/waterloo/" target="_blank" rel="noopener">分店頁 ↗</a></td></tr>
+        <tr><td>4/10 午餐備案</td><td>The Ivy Victoria Brasserie</td><td>66 Victoria Street（非其他分店）；若國會導覽 13:30 結束後前往，請依實際時間訂位。<a class="ext-link" href="https://ivycollection.com/restaurants-near-me/the-ivy-london/the-ivy-victoria-brasserie/" target="_blank" rel="noopener">訂位表單 ↗</a></td></tr>
+      </tbody>
+    </table>
+
+    <div class="poem-card" style="margin-top: 1.2rem;">
+      <h4>📚 主要資料來源</h4>
+      <p>
+        [1] <a class="ext-link" href="https://www.h10hotels.com/en/london-hotels/h10-london-waterloo" target="_blank" rel="noopener">H10 London Waterloo</a> ·
+        [2] <a class="ext-link" href="https://www.cote.co.uk/restaurant/st-martins-lane" target="_blank" rel="noopener">Côte St Martin's Lane</a> ·
+        [3] <a class="ext-link" href="https://www.westminster-abbey.org/visit-us/opening-times-and-prices" target="_blank" rel="noopener">Westminster Abbey</a> ·
+        [4] <a class="ext-link" href="https://www.stpauls.co.uk/planning-your-visit" target="_blank" rel="noopener">St Paul's</a> ·
+        [5] <a class="ext-link" href="https://www.rct.uk/visit/buckingham-palace" target="_blank" rel="noopener">Buckingham Palace</a> ·
+        [6] <a class="ext-link" href="https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/" target="_blank" rel="noopener">Tower of London</a> ·
+        [7] <a class="ext-link" href="https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge" target="_blank" rel="noopener">Tower Bridge</a> ·
+        [8] <a class="ext-link" href="https://boroughmarket.org.uk/visit-us/" target="_blank" rel="noopener">Borough Market</a> ·
+        [9] <a class="ext-link" href="https://www.honestburgers.co.uk/locations/waterloo/" target="_blank" rel="noopener">Honest Burgers</a> ·
+        [10] <a class="ext-link" href="https://www.rct.uk/visit/windsor-castle/practical-information-for-visiting-windsor-castle" target="_blank" rel="noopener">Windsor Castle</a> ·
+        [11] <a class="ext-link" href="https://www.southwesternrailway.com" target="_blank" rel="noopener">South Western Railway</a> ·
+        [12] <a class="ext-link" href="https://www.nationalrail.co.uk" target="_blank" rel="noopener">National Rail</a> ·
+        [13] <a class="ext-link" href="https://www.english-heritage.org.uk/visit/places/stonehenge/prices-and-opening-times/" target="_blank" rel="noopener">Stonehenge</a> ·
+        [14] <a class="ext-link" href="https://evanevanstours.com/en-gb/tours/stonehenge-bath-tour-english" target="_blank" rel="noopener">Evan Evans Stonehenge＋Bath</a> ·
+        [15] <a class="ext-link" href="https://www.romanbaths.co.uk/visit" target="_blank" rel="noopener">Roman Baths</a> ·
+        [16] <a class="ext-link" href="https://www.bathabbey.org/visiting/" target="_blank" rel="noopener">Bath Abbey</a> ·
+        [17] <a class="ext-link" href="https://www.sallylunns.co.uk/menus/lunch/" target="_blank" rel="noopener">Sally Lunn's</a> ·
+        [18] <a class="ext-link" href="https://www.britishmuseum.org/visit" target="_blank" rel="noopener">British Museum</a> ·
+        [19] <a class="ext-link" href="https://www.heathrow.com/departures/checking-in" target="_blank" rel="noopener">Heathrow</a> ·
+        [20] <a class="ext-link" href="https://www.coventgarden.london/about/faqs" target="_blank" rel="noopener">Covent Garden</a>
+      </p>
+      <p>現行票價、營業時間不等於旅行日已獲確認；預訂時請核對日期。</p>
+    </div>
+  </section>
+
+
+  <!-- APPENDIX 5: ENTERING THE UK FROM GREECE -->
+  <section id="appendix5" class="preface-box" style="border-left-color: var(--maple-gold);">
+    <h2>附錄五：Heathrow 入境程序（美國護照）</h2>
+        <div class="poem-card">
+      <div class="poem-title">倫敦四月的天氣、氣溫、降雨及旅遊旺季</div>
+      <p class="poem-note">
+        四月通常是遊覽倫敦相當舒適的季節，但仍屬於春季，還不是溫暖的夏天。天氣特色是：早晚偏涼、下午較溫和、天空變化較大，偶爾會有陣雨。<br>
+以 2027 年 4 月 9 日至 15 日的倫敦行程來說，預期氣溫約在 8–16°C 之間。白天偏涼 10–12°C 穿風衣或外套會比較舒適。舒適的春日下午 14–17°C.
+      </p>
+      <br>
+      <p>2027 年 4 月 9 日 至 15 日落在英國復活節學校假期的尾聲——4 月 9 日至 11 日（週五至週日）人潮會比較多，預期各大博物館及熱門景點會有較多親子家庭人潮。（國會導覽 入場券 網站顯示demand 明顯增加）</p>
+    </div>
+
+      由 美國 或 Athens (雅典) 搭機抵達 LHR，使用 美國 護照，以觀光為目的入境英國。<br>
+      April 1 and April 9 visits are both covered by the same ETA, 不需要申請 2 次。 (申請一次 目前 £20， 有效 2 年 或是護照到期。 ETA 是跟著護照).
+
+
+    <h3 style="color: var(--indigo-accent);">一、出發前：先取得 UK ETA</h3>
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">UK Electronic Travel Authorisation (ETA)</span>
+        <span class="stay-tag">美國護照短期旅遊通常需要</span>
+      </div>
+      <div class="stay-details">
+        <div>• 美國公民以觀光等短期目的入境，通常可免簽停留最多 6 個月，但必須在出發前取得核准的 UK ETA。</div>
+        <div>• 每位旅客都必須各自申請 ETA；核准後會以電子方式連結到申請時使用的護照。</div>
+        <div>• 入境時必須攜帶申請 ETA 時使用的同一本有效美國護照。</div>
+        <div>• ETA 是登機／赴英旅行許可，不代表保證獲准入境；最終入境決定仍由英國邊境人員作出。</div>
+        <div>• 申請費及規定可能在 2027 年前變更，請以申請當日官網顯示為準。目前 <span style="color:#b91c1c;font-weight:700;">£20</span></div>
+      </div>
+      <p style="margin-top:0.6rem;"><strong>官方申請：</strong><a class="ext-link" href="https://www.gov.uk/eta" target="_blank" rel="noopener">GOV.UK – Apply for an electronic travel authorisation (ETA) ↗</a></p>
+    </div>
+
+    <h3 style="color: var(--indigo-accent);">二、抵達 Heathrow 後：依序完成以下程序</h3>
+    <table class="ref-table">
+      <thead><tr><th style="width: 7%;">順序</th><th style="width: 25%;">程序</th><th>實際要做的事</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>1</td><td><strong>Follow Arrivals / Passport Control signs</strong><br>跟隨抵達及護照查驗指示</td>
+          <td>下機後依照 Arrivals、Passport Control 指標前往入境查驗區。</td>
+        </tr>
+        <tr>
+          <td>2</td><td><strong>Passport Control – eGates</strong><br>使用電子護照閘門</td>
+          <td>
+            美國護照持有人通常符合使用 UK ePassport gates (電子護照閘門) 的資格。請依現場指示使用 eGates；若閘門無法讀取護照或要求人工查驗，便依指示前往 Border Force officer (英國邊境官員) 櫃檯。
+            <ol style="padding-left:1.3rem;margin:0.4rem 0;">
+              <li>依指示排入 eGates 隊伍。</li>
+              <li>取下護照套，打開含照片及個人資料的護照頁。</li>
+              <li>依讀卡機指示放置護照。</li>
+              <li>面向攝影機，依畫面提示完成辨識。</li>
+              <li>閘門開啟後通過。</li>
+            </ol>
+            每位旅客都要個別通過。一般旅客不需要填寫紙本英國入境卡。
+          </td>
+        </tr>
+        <tr>
+          <td>3</td><td><strong>Baggage Reclaim</strong><br>提領托運行李</td>
+          <td>跟隨 Baggage Reclaim 指標，查看航班號碼及行李轉盤編號，領取托運行李。若行李未出現，離開行李提領區前先聯絡航空公司行李服務櫃檯。</td>
+        </tr>
+        <tr>
+          <td>4</td><td><strong>Customs</strong><br>海關申報</td>
+          <td>
+            領取行李後通過海關。沒有需要申報的物品、且符合相關免稅額者，走 Green Channel；有物品需要申報或超過適用免稅額者，走 Red Channel。
+            <ul>
+              <li><strong>Green – Nothing to Declare：</strong>無須申報。</li>
+              <li><strong>Red – Goods to Declare：</strong>需要申報物品或不確定是否符合規定時使用。</li>
+            </ul>
+            從希臘等歐盟國家帶入英國的肉類、乳製品及其他食品，可能有額外限制；出發前請查看最新規定。
+          </td>
+        </tr>
+        <tr>
+          <td>5</td><td><strong>Arrivals Hall</strong><br>進入抵達大廳</td>
+          <td>通過海關後即可進入抵達大廳，與接機者會合，或依指標前往計程車、Uber、Heathrow Express、Elizabeth line 或 London Underground。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 style="color: var(--indigo-accent);">三、英國海關個人物品免稅額（參考）</h3>
+    <p>以下為一般個人用途的參考免稅額；酒類可依英國海關規則在部分類別間分配額度，不能把不同旅客的個人額度合併使用。商業用途、轉售或受限制物品另有規定。</p>
+    <table class="ref-table">
+      <thead><tr><th>類別</th><th>一般免稅額</th><th>備註</th></tr></thead>
+      <tbody>
+        <tr><td>香菸</td><td>200 支</td><td>或依官方規定選擇其他煙草產品額度</td></tr>
+        <tr><td>其他個人物品／禮物</td><td>£390</td><td>超過額度通常需要申報並繳稅；特定物品另有規定</td></tr>
+      </tbody>
+    </table>
+    <p class="cultural-note-footer">提醒：上述是一般個人旅客的參考數字，並非所有物品都適用同一套額度。若攜帶超額酒菸或高價物品，請依出發當日 GOV.UK 指引判斷是否可攜帶及是否須申報。</p>
+
+    <h3 style="color: var(--indigo-accent);">四、Heathrow 入境隨身檢查清單</h3>
+    <div class="stay-box">
+      <div class="stay-details">
+        <div>☐ 有效的美國生物辨識護照（Biometric Passport）</div>
+        <div>☐ 已核准的 UK ETA，並連結到本次使用的同一本護照</div>
+        <div>☐ H10 London Waterloo 訂房資料及英國住宿地址</div>
+        <div>☐ 回程／續程機票資料</div>
+        <div>☐ 抵達後依指示通過 eGates 或人工護照查驗</div>
+        <div>☐ 領取托運行李</div>
+        <div>☐ 依攜帶物品選擇正確的海關通道</div>
+      </div>
+    </div>
+
+    <div class="schedule-strip">入境流程簡表：下機 → Passport Control（eGate／人工查驗）→ Baggage Reclaim（領行李）→ Customs（海關）→ Arrivals Hall（抵達大廳）。</div>
+
+    <h3 style="color: var(--indigo-accent);">五、官方資訊（出發前再次確認）</h3>
+    <ul>
+      <li><a class="ext-link" href="https://www.gov.uk/eta" target="_blank" rel="noopener">GOV.UK – UK ETA 申請及規定 ↗</a></li>
+      <li><a class="ext-link" href="https://www.gov.uk/uk-border-control/at-border-control" target="_blank" rel="noopener">GOV.UK – UK Border Control 入境查驗 ↗</a></li>
+      <li><a class="ext-link" href="https://www.gov.uk/bringing-goods-into-uk-personal-use" target="_blank" rel="noopener">GOV.UK – Bringing goods into Great Britain 個人物品及海關規定 ↗</a></li>
+      <li><a class="ext-link" href="https://www.heathrow.com/arrivals/immigration-and-passports" target="_blank" rel="noopener">Heathrow – Immigration and Passports ↗</a></li>
+    </ul>
+
+    <p class="cultural-note-footer"><strong>旅行日期提醒：</strong>本附錄依目前公布的英國入境規定整理，供 2027 年 4 月行程準備。ETA 費用、eGate 使用資格、海關免稅額及食品限制都可能更新；請於出發前再次查看 GOV.UK 官方網站。</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>2027 London (倫敦) 與 England (英格蘭) 七日紀行（4/9–4/15）- design, plan and review by YM + AI + Liz staring 11.24.2026</p>
+  <p style="margin-top: 0.4rem; font-size: 0.9rem;">地點名稱均附英文原名，方便現場問路與購票核對。</p>
+</footer>
+
+<script>
+  document.querySelectorAll('.day-nav a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var targetId = this.getAttribute('href').slice(1);
+      var targetEl = document.getElementById(targetId);
+      if (targetEl) {
+        e.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { history.replaceState(null, '', '#' + targetId); } catch (err) {}
+      }
+    });
+  });
+  document.querySelectorAll('a[href^="http"]').forEach(function (link) {
+    link.setAttribute('target', '_blank');
+    link.setAttribute('rel', 'noopener noreferrer');
+  });
+</script>
+
+</body>
+</html>
