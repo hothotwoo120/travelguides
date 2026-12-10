@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>聖保羅大教堂導覽 — Cathedral Floor and Crypt Guided Tour</title>
+  <style>
+    :root {
+      --bg-page: #fdfdfc;
+      --bg-card: #fffdf9;
+      --bg-soft: #f7f4ef;
+      --text-main: #0d0a05;
+      --text-muted: #403c35;
+      --ink-sub: #403c35;
+      --maple-red: #8c2f20;
+      --accent: #6e2b2b;
+      --accent-soft: rgba(110, 43, 43, 0.08);
+      --border: #dfd6c5;
+      --border-soft: #e4dcd0;
+      --shadow: 0 8px 24px rgba(73, 69, 64, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Georgia, serif;
+      line-height: 1.75;
+      font-size: 1.05rem;
+    }
+
+    .container {
+      width: 96%;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: clamp(16px, 3vw, 48px) clamp(14px, 3vw, 48px) 72px;
+    }
+
+    header.hero {
+      background: linear-gradient(145deg, #4c4541 0%, #46332c 65%, #6e2b2b 100%);
+      color: #fbf8f2;
+      border-radius: 18px;
+      padding: clamp(22px, 3.2vw, 40px) clamp(18px, 3vw, 36px);
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .hero-kicker {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e6d6be;
+      margin-bottom: 10px;
+    }
+
+    header.hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    header.hero p {
+      margin: 0;
+      color: #f2eadc;
+      font-size: 1rem;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.84rem;
+      color: #fbf8f2;
+      background: rgba(251, 248, 242, 0.14);
+      border: 1px solid rgba(230, 214, 190, 0.35);
+      padding: 3px 11px;
+      border-radius: 999px;
+    }
+
+    /* Sticky Navigation Wrapper */
+    .sticky-nav-group {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 2px 10px rgba(44, 40, 37, 0.04);
+      margin-bottom: 28px;
+      border-radius: 12px;
+    }
+
+    .day-nav {
+      padding: 0.55rem 0.75rem;
+      overflow-x: auto;
+      white-space: nowrap;
+      text-align: center;
+    }
+
+    .day-nav + .day-nav {
+      border-top: 1px solid rgba(228, 220, 208, 0.65);
+      padding-top: 0.45rem;
+      padding-bottom: 0.55rem;
+    }
+
+    .day-nav a {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--ink-sub);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 0.35rem 0.85rem;
+      margin: 0 0.15rem;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .day-nav a:hover {
+      background: var(--maple-red);
+      color: #fff;
+    }
+
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(18px, 2.4vw, 32px);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .card-num {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.2rem, 1.8vw, 1.65rem);
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: clamp(1rem, 1.2vw, 1.15rem);
+      color: var(--accent);
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .note-box {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    .ref-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .ref-links a {
+      font-size: 0.86rem;
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid rgba(110, 43, 43, 0.28);
+      background: var(--accent-soft);
+      padding: 5px 11px;
+      border-radius: 8px;
+    }
+
+    .ref-links a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.96rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-soft);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .observe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .observe-item {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .observe-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+    }
+
+    .observe-item p {
+      margin: 0;
+    }
+
+    footer.sources {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 28px;
+    }
+
+    footer.sources h2 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    footer.sources ul {
+      margin: 0;
+    }
+
+    footer.sources a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
+    img, video, iframe {
+      max-width: 100%;
+    }
+
+    p, li, td, th {
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        padding: 14px 12px 40px;
+      }
+
+      header.hero, section.card, footer.sources {
+        padding: 20px 16px;
+        border-radius: 12px;
+      }
+
+      .observe-grid {
+        grid-template-columns: 1fr;
+      }
+
+      th, td {
+        padding: 9px 10px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .observe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-kicker">St Paul's Cathedral · Cathedral Floor and Crypt Guided Tour</div>
+      <h1>聖保羅大教堂（St Paul's Cathedral）導覽</h1>
+      <p>
+        St Paul's Cathedral 位於倫敦市中心，是英國聖公會（Church of England）倫敦教區的主教座堂。<strong>Cathedral Floor and Crypt Tour</strong> 為約 90 分鐘的英文真人導覽，帶領參觀教堂主殿、地下墓室、幾何螺旋樓梯與唱詩班席，其中部分區域平常不一定對一般遊客開放。
+      </p>
+      <div class="hero-tags">
+        <span class="hero-tag">約 90 分鐘</span>
+        <span class="hero-tag">英文真人導覽</span>
+        <span class="hero-tag">免費（需購買入場門票）</span>
+      </div>
+    </header>
+
+    <div class="sticky-nav-group">
+      <nav class="day-nav">
+        <a href="#cathedral-floor">1. Cathedral Floor 教堂主殿</a>
+        <a href="#crypt">2. Crypt 地下墓室</a>
+        <a href="#geometric-staircase">3. Geometric Staircase 幾何螺旋樓梯</a>
+        <a href="#quire">4. Quire 唱詩班席</a>
+        <a href="#comparison">導覽重點比較</a>
+        <a href="#tour-info">預訂與參觀資訊</a>
+        <a href="#visit-tips">參觀建議</a>
+      </nav>
+      <nav class="day-nav appendix-nav">
+         <a href="WestminsterAbbey.html#church-abbey-cathedral">附錄 Church, Abbey and Catheral</a>
+         <a href="WestminsterAbbey.html#monk-priest-father">附錄 Monk, Priest and Father</a>
+      </nav>
+    </div>
+
+    <section id="cathedral-floor" class="card">
+      <div class="card-header">
+        <h2>1. Cathedral Floor（教堂主殿）</h2>
+      </div>
+
+      <h3>Nave（中殿）</h3>
+      <p>
+        教堂內主要的長形空間，是信徒及訪客聚集的地方，可欣賞宏偉的建築結構、高聳的天花板與精美的裝飾。
+      </p>
+
+      <h3>Dome（圓頂）</h3>
+      <p>
+        由建築師 Christopher Wren 設計，是聖保羅大教堂最著名的建築特色之一，也是倫敦重要的城市地標。
+      </p>
+
+      <h3>High Altar（主祭壇）</h3>
+      <p>
+        教堂舉行重要宗教儀式的地方，也是整個教堂東端的重要焦點。
+      </p>
+
+      <h3>Monuments（紀念碑）</h3>
+      <p>
+        教堂內有許多紀念英國歷史人物、軍事將領及重要人物的雕塑與紀念碑。
+      </p>
+
+      <div class="note-box">
+        <strong>參觀重點</strong>
+        了解教堂建築、圓頂設計、宗教用途及英國歷史。
+      </div>
+    </section>
+
+    <section id="crypt" class="card">
+      <div class="card-header">
+        <h2>2. Crypt（地下墓室）</h2>
+      </div>
+
+      <p>
+        Crypt 是教堂地下的墓室，安葬及紀念許多英國重要歷史人物，可見墓碑、紀念碑及相關展示。
+      </p>
+
+      <div class="observe-grid">
+        <div class="observe-item">
+          <strong>Admiral Lord Nelson（納爾遜海軍上將）</strong>
+          <p>
+            英國著名海軍將領，在 1805 年特拉法加海戰（Battle of Trafalgar）中率領英國海軍取得勝利，被視為英國海軍歷史上的重要英雄。
+          </p>
+        </div>
+
+        <div class="observe-item">
+          <strong>Duke of Wellington（威靈頓公爵）</strong>
+          <p>
+            英國軍事將領及政治人物，以 1815 年滑鐵盧戰役（Battle of Waterloo）擊敗拿破崙而聞名。
+          </p>
+        </div>
+
+        <div class="observe-item">
+          <strong>Sir Christopher Wren（克里斯多佛・雷恩爵士）</strong>
+          <p>
+            英國著名建築師，也是重建聖保羅大教堂的主要設計者，其墓位於地下墓室。
+          </p>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <strong>參觀重點</strong>
+        了解英國海軍、軍事及建築歷史，以及重要人物的安葬地。
+      </div>
+    </section>
+
+    <section id="geometric-staircase" class="card">
+      <div class="card-header">
+        <h2>3. Geometric Staircase（幾何螺旋樓梯）</h2>
+      </div>
+
+      <p>
+        Geometric Staircase 是聖保羅大教堂內具代表性的螺旋樓梯，展現建築設計團隊的精巧技術。
+      </p>
+
+      <ul>
+        <li>位於教堂南側鐘樓區域。</li>
+        <li>以優雅的螺旋結構及幾何設計聞名。</li>
+        <li>展示 Christopher Wren 建築設計團隊的精巧技術。</li>
+        <li>是教堂內部值得留意的建築特色。</li>
+      </ul>
+
+      <div class="note-box">
+        <strong>參觀重點與提醒</strong>
+        觀察樓梯的螺旋結構、幾何設計及建築工程特色；導覽參觀樓梯區域，不代表可自由進入所有樓梯或攀爬。
+      </div>
+    </section>
+
+    <section id="quire" class="card">
+      <div class="card-header">
+        <h2>4. Quire（唱詩班席／聖職人員席）</h2>
+      </div>
+
+      <p>
+        Quire 位於教堂靠近主祭壇的區域，是唱詩班及神職人員進行宗教禮拜的地方。
+      </p>
+
+      <h3>Choir Stalls（唱詩班座席）</h3>
+      <p>
+        設有精美的木製雕刻座椅，供唱詩班成員及神職人員使用。
+      </p>
+
+      <h3>Choir（唱詩班）</h3>
+      <p>
+        在宗教禮拜期間演唱聖詩及宗教音樂，是英國聖公會禮拜文化的重要部分。
+      </p>
+
+      <div class="note-box">
+        <strong>參觀重點</strong>
+        欣賞木雕座椅、了解唱詩班的功能，以及英國聖公會的禮拜傳統。
+      </div>
+    </section>
+
+    <section id="comparison" class="card">
+      <div class="card-header">
+        <h2>四個導覽地點總整理</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>英文名稱</th>
+              <th>中文名稱</th>
+              <th>主要參觀特色</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cathedral Floor</td>
+              <td>教堂主殿</td>
+              <td>Nave、Dome、High Altar、Monuments</td>
+            </tr>
+            <tr>
+              <td>Crypt</td>
+              <td>地下墓室</td>
+              <td>Nelson、Wellington、Christopher Wren</td>
+            </tr>
+            <tr>
+              <td>Geometric Staircase</td>
+              <td>幾何螺旋樓梯</td>
+              <td>特殊的幾何建築及螺旋結構</td>
+            </tr>
+            <tr>
+              <td>Quire</td>
+              <td>唱詩班席</td>
+              <td>木製雕刻座椅、宗教禮拜文化</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tour-info" class="card">
+      <div class="card-header">
+        <h2>導覽預訂及參觀資訊（Cathedral Floor and Crypt Tour）</h2>
+      </div>
+      <ul>
+        <li><strong>導覽時間：</strong>約 90 分鐘。</li>
+        <li><strong>語言：</strong>英文真人導覽。</li>
+        <li><strong>導覽費用：</strong>免費，已包含在一般入場門票內。</li>
+        <li><strong>舉辦日期：</strong>星期一至星期六（依當日安排）。</li>
+        <li><strong>時間：</strong>通常上午 11:00 至下午 3:00 之間安排不同場次。</li>
+        <li><strong>報名方式：</strong>當天到 Guiding Desk 詢問及報名，名額視乎供應情況。</li>
+      </ul>
+
+      <div class="note-box">
+        <strong>重要提醒</strong>
+        <ul>
+          <li>免費的是導覽服務，不是教堂入場門票；必須先購買一般 Sightseeing Ticket。</li>
+          <li>導覽場次及參觀區域可能因宗教活動或特殊安排而改變。</li>
+          <li>建議入場後先確認當天導覽時間，再安排其他參觀活動。</li>
+        </ul>
+      </div>
+
+      <div class="ref-links">
+        <a href="https://www.stpauls.co.uk/guided-and-self-guided-tours" target="_blank" rel="noopener noreferrer">St Paul's Cathedral – Guided and Self-guided Tours ↗</a>
+        <a href="https://www.stpauls.co.uk/book-tickets" target="_blank" rel="noopener noreferrer">St Paul's Cathedral – Book Tickets ↗</a>
+      </div>
+    </section>
+
+    <section id="visit-tips" class="card">
+      <div class="card-header">
+        <h2>參觀建議</h2>
+      </div>
+      <ol>
+        <li>先購買一般入場門票。</li>
+        <li>入場後先到 Guiding Desk 確認 90 分鐘導覽時間。</li>
+        <li>參加 Cathedral Floor and Crypt Tour。</li>
+        <li>導覽結束後，自行參觀 Dome Galleries（圓頂觀景區）。</li>
+        <li>使用中文 Multimedia Guide 補充歷史及建築資訊。</li>
+      </ol>
+
+      <div class="note-box">
+        <strong>建議預留時間</strong>
+        約 2.5–3 小時，讓參觀過程不必太匆忙。
+      </div>
+    </section>
+
+    <footer class="sources">
+      <h2>官方連結</h2>
+      <ul>
+        <li><a href="https://www.stpauls.co.uk/guided-and-self-guided-tours" target="_blank" rel="noopener noreferrer">St Paul's Cathedral – Guided and Self-guided Tours</a></li>
+        <li><a href="https://www.stpauls.co.uk/book-tickets" target="_blank" rel="noopener noreferrer">St Paul's Cathedral – Book Tickets</a></li>
+      </ul>
+    </footer>
+  </div>
+</body>
+</html>

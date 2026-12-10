@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="UK Parliament 完整導覽與問答紀錄：Westminster Hall、Central Lobby、House of Commons 與 House of Lords 歷史、制度、立法程序、詞彙、附錄美英制度比較與實務問答。">
+<title>UK Parliament 英國國會完整導覽與問答紀錄</title>
+<style>
+:root{
+  --ink:#24313b; --muted:#667580; --paper:#fbfaf7; --card:#fff;
+  --blue:#29485b; --gold:#b38b45; --line:#e7e2d8; --soft:#f1eee7;
+  --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; scroll-padding-top:116px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.8}
+a{color:#245b78;text-decoration:none}
+a:hover{text-decoration:underline}
+header{
+  color:#fff;background:linear-gradient(120deg,rgba(25,47,61,.96),rgba(45,73,87,.88)),
+  radial-gradient(circle at 85% 15%,#b38b45 0,transparent 35%);
+  padding:48px 22px 38px;
+}
+.hero{max-width:var(--max);margin:auto}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;color:#e4c98f;font-size:.78rem;font-weight:700}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.18;margin:.45rem 0 .8rem}
+header p{max-width:1080px;color:#e8edf0;margin:0;font-size:1.05rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.pill{border:1px solid rgba(255,255,255,.32);border-radius:999px;padding:5px 13px;font-size:.88rem;color:#fff}
+nav{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{max-width:var(--max);margin:auto;padding:8px 18px;display:flex;flex-direction:column;gap:6px}
+.nav-row{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;align-items:center}
+.nav-row-secondary{border-top:1px dashed var(--line);padding-top:6px}
+nav a{font-size:.88rem;color:var(--blue);padding:5px 10px;border-radius:7px}
+nav a:hover{background:var(--soft);text-decoration:none}
+main{max-width:var(--max);margin:30px auto 70px;padding:0 20px}
+section{margin:0 0 42px;scroll-margin-top:114px}
+h2{font-size:1.55rem;color:var(--blue);margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+h3{font-size:1.12rem;color:var(--blue);margin:20px 0 8px}
+h4{font-size:1.02rem;color:var(--blue);margin:16px 0 6px}
+p{margin:8px 0 13px}
+.lead{font-size:1.08rem;color:#43535e}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 19px;box-shadow:0 3px 14px rgba(35,48,58,.035)}
+.card h3{margin-top:0}
+.big-number{font-size:1.45rem;font-weight:750;color:var(--gold);line-height:1.25}
+.small{font-size:.9rem;color:var(--muted)}
+.note{background:#f3f0e8;border-left:4px solid var(--gold);padding:13px 16px;border-radius:0 9px 9px 0;margin:15px 0}
+.qa,.diff-box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;padding:14px 18px;margin:14px 0}
+.qa-q,.diff-title{font-weight:700;color:var(--blue);margin-bottom:6px}
+.diff-title{font-size:1.08rem}
+.flow-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:12px 0 18px;font-weight:600;color:var(--blue)}
+.flow-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-align:center;box-shadow:0 3px 14px rgba(35,48,58,.035)}
+.flow-step{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px auto;max-width:340px}
+.flow-arrow{color:var(--gold);font-weight:700;font-size:1.2rem;line-height:1.2}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0 18px}
+th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f1eee7;color:var(--blue);font-weight:700}
+tr:last-child td{border-bottom:0}
+ul,ol{padding-left:1.3rem;margin:8px 0 14px}
+li{margin:5px 0}
+.term{font-weight:700;color:var(--blue)}
+code{background:var(--soft);padding:2px 6px;border-radius:5px;font-size:.92em}
+footer{background:#243b4a;color:#e8edf0;padding:25px 20px;text-align:center;font-size:.88rem}
+footer a{color:#f0d69f}
+@media(max-width:700px){
+ .grid,.grid.three{grid-template-columns:1fr}
+ header{padding:35px 20px 30px}
+ main{padding:0 15px;margin-top:23px}
+ th,td{padding:9px 10px;font-size:.93rem}
+}
+@media print{
+ nav{display:none} body{background:#fff} header{background:#29485b!important;print-color-adjust:exact}
+ main{max-width:none;margin:20px auto} section{break-inside:avoid}
+ .card,table,.qa,.flow-box,.diff-box,.flow-card{box-shadow:none}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">UK PARLIAMENT · PALACE OF WESTMINSTER</div>
+  <h1>UK Parliament 英國國會<br></h1>
+  <p>整理收錄 Westminster Hall、Central Lobby、House of Commons 與 House of Lords、立法程序、附錄美英制度比較。</p>
+ </div>
+</header>
+
+<nav aria-label="主要與次要章節導覽">
+ <div class="nav-wrap">
+  <div class="nav-row" aria-label="主要章節導覽">
+   <a href="#westminster-hall">Westminster Hall</a>
+   <a href="#central-lobby">Central Lobby</a>
+   <a href="#commons">House of Commons</a>
+   <a href="#lords">House of Lords</a>
+   <a href="#law-making">立法程序</a>
+   <a href="#vocabulary">詞彙總覽</a>
+   <a class="ext-link" href="https://virtualtour.parliament.uk/palaceofwestminster" target="_blank" rel="noopener">Virtual Tour ↗</a>
+  </div>
+  <div class="nav-row nav-row-secondary" aria-label="附錄章節導覽">
+   <a href="#appendix-us-uk">附錄：US vs. UK 比較</a>
+   <a href="#comparison">1. 直接比較表</a>
+   <a href="#differences">2. 三大重要差異</a>
+   <a href="#memory">3. 快速記憶法</a>
+   <a href="#sources">4. 官方參考來源</a>
+  </div>
+ </div>
+</nav>
+
+<main>
+<section id="westminster-hall">
+ <h2>1. Westminster Hall 西敏廳</h2>
+ <p>
+  Westminster Hall is the oldest building on the estate （西敏廳建築群中最古老的建築），在英國歷史上一直扮演著重要的角色。
+  最初的建築工程於西元 1099 年的五旬節（Whitsun）之前完工。當時，它是英格蘭最大的廳堂，甚至可能也是全歐洲最大的廳堂。<br>
+  西敏廳曾見證許多重要的歷史事件，包括伊麗莎白一世（Elizabeth I）和詹姆士二世（James II）的加冕宴會、伊麗莎白二世（Elizabeth II）的加冕午宴，以及蓋伊・福克斯（Guy Fawkes）和查理一世（Charles I）的審判。<br>
+  英格蘭的法律制度很大程度上也是在西敏廳逐步發展形成的。到了 14 世紀，西敏廳已成為數個主要法院的所在地 (main law courts)。
+  時至今日，西敏廳除了對遊客開放，也用於舉辦公共活動、典禮，以及英國重要人物遺體供民眾瞻仰的國葬儀式（lying-in-state）。
+ </p>
+
+ <h3>重要詞彙補充</h3>
+ <table>
+  <thead><tr><th>英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>estate</td><td>此處指整個建築區，而不是一般所說的「房地產」。</td></tr>
+   <tr><td>Whitsun</td><td>五旬節，基督教節日，指復活節後第七個星期日及其相關節期。</td></tr>
+   <tr><td>coronation banquet</td><td>加冕宴會。</td></tr>
+   <tr><td>lying-in-state</td><td>重要人物逝世後，遺體安置於公共場所，讓民眾前往瞻仰致敬的儀式。</td></tr>
+  </tbody>
+ </table>
+
+ <h3>Floor plaques: Lyings-in-state 地面紀念牌：國葬瞻仰儀式</h3>
+ <p>Floor plaques (地面上的紀念牌) 是為了紀念多位重要歷史人物曾在此舉行的遺體瞻仰儀式，包括溫斯頓・邱吉爾（Winston Churchill）、王太后（Queen Mother）、喬治六世（George VI）、愛德華七世（Edward VII），以及最近一次舉行此儀式的英國女王伊麗莎白二世（Queen Elizabeth II）。</p>
+
+ <div class="qa">
+  <div class="qa-q">問：Is the Cromwell Green, Visitor entrance connecting to the Westminster Hall directly?</div>
+  <p><strong>答：</strong>Yes. If you are visiting Westminster Hall as part of a UK Parliament tour, the Cromwell Green Visitor Entrance is the correct entrance. You do not need to find a separate entrance to Westminster Hall.</p>
+  <p>The process is:</p>
+  <ol>
+   <li>Enter through the Cromwell Green Visitor Entrance.</li>
+   <li>Go through airport-style security screening.</li>
+   <li>Proceed inside the Palace of Westminster.</li>
+   <li>You will reach Westminster Hall, where staff will direct you to your tour meeting point.</li>
+  </ol>
+  <p>The official Parliament website specifically instructs Big Ben tour visitors to enter through Cromwell Green and says they will be directed to the tour meeting point upon entering Westminster Hall.</p>
+  <p><strong>My suggestion:</strong> If your tour starts at a particular time, arrive at least 30 minutes early for security checks.</p>
+ </div>
+</section>
+
+<section id="central-lobby">
+ <h2>2. Central Lobby 中央大廳、王室雕像、郵局與嵌花地磚</h2>
+
+ <h3>Central Lobby 中央大廳</h3>
+ <p>中央大廳位於下議院（House of Commons）與上議院（House of Lords）之間的中間位置，因此是連接這兩個議事廳的主要通道。任何民眾都可以前往中央大廳，與國會議員（Members of Parliament, MPs）或上議院議員會面，或向他們表達意見、進行遊說（lobby）。</p>
+
+ <h3>The Post Office 郵局</h3>
+ <p>下議院郵局（House of Commons Post Office）於 1698 年正式設立。這項設立是根據 1695 年一個特別委員會（Select Committee）的建議而進行的。該特別委員會的成立，起因於一宗針對 Richard Frogatt 的調查。Richard Frogatt 因竊取多位國會議員的信件而遭到逮捕 (apprehended)。這些信件原本放置在議事廳（Chamber）外的木製信箱中，但由於存放地點缺乏安全防護 (unsecure location)，讓他有機可乘。</p>
+
+ <div class="qa">
+  <div class="qa-q">問：Is the post office open to public for mailing postcards</div>
+  <p><strong>答：</strong> 但目前找到的資料顯示：</p>
+  <ul>
+   <li>國會內的郵局主要供議員及工作人員使用。</li>
+   <li>位於 Central Lobby 的郵局目前列為供國會工作人員使用。</li>
+   <li>Portcullis House 內也有郵局，但同樣不是一般遊客服務設施。</li>
+  </ul>
+  <p>如果你想寄明信片: 街上的 Royal Mail 紅色郵筒：</strong>買好郵票、貼在明信片上，直接投入郵筒即可。</p>
+ </div>
+
+ <h3>Royal statues 王室雕像</h3>
+ <p>中央大廳（Central Lobby）高窗周圍的拱門上，裝飾著英格蘭與蘇格蘭歷代國王及女王的雕像，人物從愛德華一世（Edward I）開始。這 48 尊雕像由雕塑家 John Thomas 及 Thames Bank Workshop 工作室創作，俯瞰著威斯敏斯特宮內的中央交會處，也就是下議院（House of Commons）與上議院（House of Lords）之間的主要通道。</p>
+
+ <div class="qa">
+  <div class="qa-q">問：這些雕像是一次完成的 還是 逐年加入</div>
+  <p><strong>答：</strong>這些王室雕像並不是逐年慢慢增加的，而是屬於威斯敏斯特宮重建時期的一項整體裝飾計畫，主要在 1853 至 1855 年間完成並安裝。不過，設計與製作過程分成幾個階段。</p>
+  <ol>
+   <li><strong>最初的構想（1844 年）：</strong>當時的藝術委員會提出「Royal Ancestry（王室祖先）」雕像計畫，希望在宮殿牆壁的壁龕中，依照歷史年代排列英國歷代君主及其配偶的雕像。最初構想比現在規模更大，甚至打算追溯到更早期的英國王國時代。</li>
+   <li><strong>設計與製作（1850 年代初期）：</strong>雕塑家 John Thomas 負責整體設計，由 Thames Bank Workshop 的團隊協助製作。製作程序包括：（1）先繪製小比例設計圖，供委員會審核；（2）製作與真人大小相同的石膏模型；（3）依照石膏模型，以石材雕刻出正式雕像。1853 年，其中 40 個石膏模型曾在倫敦的水晶宮（Crystal Palace）公開展出。</li>
+   <li><strong>正式安裝（1853–1855 年）：</strong>這批雕像最後縮減為 60 尊，於 1853 至 1855 年間安裝在威斯敏斯特宮內，主要分布於 Central Lobby（中央大廳）與 St Stephen's Hall（聖史蒂芬大廳）。雕像通常以三尊為一組，垂直排列在牆壁的壁龕內。資料來源：英國國會官方文物典藏網站。</li>
+  </ol>
+  <p><strong>一個有趣的補充：</strong>你之前看到的介紹提到 Central Lobby 有 48 尊雕像。這是中央大廳內的數量；整個 Royal Ancestry 計畫原本共安裝了 60 尊，另外一些位於 St Stephen's Hall。所以，這不是後來每年逐漸增添的雕像，而是 19 世紀中葉威斯敏斯特宮重建時，統一規劃、分階段製作，再集中安裝的一組歷史藝術作品。</p>
+ </div>
+
+ <div class="qa">
+  <div class="qa-q">問：後來 的 kings an queens 不能被加入 對吧</div>
+  <p><strong>答：</strong>對，如果你指的是 Westminster Palace 這一組 Royal Ancestry（王室祖先）雕像，後來登基的國王和女王並沒有被加入這個系列。原因是這組雕像在設計時，已經設定了明確的歷史年代範圍：</p>
+  <ul>
+   <li><strong>起點：</strong>1066 年的威廉一世（William I），即征服者威廉。</li>
+   <li><strong>終點：</strong>1837 年的威廉四世（William IV）及其王后 Adelaide。</li>
+   <li><strong>製作與安裝：</strong>1853–1855 年，共 60 尊石雕。</li>
+   <li><strong>原本的規劃：</strong>曾考慮納入更早期的君主，但最後縮減為 60 尊。</li>
+  </ul>
+  <table>
+   <thead><tr><th>君主</th><th>在位年代</th><th>是否列入這組雕像</th></tr></thead>
+   <tbody>
+    <tr><td>維多利亞女王 Victoria</td><td>1837–1901</td><td>否</td></tr>
+    <tr><td>愛德華七世 Edward VII</td><td>1901–1910</td><td>否</td></tr>
+    <tr><td>喬治五世 George V</td><td>1910–1936</td><td>否</td></tr>
+    <tr><td>伊麗莎白二世 Elizabeth II</td><td>1952–2022</td><td>否</td></tr>
+    <tr><td>查理三世 Charles III</td><td>2022–至今</td><td>否</td></tr>
+   </tbody>
+  </table>
+  <p><strong>有趣的是：</strong>這組雕像並不是要持續記錄英國歷代君主，而是威斯敏斯特宮在 19 世紀重建時的一項固定藝術裝飾計畫。它更像是一幅以雕像呈現的歷史王室家譜，而不是會隨著新君主登基而更新的名單。</p>
+ </div>
+
+ <h3>Encaustic tiles 釉燒嵌花地磚</h3>
+ <p>「Encaustic」這個詞的意思是「燒入」或「燒製於其中」。這種製作技術能確保即使地磚表面因長年踩踏而逐漸磨損，圖案仍然可以保留下來。這種工藝在中世紀時期曾被廣泛使用，但在宗教改革（Reformation）期間逐漸失傳，直到 19 世紀初才重新復興。威斯敏斯特宮（Palace of Westminster）內有許多這種嵌花地磚，尤其可以在中央大廳（Central Lobby）及聖史蒂芬大廳（St Stephen’s Hall）看到。</p>
+ <table>
+  <thead><tr><th>英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Encaustic（發音：<code>en-KAW-stik</code>）</td><td>源自希臘語，意指「燒入」。在地磚工藝中，指將不同顏色的黏土嵌入地磚表面，再經高溫燒製，使圖案與磚體融為一體。</td></tr>
+   <tr><td>Encaustic tiles</td><td>嵌花地磚，也可稱為彩色嵌花磚。</td></tr>
+  </tbody>
+ </table>
+ <p><strong>特別值得留意：</strong>這種地磚的圖案不是印刷或塗在表面上的，而是由不同顏色的黏土嵌入磚體形成。因此，即使表面磨損，圖案也不會像一般表面彩繪一樣輕易消失。</p>
+</section>
+
+<section id="commons">
+ <h2>3. House of Commons 下議院議事廳與議會傳統</h2>
+
+ <h3>Commons Gallery entrance 下議院旁聽席入口</h3>
+ <p>下議院入場許可辦公室（Admission Order Office）負責發放進入下議院議事廳旁聽席（House of Commons Chamber Gallery）的門票 (tickets)。如果想進入下議院旁聽首相答問時間（Prime Minister’s Question Time，PMQs），必須持有門票。但是，如果是旁聽下議院或上議院的其他辯論 (debates)，則不需要門票。</p>
+ <table>
+  <thead><tr><th>英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Commons Gallery</td><td>下議院旁聽席，指議事廳內供公眾觀看議會辯論的座位區。</td></tr>
+   <tr><td>Admission Order Office</td><td>入場許可辦公室，負責安排及發放旁聽席入場許可。</td></tr>
+   <tr><td>Prime Minister’s Question Time (PMQs)</td><td>首相答問時間，通常是每週三，下議院議員可以向首相提問。</td></tr>
+   <tr><td>debates</td><td>議會辯論，指議員在議事廳內針對政策、法案或公共議題進行的討論。 <a class="ext-link" href="https://www.parliament.uk/about/how/role/debate/" target="_blank" rel="noopener">Debates in Parliament ↗</a></td></tr>
+  </tbody>
+ </table>
+
+ <h3>House of Commons Chamber 下議院議事廳</h3>
+ <p>英國下議院議事廳是英國國會議員（Members of Parliament，簡稱 MPs）制定法律、質詢政府部長，以及辯論當前各項重要議題的地方。這座議事廳聞名於世，已成為英國政治的重要象徵。現今的下議院議事廳是在第二次世界大戰期間遭受猛烈轟炸後，由建築師 Sir Giles Gilbert Scott 重新設計並重建的。Sir Giles Gilbert Scott 設計了一座採用鋼骨結構、共五層樓的建築，議事廳的上方與下方都設有辦公室。他在設計中引進了現代化的暖氣、照明及通風設備，並擴大旁聽席區域，讓媒體記者與公眾能有更多座位。然而，由於戰後政府預算有限，他為議事廳採用了較為簡潔、樸素的哥德式設計。例如，新議事廳的窗戶使用普通透明玻璃，而非彩繪玻璃；牆面則以樸素的橡木護牆板裝飾 (plain oak panelling)。</p>
+ <table>
+  <thead><tr><th>英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>House of Commons Chamber</td><td>下議院議事廳</td></tr>
+   <tr><td>Members of Parliament (MPs)</td><td>國會議員</td></tr>
+   <tr><td>pass laws</td><td>制定法律</td></tr>
+   <tr><td>question government ministers</td><td>質詢政府部長</td></tr>
+   <tr><td>debate the issues of the day</td><td>辯論當前議題</td></tr>
+   <tr><td>steel-framed building</td><td>鋼骨結構建築</td></tr>
+   <tr><td>heating, light and ventilation</td><td>暖氣、照明及通風設備</td></tr>
+   <tr><td>galleries</td><td>旁聽席／觀眾席</td></tr>
+   <tr><td>post-war budget constraints</td><td>戰後預算限制</td></tr>
+   <tr><td>Gothic design</td><td>哥德式設計</td></tr>
+   <tr><td>oak panelling</td><td>橡木護牆板</td></tr>
+  </tbody>
+ </table>
+ <p><strong>補充：</strong>這裡的 galleries 並不是美術館，而是指議事廳內供記者及公眾旁聽、觀看議會辯論的座席區域。</p>
+
+ <h3>Mace 權杖</h3>
+ <p>下議院議事廳（House of Commons Chamber）— 權杖（Mace /meɪs/）。持權杖的議事警衛官（Serjeant at Arms）穿過中央大廳（Central Lobby）。英國國會中的權杖是王室權威的象徵。沒有這支權杖，下議院便不能正式開會，也不能通過法律。下議院的權杖是一件鍍金銀製的裝飾性權杖，長約五英尺（約 1.52 公尺），可追溯至查理二世（Charles II）在位時期。只有在下議院正式開會期間，權杖才會被放置在議事廳內。每個開會日，議事警衛官（Serjeant at Arms）會手持權杖，走在議長（Speaker）隨行隊伍的最前方，將權杖帶入議事廳。權杖隨後會放置在議事廳中央的議事桌（Table of the House）上。不過，當下議院進入委員會審議程序（Committee）時，權杖則會移至桌子下方的兩個支架上。</p>
+ <table>
+  <thead><tr><th>英文</th><th>中文說明</th></tr></thead>
+  <tbody>
+   <tr><td>Mace</td><td>權杖；象徵議會權威的禮儀權杖（發音：<code>/meɪs/</code>，同 mays）</td></tr>
+   <tr><td>royal authority</td><td>王室權威</td></tr>
+   <tr><td>silver gilt</td><td>鍍金銀</td></tr>
+   <tr><td>ornamental club</td><td>裝飾性權杖</td></tr>
+   <tr><td>Serjeant at Arms</td><td>議事警衛官；負責議會秩序及儀式的官員</td></tr>
+   <tr><td>Speaker</td><td>下議院議長</td></tr>
+   <tr><td>Speaker's procession</td><td>議長的正式隨行隊伍</td></tr>
+   <tr><td>sitting day</td><td>議會開會日</td></tr>
+   <tr><td>the House is sitting</td><td>下議院正在開會</td></tr>
+   <tr><td>in committee</td><td>進入委員會審議程序</td></tr>
+  </tbody>
+ </table>
+ <p><strong>補充（為什麼沒有權杖就不能開會？）：</strong>這支權杖代表君主授予國會的權力。它放在議事桌上，象徵下議院正在合法行使其議會職權。因此，權杖不只是裝飾品，也是下議院正式開會的重要象徵。</p>
+
+ <h3>Ladies’ Gallery 女士旁聽席</h3>
+ <p><strong>原文：</strong>The Ladies' Gallery was created after the fire of 1834. Before this, women who wanted to watch proceedings in the Commons Chamber had to do so via a ventilation shaft in the ceiling, which was restricted and uncomfortable. The Ladies' Gallery, created by Charles Barry, had windows covered with heavy metal grilles, which made it difficult to see or hear. The grilles became both a physical and metaphorical symbol of women's exclusion from Parliament, and later a target of suffragette agitation.</p>
+ <p><strong>中文翻譯：</strong>女士旁聽席是在 1834 年英國國會大廈發生大火後設立的。在此之前，想要旁聽下議院議事廳（Commons Chamber）議事過程的女性，只能透過天花板上的通風管道觀看。這種方式不但受到嚴格限制，也相當不舒適。由建築師 Charles Barry 設計的女士旁聽席，窗戶裝有厚重的金屬柵欄，讓女性很難看清楚議事廳內的情況，也不容易聽清楚議員的發言。這些金屬柵欄不僅在實際上阻隔了女性觀看議會的視線，也象徵著女性被排除在國會政治活動之外。後來，這些柵欄更成為女性參政權運動人士（suffragettes）抗議的目標。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Ladies’ Gallery</td><td>女士旁聽席。</td></tr>
+   <tr><td>fire of 1834</td><td>1834 年國會大廈大火。</td></tr>
+   <tr><td>proceedings</td><td>議事過程、議會活動。</td></tr>
+   <tr><td>ventilation shaft</td><td>通風管道。</td></tr>
+   <tr><td>restricted</td><td>受到限制的。</td></tr>
+   <tr><td>uncomfortable</td><td>不舒適的。</td></tr>
+   <tr><td>heavy metal grilles</td><td>厚重的金屬柵欄。</td></tr>
+   <tr><td>physical symbol</td><td>實際上的象徵／具體象徵。</td></tr>
+   <tr><td>metaphorical symbol</td><td>隱喻性的象徵。</td></tr>
+   <tr><td>exclusion from Parliament</td><td>被排除在國會之外。</td></tr>
+   <tr><td>suffragette</td><td>女性參政權運動人士。</td></tr>
+  </tbody>
+ </table>
+ <p><strong>歷史背景補充：</strong>這段文字反映了當時女性在英國政治中的不平等待遇。即使女性可以進入女士旁聽席，也只能透過被金屬柵欄遮擋的窗戶觀看議事，象徵她們仍被隔絕在正式政治參與之外。</p>
+
+ <div class="qa">
+  <div class="qa-q">問：花板上的通風管道 人要鑽進去嗎？通風管道 有多大？</div>
+  <p><strong>答：</strong>不是。女性並不是要整個人鑽進通風管道裡面，而是要爬到下議院議事廳上方的閣樓空間（attic），再透過一個通風裝置的開口，向下觀看議事廳。不過，這個地方確實非常狹窄、擁擠，而且不舒服。</p>
+  <p><strong>當時的實際情況：</strong>根據英國國會的歷史資料：</p>
+  <ol>
+   <li><strong>先爬到閣樓：</strong>女性必須經過一連串曲折的走廊和樓梯，才能到達聖史蒂芬禮拜堂（St Stephen's Chapel）上方的閣樓。</li>
+   <li><strong>進入狹小空間：</strong>這不是專門設計的觀眾席，而是閣樓內的一個通風空間。</li>
+   <li><strong>透過通風口觀看：</strong>地板和座椅圍繞著中央的通風裝置設置，女性可以透過通風口的空隙向下看議事廳，也能聽見議員發言。</li>
+  </ol>
+  <p><strong>到底有多大？</strong>有一位曾經到訪的 Frances Lady Shelley 在 1818 年留下了非常具體的描述：她進入一個大約八英尺見方（約 2.44 × 2.44 公尺）的房間，看起來像船上的小船艙。裡面有一扇通風窗、兩張椅子、一張桌子，以及中央一個像煙囪的裝置。</p>
+  <p>這裡要特別注意：八英尺見方指的是她描述的房間大小，不是通風口本身的尺寸。我沒有找到可靠資料記載通風口實際的寬度或高度。</p>
+  <p>另外，當時最多只有約 25 位女性能使用這個空間。她們必須輪流靠近通風口，才能觀看下面的議事情況。</p>
+  <p>Ventilation shaft 容易讓人誤以為是一條可以鑽進去的管道。實際上，它是閣樓內的通風開口，女性是在開口周圍觀看，而不是爬進管道裡。</p>
+ </div>
+
+ <h3>Plaques commemorating MPs killed while being an MP 紀念任職期間遇害國會議員的紀念牌</h3>
+ <p>下議院議事廳內設有多面紋章盾牌，用以紀念所有在擔任國會議員（MP）期間遇害的議員。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Plaques</td><td>紀念牌、紀念匾。</td></tr>
+   <tr><td>commemorate</td><td>紀念。</td></tr>
+   <tr><td>MP (Member of Parliament)</td><td>國會議員。</td></tr>
+   <tr><td>killed while serving as an MP</td><td>在擔任國會議員期間遇害。</td></tr>
+   <tr><td>heraldic shields</td><td>紋章盾牌（刻有家族或個人徽章的盾形裝飾）。</td></tr>
+  </tbody>
+ </table>
+ <p><strong>補充：</strong>這裡的 heraldic shields 不是普通的盾牌，而是帶有紋章圖案的裝飾性盾形紀念物，用來代表並紀念相關議員。</p>
+
+ <h3>Prayer cards 祈禱卡</h3>
+ <p>英國國會的上下兩院，每次正式開會（sitting）都會以基督教祈禱儀式 (Christian faith) 揭開序幕。在下議院（House of Commons），通常由 Speaker’s Chaplain 帶領祈禱；在上議院（House of Lords），則由英格蘭教會（Church of England）的資深主教（Bishop），也就是上議院的靈職議員（Lord Spiritual）輪流帶領祈禱。國會議員（MPs）可以使用祈禱卡，預先保留 (reserve) 議事廳內的座位，並在當天剩餘的會議時間內繼續使用該座位。但是，議員必須親自出席開會前的祈禱儀式，否則其祈禱卡及預留座位都會被撤除。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Prayer cards</td><td>祈禱卡. <a class="ext-link"  href="https://www.parliament.uk/about/how/business/prayers/" target="_blank" rel="noopener">Prayers ↗</a></tr>
+   <tr><td>sitting</td><td>一次正式會議／開會時段</td></tr>
+   <tr><td>Speaker’s Chaplain</td><td>下議院議長的隨行牧師. 下議院設有專門的 Speaker’s Chaplain 職位</td></tr>
+   <tr><td>Lord Spiritual</td><td>上議院本身就有 26 個席位保留給英格蘭教會的大主教與主教（Lords Spiritual），他們本身就是上議院議員，因此由主教群輪流在每個開會日開始時宣讀祈禱文</td></tr>
+  </tbody>
+ </table>
+ <p><strong>補充：</strong>這裡的 prayer card 不只是祈禱用的卡片，而是一種議員保留座位的制度。議員必須出席開會前的祈禱，才能保留當天的座位。</p>
+
+ <div class="qa">
+  <div class="qa-q">問：現在還是用這個系統嗎？議員 沒有自己的固定座位是嗎？</div>
+  <p><strong>答：</strong>是的，截至目前（2026 年 12 月），英國下議院仍然使用 Prayer Card（祈禱卡）制度保留座位。而且，議員通常沒有個人專屬、固定不變的座位。</p>
+  <p>這個制度有幾個特點：</p>
+  <ol>
+   <li><strong>議員沒有自己的固定座位：</strong>下議院共有 650 名議員，但議事廳座位不足以容納所有議員同時坐下。議事廳約有 350 個座位（不同資料對座位數的統計略有差異）；座位不會永久分配給某一位議員；議員可以選擇自己想坐的位置，但必須依照規定保留座位。</li>
+   <li><strong>Prayer Card 如何保留座位？</strong> 每天開會前：（1）議員向議事廳服務人員領取當日的 Prayer Card；（2）在開會前的祈禱時間，把卡片放在自己選定的座位上；（3）議員必須出席祈禱儀式，才能保留該座位；（4）保留的座位可以使用到當天會議結束。這項規定也寫在下議院的議事規則第 7、8 條中。</li>
+   <li><strong>有沒有例外？</strong>有。政府及反對黨的前排議員（Frontbenchers）通常有慣例上的固定座位安排：Government Front Bench（政府前排，位於議長右側）；Opposition Front Bench（反對黨前排，位於議長左側）。其他議員則沒有正式分配的個人座位。</li>
+   <li><strong>為什麼這個制度受到討論？</strong>這套制度把保留座位與出席基督教祈禱聯繫起來，因此有人質疑它是否適合現代多元宗教及非宗教的議會環境。2026 年 11 月，甚至有一項要求廢除 Prayer Card 制度的請願在英國國會網站上公開。這也反映出制度目前仍存在，但其合理性受到討論。</li>
+  </ol>
+  <p><strong>有趣的是：</strong>下議院的座位安排並不是一般人想像的「每位議員都有自己的座位」。議員每天可能選擇不同的位置，只有在遵守保留程序後，才能確保當天有座位可坐。</p>
+ </div>
+
+ <div class="qa">
+  <div class="qa-q">問：座位滿了 怎麼辦？</div>
+  <p><strong>答：</strong>如果下議院議事廳（House of Commons Chamber）的座位全部坐滿，議員不會因此被拒絕進入議事廳，而是可以站在議事廳內指定區域旁聽或參與議事。</p>
+  <p>主要有以下幾種情況：</p>
+  <ol>
+   <li><strong>站在 Bar of the House 後方：</strong>Bar 是議事廳內的一條界線，位於議長座位對面的另一端。議員可以站在這條界線後方觀看議事。</li>
+   <li><strong>坐在旁聽席上方的座位：</strong>議員也可以使用議事廳上方的觀眾席座位。</li>
+   <li><strong>站在通道附近：</strong>在首相答問時間（PMQs）或重要辯論等特別熱門的場合，議事廳可能非常擁擠，部分議員會站在通道或其他允許站立的區域。</li>
+  </ol>
+  <p>英國國會的資料也說明，下議院原本就不是按照 650 位議員都能同時坐下的規模設計的。</p>
+  <p><strong>為什麼不增加座位？</strong> 這其實是有意保留的設計。二戰後重建下議院時，邱吉爾（Winston Churchill）主張保留較小的議事廳。他認為，如果議事廳大到能讓 650 位議員全部坐下，平常出席人數較少時，整個空間會顯得空蕩蕩的。因此，英國下議院保留了這種比較緊密的議事環境，讓重要辯論時的擁擠感也成為其議會文化的一部分。</p>
+  <p>所以，座位滿了並不代表議員不能參與辯論；只是未必能找到座位。</p>
+ </div>
+
+ <h3>Red lines 紅線</h3>
+ <p>議員只能在獲得議長點名、准許發言的位置發言。他們不得站在議事廳地板上、兩條紅線之間的區域發言。</p>
+ <p><strong>補充說明：</strong>這裡的 red lines 是指下議院議事廳地板上的兩條紅線。議員發言時，必須遵守議事規則，不能在紅線之間的區域隨意發言。</p>
+</section>
+
+<section id="lords">
+ <h2>4. House of Lords 上議院議事廳、議長座、反對黨席與王座</h2>
+
+ <h3>House of Lords Chamber 上議院議事廳</h3>
+ <p>上議院在英國國會的運作中扮演重要角色，包括制定法律、監督政府施政，以及提供一個讓具備獨立專業知識的人士發表意見的平台。上議院議事廳擁有國會內最宏偉、最華麗的室內裝潢 (grandest interior)，因為這裡是構成英國國會的三個要素——君主、上議院和下議院 (the Sovereign, the Lords and the Commons) ——共同聚集的地方。議事廳的內部設計由建築師奧古斯都・韋爾比・普金（Augustus Welby Pugin）負責，室內的家具陳設大多以紅色為主色調。每年國會開議大典（State Opening of Parliament）時，君主都會在這裡發表御座演說（King’s Speech），向上下兩院發表演說，闡述政府在新一屆國會會期中的施政計畫與立法議程。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>hold the government to account</td><td>監督政府、要求政府對其施政負責。</td></tr>
+   <tr><td>independent expertise</td><td>獨立的專業知識或專業意見。</td></tr>
+   <tr><td>the Sovereign</td><td>君主，指英國國王或女王。</td></tr>
+   <tr><td>State Opening of Parliament</td><td>國會開議大典，是英國國會新會期正式開始的儀式。</td></tr>
+   <tr><td>parliamentary session</td><td>國會會期。</td></tr>
+  </tbody>
+ </table>
+
+ <div class="qa">
+  <div class="qa-q">問：每年國會開議大典 為什 下議院 要到 上議院議事廳 開會？</div>
+  <p><strong>答：</strong>其實，下議院並不是到上議院議事廳開會。只有在一年一度的「國會開議大典」（State Opening of Parliament）等特定典禮場合，下議院議員才會前往上議院議事廳。這是英國國會一項歷史悠久、具有象徵意義的傳統。</p>
+  <p><strong>國會開議大典時，為什麼下議院議員要到上議院？</strong><br>
+  每當新一屆國會會期開始，英國國王會在上議院議事廳的王座上發表御座演說（King’s Speech），宣布政府在新會期的施政方向及預計推動的法案。因為這個儀式象徵英國國會的三個組成部分共同出席：</p>
+  <ol>
+   <li><strong>君主（The Sovereign）：</strong>國王代表王室。</li>
+   <li><strong>上議院（House of Lords）：</strong>上議院議員出席。</li>
+   <li><strong>下議院（House of Commons）：</strong>下議院議員也受邀出席。</li>
+  </ol>
+  <p>英國國會官方將這個場合稱為三個組成部分共同聚集的場合。</p>
+  <p><strong>下議院議員是怎麼被召集過去的？</strong>這個儀式有一個很有趣的傳統：</p>
+  <ol>
+   <li>國王進入上議院議事廳，坐上王座。</li>
+   <li>國王命令 Black Rod（黑杖官）前往下議院，召集下議院議員。</li>
+   <li>Black Rod 抵達下議院時，下議院議事廳的大門會象徵性地在他面前關上。</li>
+   <li>Black Rod 用手中的黑杖敲門三次，獲准進入後，正式傳達國王的召集命令。</li>
+   <li>下議院議長帶領議員跟隨 Black Rod 前往上議院議事廳。</li>
+   <li>議員站在王座對面的入口附近，也就是 Bar of the House（議事廳界線處），聆聽國王演說。</li>
+  </ol>
+  <p><strong>為什麼下議院的門要故意關在 Black Rod 面前？</strong> 這個動作不是失禮，而是具有重要的歷史象徵意義。它象徵著：下議院有自己的獨立性，不受君主或上議院任意支配。這項傳統與 17 世紀英國國王查理一世（Charles I）曾進入下議院，試圖逮捕五名議員的歷史事件有關。從此，下議院以這種方式表明自己的自主權。</p>
+  <p><strong>所以，上議院議事廳平時是誰使用的？</strong>平時，上議院議事廳是上議院議員開會、辯論及審議法案的地方；下議院議員回到自己的 Commons Chamber 開會。下議院議員到上議院議事廳，主要是為了參加國會開議大典，聆聽國王的御座演說，而不是到那裡進行日常議會辯論。這也解釋了為什麼上議院議事廳的設計如此莊嚴華麗：它不只是議會開會的地方，也是英國君主立憲制度的重要象徵。</p>
+ </div>
+
+ <h3>The woolsack 羊毛議長座</h3>
+ <p>Woolsack 是上議院議長（Lord Speaker）就座的地方。1938 年，這張座椅重新填充了羊毛，所使用的羊毛混合來自英國及大英國協 (Commonwealth) 其他產羊毛國家的羊毛。上議院議長由上議院議員投票選出 (elected by Members of the House of Lords)。其職責包括主持上議院的議事活動、擔任上議院工作的代表大使，以及在國事訪問等重要場合中代表上議院出席。與下議院議長不同，上議院議長並不負責管理議事廳內的議事秩序。上議院主要依靠議員們自行遵守議事規則、維持秩序。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Woolsack</td><td>字面意思是「羊毛袋」，實際上是一張以羊毛填充的座椅，象徵羊毛產業對英國歷史與經濟的重要性。</td></tr>
+   <tr><td>Lord Speaker</td><td>上議院議長，負責主持議事，但權力不像下議院議長那樣具有較強的議事管理職能。</td></tr>
+   <tr><td>preside over business</td><td>主持議事活動，而不是單純主持商業事務。</td></tr>
+   <tr><td>Commonwealth</td><td>大英國協，是由英國及其他成員國組成的國際組織。</td></tr>
+  </tbody>
+ </table>
+
+ <h3>Opposition benches 反對黨議員席</h3>
+ <p>上議院的反對黨議員坐在這一側的席位。即使執政黨可能在下議院擁有最多席次，也不代表它在上議院同樣擁有最多席次。事實上，執政黨在上議院取得過半數席位的情況相當罕見。</p>
+ <table>
+  <thead><tr><th style="width: 25%;">英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Opposition benches</td><td>反對黨議員席，指反對黨議員在議事廳內就座的區域。</td></tr>
+   <tr><td>command a majority</td><td>掌握過半數席位，亦即擁有足以形成多數的議員人數。</td></tr>
+  </tbody>
+ </table>
+ <ul>
+  <li><span class="term"><font color=green>英國上議院議員並非透過全民選舉產生</font></span>，因此上議院的政黨席次分布不一定與下議院相同。<br>
+    上議院議員是由君主依首相建議任命。<a class="ext-link" href="https://www.parliament.uk/business/lords/whos-in-the-house-of-lords/members-and-their-roles/how-members-are-appointed/?utm_source=chatgpt.com" target="_blank" rel="noopener">How members are appointed ↗</a>
+  </li>
+  <li>現在上議院的主要成員: 終身貴族 Life Peers<br>
+    這是目前最主要的產生方式: 例如一個人在政治、科學、醫學、法律、商業、藝術、教育、公共服務等領域有重要成就，可能被提名成為 Life Peer（終身貴族）。<br>
+    流程大致是：提名 → 審查 → 首相建議 → 國王正式任命 → 成為上議院議員. 終身貴族的爵位不能傳給子女；本人去世後，這個爵位及其上議院議員資格就結束。
+  </li>
+ </ul>
+
+ <h3>上議院議員組成、產生方式與制度說明</h3>
+ <p>英國上議院議員（<strong>Members of the House of Lords，簡稱 Peers</strong>）主要不是由全民投票選出，而是透過任命或世襲資格取得議員身分。</p>
+ <p>目前上議院以<strong>終身貴族（Life Peers）</strong>為主。以下說明幾種產生方式，以及誰有權任命。</p>
+
+ <h4>1. 目前上議院議員有哪幾種？</h4>
+ <p>截至 2026 年 12 月，英國上議院的議員主要分為兩類：</p>
+ <table>
+  <thead><tr><th>類別</th><th>說明</th></tr></thead>
+  <tbody>
+   <tr><td><strong>① 終身貴族（Life Peers）</strong></td><td>這是人數最多的一類。由君主任命，任期為終身，不能將議員身分或貴族頭銜傳給子女。</td></tr>
+   <tr><td><strong>② 聖職議員（Lords Spiritual）</strong></td><td>由英格蘭教會的資深大主教及主教擔任，共有 26 個席位，包括坎特伯里大主教、約克大主教及其他資深主教。</td></tr>
+  </tbody>
+ </table>
+ <div class="note"><strong>一個重要的歷史變化：</strong> 以前上議院還有世襲貴族（Hereditary Peers），但《2026 年上議院世襲貴族法》（House of Lords (Hereditary Peers) Act 2026）取消了他們單憑世襲身分進入上議院的資格，相關改變於 2026 年 4 月 29 日生效。因此，目前不能再把世襲貴族列為一般上議院議員來源。</div>
+
+ <h4>2. 終身貴族是如何產生的？</h4>
+ <p>程序大致如下：</p>
+ <ol>
+  <li><strong>提出人選：</strong>首相、政黨，或獨立任命委員會等提出推薦。</li>
+  <li><strong>上議院任命委員會審查：</strong>House of Lords Appointments Commission。</li>
+  <li><strong>首相向君主提出任命建議</strong>。</li>
+  <li><strong>國王正式任命：</strong>頒發正式法律文件（Letters Patent）。</li>
+  <li><strong>宣誓及就職：</strong>完成介紹儀式及宣誓後，才能參與議事及投票。</li>
+ </ol>
+
+ <h4>3. 誰可以被推薦？</h4>
+ <p>終身貴族通常來自以下幾種背景：</p>
+ <table>
+  <thead><tr><th>類別</th><th>產生方式</th></tr></thead>
+  <tbody>
+   <tr><td>政黨推薦</td><td>首相及政黨領袖推薦有政治或公共服務經驗的人士</td></tr>
+   <tr><td>公共服務</td><td>對國家、社會或公共事務有重要貢獻的人士</td></tr>
+   <tr><td>專業人士</td><td>科學家、醫生、律師、企業家、教育家等</td></tr>
+   <tr><td>Crossbenchers</td><td>無黨派人士，通常因專業知識或公共服務而獲推薦</td></tr>
+   <tr><td>前下議院議員</td><td>離開下議院後，可能獲推薦成為終身貴族</td></tr>
+   <tr><td>前首相的離職榮譽</td><td>離任首相可能推薦曾經合作的政治人物或幕僚</td></tr>
+  </tbody>
+ </table>
+
+ <h4>4. 任命委員會是什麼？</h4>
+ <p><strong>House of Lords Appointments Commission（上議院任命委員會）</strong>成立於 2000 年，是一個獨立機構，主要有兩項工作：</p>
+ <ol>
+  <li>推薦沒有政黨背景的終身貴族（Crossbench Life Peers）。</li>
+  <li>審查所有終身貴族提名，包括政黨推薦的人選，確認其品格及操守符合要求。</li>
+ </ol>
+ <p>一般民眾也可以向委員會推薦人選。</p>
+
+ <h4>5. 那麼，國王是否可以自行挑選上議院議員？</h4>
+ <p>實際上不是。</p>
+ <p>雖然法律程序上由國王正式任命，但通常是由首相提出建議，國王依照憲政慣例正式任命。也就是說，<strong>真正掌握大部分終身貴族提名權的是首相及相關推薦機制，而不是國王個人自行選人。</strong></p>
+
+ <h4>6. 為什麼上議院不直接由人民選舉？</h4>
+ <p>這與英國國會的制度設計及歷史有關。</p>
+ <ul>
+  <li>下議院代表民選政治，議員透過大選取得席位。</li>
+  <li>上議院則以審查法案、檢視政府政策及提供專業意見為主要職能。</li>
+  <li>上議院議員不需要透過選區選舉取得席位，因此可以吸納不同專業領域的人士。</li>
+ </ul>
+ <p>不過，上議院是否應改為民選、如何改革其組成，一直是英國憲政改革的討論議題。</p>
+ <div class="note"><strong>你參觀上議院時可以特別留意：</strong> 紅色議席上的議員並不是全部由選民投票選出。這正是英國上下兩院最重要的制度差異之一。</div>
+ <p class="small">官方資料：<a class="ext-link" href="https://www.parliament.uk/business/lords/whos-in-the-house-of-lords/members-and-their-roles/how-members-are-appointed/?utm_source=chatgpt.com" target="_blank" rel="noopener">How members are appointed – UK Parliament</a></p>
+
+ <h3>The Throne 王座</h3>
+ <p>上議院議事廳內的王座象徵英國君主。君主與下議院、上議院共同構成英國立法程序中的三個部分。當上議院與下議院就一項法案的最終文本達成一致後，該法案便會送交君主御准（Royal Assent）。這是一項正式程序，代表君主批准該法案，使其正式成為法律。君主會在每一屆新的國會會期開始時，前往國會出席國會開議大典（State Opening of Parliament）。在這項典禮上，君主會坐在上議院議事廳的王座上，宣讀御座演說，說明政府在接下來一年中的施政方向及立法計畫。這座王座由 Augustus Welby Pugin 於 1847 年設計，並由 John Webb 製作。Pugin 的設計靈感來自西敏寺（Westminster Abbey）內的聖愛德華王座（St Edward’s Chair），這張椅子也廣為人知為加冕椅（Coronation Chair）。王座上裝飾著 44 件琺瑯與水晶飾品，由 Hardman &amp; Co 製作。這家公司也負責製作威斯敏斯特宮內許多金屬裝飾工藝品。</p>
+ <table>
+  <thead><tr><th>英文</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>The Throne</td><td>王座，指上議院議事廳內君主在國會開議大典時使用的座椅。</td></tr>
+   <tr><td>Royal Assent</td><td>君主御准，是法案正式成為法律前的憲制程序。</td></tr>
+   <tr><td>Bill</td><td>法案，尚在國會審議中的法律草案。</td></tr>
+   <tr><td>State Opening of Parliament</td><td>國會開議大典，君主正式開啟新一屆國會會期的典禮。</td></tr>
+   <tr><td>St Edward’s Chair / Coronation Chair</td><td>聖愛德華王座／加冕椅，是西敏寺內供英國君主加冕儀式使用的歷史座椅。</td></tr>
+   <tr><td>Enamels</td><td>琺瑯飾品，將玻璃質材料燒附於金屬表面形成裝飾。</td></tr>
+   <tr><td>Metalwork</td><td>金屬工藝品或金屬裝飾製品。</td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section id="law-making">
+ <h2>5. 英國國會立法程序：法案如何成為法律（How a Bill Becomes Law）</h2>
+ <p class="lead"><strong>國會議員（MPs）與一般民眾都可以協助促成法案（Bill）的產生，但兩者扮演的角色不同。</strong></p>
+
+ <p>關鍵的區別在於：</p>
+ <ul>
+  <li>一般民眾可以提出新法建議、發起倡議活動、向國會請願，或說服國會議員提出法案。</li>
+  <li>國會議員（MP）或上議院議員（Lord）可以正式向國會提出法案（Bill）。</li>
+  <li>政府也可以研擬並提出法案，通常由政府大臣（ministers）提出。</li>
+ </ul>
+
+ <p>此外，一項擬議的法律不會僅僅因為首相或政府想要就成為法律。它必須在<strong>下議院（House of Commons）與上議院（House of Lords）</strong>經歷一連串辯論、審查與通過程序，並在獲得國王的<strong>君主御准（Royal Assent）</strong>後，才能成為法律。這個程序稱為 <strong>How a Bill Becomes an Act of Parliament（法案如何成為國會法令）</strong>。</p>
+
+ <table>
+  <thead><tr><th>英文</th><th>中文說明</th></tr></thead>
+  <tbody>
+   <tr><td>Bill</td><td>擬議的法律（法案／法律草案）</td></tr>
+   <tr><td>Act of Parliament</td><td>已完成立法程序並成為法律的法案（國會法令／正式法律）</td></tr>
+  </tbody>
+ </table>
+
+ <h3>一、法案的發起、提出與草擬</h3>
+
+ <h4>1. 一般民眾的想法是如何變成法案的？</h4>
+ <p>舉例來說，假設人們認為需要制定新法來改善住宅建築的安全。這個過程可能看起來像這樣：</p>
+ <ol>
+  <li><strong>一般公民發現問題：</strong>居民、社區團體或組織。</li>
+  <li><strong>提高公眾關注：</strong>請願、倡議活動、聯繫國會議員、公眾諮詢。</li>
+  <li><strong>國會議員或政府接手提案：</strong>決定是否需要立法。</li>
+  <li><strong>法律專家起草法案：</strong>將政策想法轉化為精確的法律文字。</li>
+  <li><strong>法案正式提交國會：</strong>一般公眾通常不會直接撰寫並向國會提交法案作為新法，提案必須由有權提出法案的人接手推進。</li>
+ </ol>
+ <div class="note"><strong>最重要的一點：</strong>一般民眾可以影響哪些法律被制定，但通常沒有權力直接向國會提出一般公眾法案。換句話說，公眾可以發起想法、政治人物可以推動、法律專家撰寫法條，而國會決定它是否成為法律。</div>
+
+ <h4>2. 誰可以正式提出法案？</h4>
+ <p>主要有三種途徑：</p>
+ <table>
+  <thead><tr><th>提出者（Who introduces it?）</th><th>法案類型（Type of Bill）</th><th>說明（Explanation）</th></tr></thead>
+  <tbody>
+   <tr><td>政府大臣（Government minister）</td><td>政府法案（Government Bill）</td><td>通常用以落實政府的政策與計畫</td></tr>
+   <tr><td>非政府大臣的個別國會議員或上議院議員（Individual MP or Lord who is not a government minister）</td><td>議員私人法案（Private Member's Bill）</td><td>讓個別國會議員得以提出新法</td></tr>
+   <tr><td>私人組織或地方主管機關（Private organisation or local authority）</td><td>私法案（Private Bill）</td><td>尋求賦予影響特定組織、地點或群體的特殊法律權力</td></tr>
+  </tbody>
+ </table>
+ <p>有一點非常重要：<strong>Private Member's Bill 並不是指由一般私人公民提出的法案</strong>，而是指由非政府大臣的國會議員（MP）或上議院議員（Lord）提出的法案。</p>
+
+ <h4>3. 一般民眾可以如何影響立法？</h4>
+ <ul>
+  <li><strong>聯繫你的國會議員（Contact your MP）：</strong>請你所選出的民意代表提出某項議題或提出法案。</li>
+  <li><strong>發起或簽署請願（Start or sign a petition）：</strong>請願可以把某項議題帶入國會關注，並可能促成政府回應或議會辯論。</li>
+  <li><strong>參與公眾諮詢（Participate in public consultations）：</strong>政府有時會在起草法案前，向公眾、專業組織與利益團體徵詢意見。</li>
+  <li><strong>參與公眾倡議活動（Join public campaigns）：</strong>各類組織可以向國會議員與政府遊說，推動修法。</li>
+ </ul>
+
+ <h4>4. 實際上是誰撰寫法案的？</h4>
+ <p>以政府法案（Government Bill）為例，流程大致如下：</p>
+ <ol>
+  <li>政府決定需要修改法律。</li>
+  <li>相關政府部門研擬政策。</li>
+  <li>該部門向相關組織諮詢，有時也會向公眾諮詢。</li>
+  <li>專業的政府律師——稱為 <strong>Parliamentary Counsel（國會法制起草律師／議會法律顧問）</strong>——負責撰寫法律條文用語。</li>
+  <li>政府大臣正式向國會提出法案。</li>
+ </ol>
+
+ <h4>5. 想法（idea）、提案（proposal）與法案（Bill）有什麼不同？</h4>
+ <table>
+  <thead><tr><th>階段（Stage）</th><th>意義（Meaning）</th></tr></thead>
+  <tbody>
+   <tr><td>公眾想法（Public idea）</td><td>有人認為某項法律應該修改</td></tr>
+   <tr><td>政策提案（Policy proposal）</td><td>國會議員或政府考量如何處理該議題</td></tr>
+   <tr><td>法案草稿（Draft Bill）</td><td>擬議立法的初步版本</td></tr>
+   <tr><td>法案（Bill）</td><td>正式提交國會的立法提案</td></tr>
+   <tr><td>國會法令（Act of Parliament）</td><td>已通過立法程序並獲得君主御准（Royal Assent）的法案</td></tr>
+  </tbody>
+ </table>
+
+ <h3>二、完整的立法審議程序（The Complete Legislative Process）</h3>
+ <p>法案可以從上下任何一院開始審議，不過某些類型的法案——特別是涉及稅收（taxation）的法案——必須先從下議院開始。</p>
+ <div class="flow-box">
+  Bill is introduced（提出法案） → First Reading（一讀：正式提出，不進行辯論） → Second Reading（二讀：辯論法案的主要原則） → Committee Stage（委員會審議：逐條檢查及提出修改） → Report Stage（報告階段：進一步討論及審議修正案） → Third Reading（三讀：最後辯論及表決） → The Other House（送交另一院，重複相應審議程序） → Ping Pong (if necessary)（兩院對修正內容來回協商，直到文字一致） → Royal Assent（君主御准） → <strong>Act of Parliament（正式成為法律）</strong>
+ </div>
+
+ <h4>1. 各階段發生什麼事？（以下以法案先從下議院開始為例）</h4>
+ <ul>
+  <li><strong>① First Reading — 一讀：</strong>正式向下議院提出法案；宣讀法案名稱；不進行辯論，也不在這個階段討論內容；法案通常會正式印發，供議員閱讀。這是一個正式程序，並不代表議員已經同意法案。</li>
+  <li><strong>② Second Reading — 二讀：</strong>這是第一次正式辯論法案內容。議員會討論為什麼需要這項新法律、法案的主要目標是否合理、是否支持這項法案的基本原則。辯論結束後，議員投票決定是否讓法案繼續進行；如果未能通過，法案通常就不能再繼續往下走。</li>
+  <li><strong>③ Committee Stage — 委員會審議：</strong>這是非常重要的詳細審查階段。議員會逐條檢查法案內容（clause by clause），例如每一條條文是否清楚、是否有法律漏洞、是否需要增加或刪除某些條文、是否需要修改原來的規定。在下議院，通常由 <strong>Public Bill Committee（公共法案委員會）</strong>負責；在上議院，則可能由全院委員會或其他委員會形式審議。</li>
+  <li><strong>④ Report Stage — 報告階段：</strong>委員會審議完成後，法案返回整個議院。所有議員都有機會提出新的修正案（Amendments）、討論委員會審議後的內容、投票決定是否接受修正。換句話說，這是讓沒有參與委員會審議的議員也能對法案提出意見的機會。</li>
+  <li><strong>⑤ Third Reading — 三讀：</strong>這是該議院最後一次審議法案的階段。議員會討論經過修改後的法案整體內容，然後表決是否通過。如果通過，法案便會送交另一個議院。</li>
+ </ul>
+
+ <h4>2. 為什麼還需要經過另一個議院？</h4>
+ <p>假設一項法案從下議院開始：</p>
+ <ol>
+  <li><strong>第一站 — 下議院（House of Commons）：</strong>First Reading → Second Reading → Committee → Report → Third Reading，通過後送交上議院。</li>
+  <li><strong>第二站 — 上議院（House of Lords）：</strong>First Reading → Second Reading → Committee → Report → Third Reading，若有修正案，返回下議院。</li>
+  <li><strong>Ping Pong — 兩院來回協商：</strong>兩院必須同意法案的最終文字。</li>
+  <li><strong>Royal Assent → Act of Parliament</strong></li>
+ </ol>
+ <p><strong>為什麼需要兩院都同意？</strong> 因為英國採取兩院制（Bicameral Parliament）。下議院由人民選舉產生，代表選民；上議院提供第二層審查，從不同專業及觀點檢視法案。因此，上議院可以提出修改，即使法案已經在下議院通過，也不代表內容已經定案。</p>
+
+ <h4>3. Ping Pong — 乒乓程序是怎麼進行的？</h4>
+ <p>這正是 Peers’ Corridor 介紹時提到的程序。舉個例子：</p>
+ <ol>
+  <li>下議院通過法案，送交上議院。</li>
+  <li>上議院認為其中一條條文不夠完善，提出修改。</li>
+  <li>法案送回下議院。</li>
+  <li>下議院不同意上議院的修改，提出另一個版本。</li>
+  <li>上議院重新考慮。</li>
+  <li>兩院繼續來回討論，直到雙方同意最終文字。</li>
+ </ol>
+ <p>這個過程就叫 <strong>Ping Pong（乒乓程序）</strong>。這也是為什麼 Peers’ Corridor（貴族議員走廊）在國會立法程序中具有特別意義：法案修正版本會透過相關國會通道在兩院之間傳送。</p>
+
+ <h4>4. Royal Assent — 君主御准</h4>
+ <p>當上下兩院對法案的最終文字達成一致後，法案便會送交君主御准。君主正式表示同意，稱為 <strong>Royal Assent</strong>，這是法案成為正式法律的最後憲政程序。御准後：</p>
+ <ul>
+  <li>Bill（法案）變成 Act of Parliament（國會法令）。</li>
+  <li>法案正式成為法律。</li>
+  <li>但法律不一定當天立即生效。有些條文會在指定日期生效，有些則需要政府另行發布 <strong>commencement order（生效命令）</strong>。</li>
+ </ul>
+
+ <h4>5. 上議院可以否決下議院通過的法案嗎？</h4>
+ <p>上議院可以審查、修改，甚至在一定條件下延遲下議院通過的法案，但它的權力並非與下議院完全相同。根據《1911 年及 1949 年國會法》（<strong>Parliament Acts 1911 and 1949</strong>），在符合特定法定條件時，下議院可以在沒有上議院同意的情況下，讓某些公共法案繼續完成立法程序。另外，涉及財政的 <strong>Money Bills</strong> 有特別規則，上議院通常只能延遲一個月，不能像一般法案一樣長期阻止其通過。</p>
+
+ <div class="note">
+  <strong>參觀威斯敏斯特宮時，可以把這幾個地方連在一起理解：</strong><br>
+  • <strong>House of Commons Chamber：</strong>下議院辯論及表決法案。<br>
+  • <strong>House of Lords Chamber：</strong>上議院審議及修改法案。<br>
+  • <strong>Peers’ Corridor：</strong>法案在兩院之間往返時所經過的走廊。<br>
+  • <strong>The Throne：</strong>國會開議大典時君主宣讀御座演說的王座，也是理解 Royal Assent 制度的象徵。
+ </div>
+
+ <h3>三、立法程序重要英文詞彙整理</h3>
+ <table>
+  <thead><tr><th>English</th><th>中文</th></tr></thead>
+  <tbody>
+   <tr><td>Bill</td><td>法案／法律草案</td></tr>
+   <tr><td>Act of Parliament</td><td>國會法令／正式法律</td></tr>
+   <tr><td>First Reading</td><td>一讀</td></tr>
+   <tr><td>Second Reading</td><td>二讀</td></tr>
+   <tr><td>Committee Stage</td><td>委員會審議階段</td></tr>
+   <tr><td>Report Stage</td><td>報告階段</td></tr>
+   <tr><td>Third Reading</td><td>三讀</td></tr>
+   <tr><td>Amendment</td><td>修正案／條文修改</td></tr>
+   <tr><td>Ping Pong</td><td>兩院來回協商程序</td></tr>
+   <tr><td>Royal Assent</td><td>君主御准</td></tr>
+   <tr><td>Clause</td><td>法案條文</td></tr>
+   <tr><td>Public Bill Committee</td><td>公共法案委員會</td></tr>
+   <tr><td>Commencement Order</td><td>法律生效命令</td></tr>
+  </tbody>
+ </table>
+
+ <p class="small">官方參考資料：
+  <a class="ext-link" href="https://www.parliament.uk/about/how/laws/new-laws/?utm_source=chatgpt.com" target="_blank" rel="noopener">UK Parliament – How are new laws developed?</a> ·
+  <a class="ext-link" href="https://guidetoprocedure.parliament.uk/collections/6jKbMbJM/bill-stages?utm_source=chatgpt.com" target="_blank" rel="noopener">UK Parliament – Bill Stages</a> ·
+  <a class="ext-link" href="https://www.gov.uk/guidance/legislative-process-taking-a-bill-through-parliament?utm_source=chatgpt.com" target="_blank" rel="noopener">GOV.UK – Legislative Process</a> ·
+  <a class="ext-link" href="https://www.parliament.uk/about/how/laws/passage-bill/commons/coms-royal-assent/?utm_source=chatgpt.com" target="_blank" rel="noopener">UK Parliament – Royal Assent</a>
+ </p>
+</section>
+
+<section id="vocabulary">
+ <h2>6. 全文重點詞彙與發音對照總表</h2>
+ <table>
+  <thead><tr><th>英文詞彙</th><th>中文釋義</th><th>所屬單元與補充</th></tr></thead>
+  <tbody>
+   <tr><td>estate / Whitsun / lying-in-state</td><td>園區／五旬節／國葬瞻仰儀式</td><td>Westminster Hall</td></tr>
+   <tr><td>mid-point / lobby / thoroughfare</td><td>中間位置／遊說／主要通道</td><td>Central Lobby</td></tr>
+   <tr><td>Select Committee / apprehended</td><td>特別委員會／遭到逮捕</td><td>The Post Office（1698）</td></tr>
+   <tr><td>Royal Ancestry / John Thomas</td><td>王室祖先雕像計畫（1853–1855）</td><td>Central Lobby 雕像（48 尊在廳內，共 60 尊）</td></tr>
+   <tr><td>encaustic tiles（發音：<code>en-KAW-stik</code>）</td><td>釉燒嵌花地磚（19 世紀初復興）</td><td>Central Lobby 與 St Stephen’s Hall</td></tr>
+   <tr><td>Admission Order Office / PMQs</td><td>入場許可辦公室／首相答問時間</td><td>Commons Gallery</td></tr>
+   <tr><td>Sir Giles Gilbert Scott</td><td>二戰後重建下議院議事廳的建築師</td><td>House of Commons Chamber</td></tr>
+   <tr><td>Mace（發音：<code>/meɪs/</code>，同 mays）</td><td>權杖（約 5 英尺鍍金銀，象徵王室權威）</td><td>Serjeant at Arms 持行，開會置桌／委員會置支架</td></tr>
+   <tr><td>Ladies’ Gallery / suffragette</td><td>女士旁聽席／女性參政權運動人士</td><td>1834 年火災後設立，Charles Barry 設計金屬柵欄</td></tr>
+   <tr><td>heraldic shields</td><td>紋章盾牌</td><td>紀念任職期間遇害的國會議員</td></tr>
+   <tr><td>Prayer cards / Lord Spiritual</td><td>祈禱卡／上議院靈職議員（主教）</td><td>出席開會祈禱方可保留當日座位</td></tr>
+   <tr><td>Red lines</td><td>議事廳地板上的兩條紅線</td><td>議員不得在兩條紅線之間發言</td></tr>
+   <tr><td>the Sovereign / State Opening</td><td>君主／國會開議大典</td><td>君主、上議院、下議院三方齊聚</td></tr>
+   <tr><td>Woolsack / Lord Speaker</td><td>羊毛議長座／上議院議長</td><td>1938 年重新填充英聯邦羊毛；議員自行維持秩序</td></tr>
+   <tr><td>Opposition benches</td><td>反對黨議員席</td><td>執政黨在上議院取得過半數相當罕見</td></tr>
+   <tr><td>The Throne / Royal Assent</td><td>王座／君主御准</td><td>Pugin 1847 年設計、John Webb 製作、Hardman &amp; Co 飾件</td></tr>
+   <tr><td>Bill / Act of Parliament / Ping Pong</td><td>法案／國會法令／兩院來回協商程序</td><td>立法程序（一讀至三讀、Peers’ Corridor、御准與生效命令）</td></tr>
+  </tbody>
+ </table>
+</section>
+
+<section id="appendix-us-uk">
+ <h2>附錄：US vs. UK 立法制度直接比較｜美國國會與英國國會</h2>
+ <p class="lead">從立法機關結構、兩院產生方式、法案通過與否決權、行政與立法關係，到參觀西敏寺時的關鍵觀察重點，一目了然掌握美英制度差異。</p>
+
+ <div class="hero-facts" style="margin-top:12px;margin-bottom:18px">
+  <span class="pill" style="color:var(--blue);border-color:var(--line);background:#fff">US Congress 兩院權力大致平等</span>
+  <span class="pill" style="color:var(--blue);border-color:var(--line);background:#fff">UK Parliament 下議院具較大權限</span>
+  <span class="pill" style="color:var(--blue);border-color:var(--line);background:#fff">總統否決權 vs. 君主御准</span>
+  <span class="pill" style="color:var(--blue);border-color:var(--line);background:#fff">三權分立 vs. 議會內閣制</span>
+ </div>
+
+ <h3 id="comparison">1. 直接比較：美 vs. 英（Direct comparison: US vs. UK）</h3>
+ <p>以下直接對照美國國會（United States）與英國國會（United Kingdom）在立法機關組成、選舉或任命方式、法案批准與否決機制上的核心差異。</p>
+
+ <table>
+  <thead>
+   <tr>
+    <th>比較項目（Topic）</th>
+    <th>美國（United States）</th>
+    <th>英國（United Kingdom）</th>
+   </tr>
+  </thead>
+  <tbody>
+   <tr>
+    <td><strong>立法機關（Legislature）</strong></td>
+    <td>國會（Congress）</td>
+    <td>國會（Parliament）</td>
+   </tr>
+   <tr>
+    <td><strong>第一院（First chamber）</strong></td>
+    <td>眾議院（House of Representatives）</td>
+    <td>下議院（House of Commons）</td>
+   </tr>
+   <tr>
+    <td><strong>第二院（Second chamber）</strong></td>
+    <td>參議院（Senate）</td>
+    <td>上議院（House of Lords）</td>
+   </tr>
+   <tr>
+    <td><strong>誰選出第一院？（Who elects first chamber?）</strong></td>
+    <td>選民（Voters）</td>
+    <td>選民（Voters）</td>
+   </tr>
+   <tr>
+    <td><strong>誰決定第二院人選？（Who selects second chamber?）</strong></td>
+    <td>選民選出參議員（Voters elect senators）</td>
+    <td>多數為任命產生（Mostly appointed）</td>
+   </tr>
+   <tr>
+    <td><strong>任一院都能提出法案嗎？（Can either chamber introduce bills?）</strong></td>
+    <td>大體上可以（Yes, generally）</td>
+    <td>可以（Yes）</td>
+   </tr>
+   <tr>
+    <td><strong>法案須經誰批准？（Who must approve a bill?）</strong></td>
+    <td>兩院皆須通過（Both chambers）</td>
+    <td>上下兩院皆須通過，但有例外情況（Both Houses, subject to exceptions）</td>
+   </tr>
+   <tr>
+    <td><strong>誰給予最終正式批准？（Who gives final formal approval?）</strong></td>
+    <td>總統（President）</td>
+    <td>君主（Monarch）</td>
+   </tr>
+   <tr>
+    <td><strong>最終批准可以被拒絕嗎？（Can final approval be refused?）</strong></td>
+    <td>總統可行使否決權（President can veto）</td>
+    <td>君主御准（Royal Assent）是憲政形式程序，而非一般的政治否決權</td>
+   </tr>
+   <tr>
+    <td><strong>第二院能無限期阻擋法案嗎？（Can second chamber block legislation indefinitely?）</strong></td>
+    <td>一般而言，任一院都可阻止法案通過（Generally, either chamber can prevent passage）</td>
+    <td>上議院對部分下議院公法案的阻擋權受到限制（Lords' blocking power is limited for certain Commons public bills）</td>
+   </tr>
+  </tbody>
+ </table>
+
+ <h3 id="differences">2. 須牢記的三大重要差異（Three important differences to remember）</h3>
+
+ <div class="diff-box">
+  <div class="diff-title">1. 美國眾議院與參議院具有大致平等的立法權力。</div>
+  <p>法案通常需要兩院都批准，任一院都不能單方面推翻另一院的否決。</p>
+  <p>在英國，下議院（Commons）的權力大於上議院（Lords）。《1911 年及 1949 年國會法》（Parliament Acts of 1911 and 1949）允許下議院在特定法定情況下，未獲上議院同意也能讓某些公法案通過；至於財政法案（Money Bills），上議院受到的權力限制更為嚴格。</p>
+ </div>
+
+ <div class="diff-box">
+  <div class="diff-title">2. 美國總統擁有實質否決權；英國君主則不行使對等的政治否決權。</div>
+  <p>在美國，總統可以拒絕簽署法案，不過國會可以推翻總統的否決。</p>
+  <p>在英國，君主御准（Royal Assent）是最後的憲政程序，通常不是君主用來否決政府立法的機會。</p>
+ </div>
+
+ <div class="diff-box">
+  <div class="diff-title">3. 美國政府與國會彼此獨立；英國政府則源自國會。</div>
+  <p>這是兩者之間最根本的體制差異。</p>
+  <p>在美國，即使反對黨掌控國會兩院，總統仍可繼續留任。</p>
+  <p>在英國，政府若失去下議院的信任，視情況可能需要辭職或尋求提前大選。</p>
+ </div>
+
+ <h3 id="memory">3. 快速記憶法（A simple way to remember it）</h3>
+ <div class="grid">
+  <div class="flow-card">
+   <div class="big-number">美國（US）</div>
+   <div class="flow-step"><strong>眾議院 + 參議院（House + Senate）</strong><br><span class="small">兩院皆擁有強大的立法權力。</span></div>
+   <div class="flow-arrow">↓</div>
+   <div class="flow-step"><strong>總統（President）</strong><br><span class="small">簽署或否決法案。</span></div>
+  </div>
+
+  <div class="flow-card">
+   <div class="big-number">英國（UK）</div>
+   <div class="flow-step"><strong>下議院 + 上議院（Commons + Lords）</strong><br><span class="small">下議院具有較大權限。</span></div>
+   <div class="flow-arrow">↓</div>
+   <div class="flow-step"><strong>君主（Monarch）</strong><br><span class="small">給予君主御准（Royal Assent）。</span></div>
+  </div>
+ </div>
+
+ <div class="note">
+  <strong>參觀西敏寺與國會時的關鍵觀察重點：</strong><br>
+  英國國會由三個憲政要素組成——下議院（House of Commons）、上議院（House of Lords）與王權（the Crown）。上下兩院辯論並通過法案；君主則透過君主御准（Royal Assent）正式完成立法程序。這也是為什麼上議院議事廳內的王座不只是裝飾性的王室座椅：它代表王權在國會中的憲政地位。
+ </div>
+
+ <h3 id="sources">4. 延伸閱讀官方來源（Official sources for further reading）</h3>
+ <ul>
+  <li><span class="term">美國眾議院（US House）：</span>The Legislative Process</li>
+  <li><span class="term">美國參議院（US Senate）：</span>Powers and Procedures</li>
+  <li><span class="term">英國國會（UK Parliament）：</span>The Two-House System</li>
+  <li><span class="term">英國國會（UK Parliament）：</span>How Does a Bill Become a Law?</li>
+ </ul>
+</section>
+</main>
+
+<footer>
+ <div>UK Parliament 英國國會完整導覽與問答紀錄</div>
+ <div class="small" style="color:#d4dde2">完整收錄對話內容與附錄 · 繁體中文版 · 支援瀏覽器檢視與列印 PDF</div>
+</footer>
+
+<script>
+document.querySelectorAll('nav a[href^="#"]').forEach(function (link) {
+  link.addEventListener('click', function (event) {
+    var targetId = this.getAttribute('href').slice(1);
+    var targetEl = document.getElementById(targetId);
+    if (!targetEl) return;
+    event.preventDefault();
+    var navHeight = document.querySelector('nav') ? document.querySelector('nav').offsetHeight : 0;
+    var top = targetEl.getBoundingClientRect().top + window.pageYOffset - navHeight - 16;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+    if (history.replaceState) {
+      history.replaceState(null, '', '#' + targetId);
+    }
+  });
+});
+</script>
+</body>
+</html>
+```[cite: 8, 9]

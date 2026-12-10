@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>西敏寺修道院四大空間 — Cloisters、College Garden、Chapter House 與 Pyx Chamber</title>
+  <style>
+    :root {
+      --bg-page: #fdfdfc;
+      --bg-card: #fffdf9;
+      --bg-soft: #f7f4ef;
+      --text-main: #0d0a05;
+      --text-muted: #403c35;
+      --maple-red: #8c2f20;
+      --accent: #6e2b2b;
+      --accent-soft: rgba(110, 43, 43, 0.08);
+      --border: #dfd6c5;
+      --shadow: 0 8px 24px rgba(73, 69, 64, 0.06);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Georgia, serif;
+      line-height: 1.75;
+      font-size: 1.05rem;
+    }
+
+    .container {
+      /* Use the available browser width instead of a fixed narrow column. */
+      width: 96%;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: clamp(16px, 3vw, 48px) clamp(14px, 3vw, 48px) 72px;
+    }
+
+    header.hero {
+      background: linear-gradient(145deg, #4c4541 0%, #46332c 65%, #6e2b2b 100%);
+      color: #fbf8f2;
+      border-radius: 18px;
+      padding: clamp(22px, 3.2vw, 40px) clamp(18px, 3vw, 36px);
+      box-shadow: var(--shadow);
+      margin-bottom: 28px;
+    }
+
+    .hero-kicker {
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #e6d6be;
+      margin-bottom: 10px;
+    }
+
+    header.hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
+    header.hero p {
+      margin: 0;
+      color: #f2eadc;
+      font-size: 1rem;
+    }
+
+    /* Sticky Navigation Wrapper */
+  .sticky-nav-group {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-soft);
+    box-shadow: 0 2px 10px rgba(44, 40, 37, 0.04);
+  }
+  
+  .day-nav {
+    padding: 0.55rem 0.75rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .day-nav + .day-nav {
+    border-top: 1px solid rgba(228, 220, 208, 0.65);
+    padding-top: 0.45rem;
+    padding-bottom: 0.55rem;
+  }
+
+  .day-nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--ink-sub);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.35rem 0.85rem;
+    margin: 0 0.15rem;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .day-nav a:hover {
+    background: var(--maple-red);
+    color: #fff;
+  }
+
+    nav.quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(18px, 2.4vw, 32px);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .card-num {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.2rem, 1.8vw, 1.65rem);
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: clamp(1rem, 1.2vw, 1.15rem);
+      color: var(--accent);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .note-box {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    .ref-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .ref-links a {
+      font-size: 0.86rem;
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid rgba(110, 43, 43, 0.28);
+      background: var(--accent-soft);
+      padding: 5px 11px;
+      border-radius: 8px;
+    }
+
+    .ref-links a:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.96rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-soft);
+      color: var(--text-main);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .observe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .observe-item {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .observe-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 1.02rem;
+      margin-bottom: 6px;
+    }
+
+    .flow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0;
+    }
+
+    .flow-node {
+      flex: 1 1 180px;
+      text-align: center;
+      padding: 16px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg-soft);
+    }
+
+    .flow-node strong {
+      display: block;
+      font-size: 1.12rem;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .flow-sep {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .muted-note {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-top: 14px;
+    }
+
+    footer.sources {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 28px;
+    }
+
+    footer.sources h2 {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+    }
+
+    footer.sources ul {
+      margin: 0;
+    }
+
+    footer.sources a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+
+    img, video, iframe {
+      max-width: 100%;
+    }
+
+    p, li, td, th {
+      overflow-wrap: anywhere;
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        padding: 14px 12px 40px;
+      }
+
+      header.hero, section.card, footer.sources {
+        padding: 20px 16px;
+        border-radius: 12px;
+      }
+
+
+      .observe-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .flow-row {
+        flex-direction: column;
+      }
+
+      .flow-sep {
+        transform: rotate(90deg);
+      }
+
+      th, td {
+        padding: 9px 10px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .observe-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-kicker">Westminster Abbey · Medieval Monastic Spaces</div>
+      <h1>西敏寺（Westminster Abbey）修道院四大空間</h1>
+      <p>
+        在西敏寺參觀時，<strong>Cloisters</strong>、<strong>College Garden</strong>、<strong>Chapter House</strong> 和 <strong>Pyx Chamber</strong> 都是修道院時期留下來的重要建築與空間。它們不是主要教堂內的祭壇或墓穴，而是昔日修士生活、工作、開會、儲存物品的地方；四個地方各有不同用途，也能讓人了解中世紀修道院的日常生活。
+      </p>
+    </header>
+
+    <div class="sticky-nav-group">
+       <nav class="day-nav">
+         <a href="#cloisters">1. The Cloisters 修道院迴廊</a>
+         <a href="#college-garden">2. College Garden 學院花園</a>
+         <a href="#chapter-house">3. Chapter House 修士議事廳</a>
+         <a href="#pyx-chamber">4. Pyx Chamber 寶箱室／王室金庫</a>
+         <a href="#comparison">功能比較</a>
+         <a href="#highlights">參觀留意重點</a>
+         <a href="#visit-notes">行前與現場提醒</a>
+       </nav>
+       <nav class="day-nav appendix-nav">
+         <a href="#altar-shrine-chapel">附錄 Altar、Shrine 和 Chapel</a>
+         <a href="#church-abbey-cathedral">附錄 Church, Abbey and Catheral</a>
+         <a href="#monk-priest-father">附錄 Monk, Priest and Father</a>
+         <a class="ext-link" href="https://guide.westminster-abbey.org/en-GB/welcome?_gl=1*1hiogxa*_gcl_au*MjAzODI4NzE0MC4xNzk2NDA4NTE0LjE1MjUxNTMxNTEuMTc5NjQwODUxNC4xNzk2NDA4Nzkx*_ga*NjA0Mjg4MTQuMTc5NjQwODUxNA..*_ga_DHMS4WRT6Q*czE3OTY0MDg1MTQkbzEkZzEkdDE3OTY0MDg3OTEkajYkbDAkaDA" target="_blank" rel="noopener">官方 Online Guided Tour ↗</a>
+       </nav>
+    </div>
+
+    <section id="cloisters" class="card">
+      <div class="card-header">
+        <h2>1. The Cloisters（修道院迴廊）</h2>
+      </div>
+
+      <h3>以前做什麼？</h3>
+      <p>Cloisters 是環繞中央庭院的有頂石造走廊，是修士日常生活的重要通道。</p>
+      <p><strong>主要用途：</strong></p>
+      <ul>
+        <li>冥想、祈禱及安靜思考。</li>
+        <li>散步、運動及休息。</li>
+        <li>閱讀、學習及抄寫經文。</li>
+        <li>往返餐廳（Refectory）、宿舍（Dormitory）及其他修道院建築。</li>
+      </ul>
+      <p>不同方向的迴廊也有不同用途，例如北側迴廊曾是修士閱讀和學習的地方。</p>
+
+      <h3>現在的用途</h3>
+      <p>保留中世紀建築特色，供遊客參觀，也有修士及教會人員的墓碑和紀念物。</p>
+
+      <div class="ref-links">
+        <a href="https://www.westminster-abbey.org/history/explore-our-history/the-cloisters" target="_blank" rel="noopener noreferrer">Westminster Abbey – The Cloisters ↗</a>
+      </div>
+    </section>
+
+    <section id="college-garden" class="card">
+      <div class="card-header">
+        <h2>2. College Garden（學院花園）</h2>
+      </div>
+
+      <p>這是一座隱藏在西敏寺圍牆內的花園，已有超過 900 年的栽種歷史。</p>
+
+      <h3>以前做什麼？</h3>
+      <p>它是修道院的菜園及藥草園，為修士提供日常食物和醫療所需的植物。</p>
+      <p><strong>昔日種植：</strong></p>
+      <ul>
+        <li>蔬菜、水果。</li>
+        <li>藥用草本植物。</li>
+        <li>玫瑰、百合等花卉。</li>
+      </ul>
+      <p>花園還曾有果園、鴿舍、魚池、蜂箱。1306 年已有藥草園的記錄。</p>
+
+      <h3>現在的用途</h3>
+      <p>變成寧靜的休憩花園，遊客可以在此欣賞花草、歷史石牆及噴泉。</p>
+
+      <div class="ref-links">
+        <a href="https://www.westminster-abbey.org/history/explore-our-history/abbey-gardens" target="_blank" rel="noopener noreferrer">Westminster Abbey – College Garden ↗</a>
+      </div>
+    </section>
+
+    <section id="chapter-house" class="card">
+      <div class="card-header">
+        <h2>3. Chapter House（修士議事廳／會議室）</h2>
+      </div>
+
+      <p>這是四個地方中，歷史上非常重要的一個。</p>
+
+      <h3>以前做什麼？</h3>
+      <p>Chapter House 建於約 1250 年，是本篤會修士每天開會的地方。</p>
+
+      <div class="note-box">
+        <strong>為什麼叫 Chapter House？</strong><br />
+        修士每天聚集在這裡，聆聽聖經章節（Chapter）的朗讀，然後討論修道院事務，因此稱為 Chapter House。
+      </div>
+
+      <p><strong>主要用途：</strong></p>
+      <ul>
+        <li>修士討論修道院管理及日常事務。</li>
+        <li>檢討修士的行為及紀律。</li>
+        <li>由院長或資深修士主持會議。</li>
+      </ul>
+
+      <h3>它還有一段英國政治歷史</h3>
+      <p>這裡曾經是英國早期議會的開會地點之一。1352 年，英格蘭下議院（House of Commons）曾在這裡開會，並在 14 世紀多次使用，直到 1397 年才改至修道院的餐廳（Refectory）集會。</p>
+
+      <h3>現在值得看的特色</h3>
+      <ul>
+        <li>八角形建築。</li>
+        <li>中央石柱向上分散，支撐拱形天花板。</li>
+        <li>中世紀地磚。</li>
+        <li>聖經故事壁畫。</li>
+      </ul>
+
+      <div class="ref-links">
+        <a href="https://www.english-heritage.org.uk/visit/places/chapter-house-and-pyx-chamber/history/" target="_blank" rel="noopener noreferrer">English Heritage – Chapter House and Pyx Chamber History ↗</a>
+      </div>
+    </section>
+
+    <section id="pyx-chamber" class="card">
+      <div class="card-header">
+        <h2>4. Pyx Chamber（寶箱室／王室金庫）</h2>
+      </div>
+
+      <p>這是西敏寺最古老的建築部分之一，約建於 1070 年，位於修士宿舍下方的地下室。</p>
+
+      <h3>以前做什麼？</h3>
+      <p>它最重要的用途是作為王室金庫（Royal Treasury），用來保管珍貴物品及重要文件。</p>
+      <p><strong>包括：</strong></p>
+      <ul>
+        <li>金銀幣及待檢驗的鑄幣樣本。</li>
+        <li>王室財物。</li>
+        <li>重要的條約及財政文件。</li>
+        <li>教會禮儀使用的祭衣。</li>
+      </ul>
+
+      <div class="note-box">
+        <strong>為什麼叫 Pyx Chamber？</strong><br />
+        Pyx 指的是存放金銀幣樣本的小盒子。英國歷史上有一項重要的鑄幣檢驗儀式，稱為 Trial of the Pyx，用來檢查新鑄造的金銀幣是否符合規定的純度及重量；這個房間曾存放等待檢驗的硬幣樣本而得名。這項傳統至今仍在延續，不過現已改在倫敦市中心的金匠大廳（Goldsmiths' Hall）舉行。
+      </div>
+
+      <p>房間內保留中世紀地磚、兩扇厚重的 14 世紀早期橡木門（附有多重鎖具）及石桌（曾用於鑄幣純度檢驗）；另在通往 Chapter House 的前廳／通道處，還留有西敏寺現存最古老的木門（約 1050 年）。</p>
+
+      <div class="ref-links">
+        <a href="https://www.westminster-abbey.org/history/explore-our-history/pyx-chamber" target="_blank" rel="noopener noreferrer">Westminster Abbey – Pyx Chamber ↗</a>
+        <a href="https://www.english-heritage.org.uk/visit/places/chapter-house-and-pyx-chamber/history/" target="_blank" rel="noopener noreferrer">English Heritage – History ↗</a>
+      </div>
+    </section>
+
+    <section id="comparison" class="card">
+      <div class="card-header">
+        <h2>四個地方的功能比較</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>地點</th>
+              <th>中文名稱</th>
+              <th>中世紀主要用途</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cloisters</td>
+              <td>修道院迴廊</td>
+              <td>修士散步、冥想、閱讀及往返各建築</td>
+            </tr>
+            <tr>
+              <td>College Garden</td>
+              <td>學院花園</td>
+              <td>種植食物、藥草及花卉</td>
+            </tr>
+            <tr>
+              <td>Chapter House</td>
+              <td>修士議事廳</td>
+              <td>修士開會、管理修道院事務</td>
+            </tr>
+            <tr>
+              <td>Pyx Chamber</td>
+              <td>寶箱室／王室金庫</td>
+              <td>保存金銀幣、王室財物及重要文件</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="highlights" class="card">
+      <div class="card-header">
+        <h2>參觀時值得特別留意什麼？</h2>
+      </div>
+      <div class="observe-grid">
+        <div class="observe-item">
+          <strong>Cloisters</strong>
+          留意石造拱廊、古老墓碑，以及四周圍繞的庭院。
+        </div>
+        <div class="observe-item">
+          <strong>College Garden</strong>
+          留意建於 1376 年的高石牆，是花園最古老的現存特色之一。
+        </div>
+        <div class="observe-item">
+          <strong>Chapter House</strong>
+          抬頭看中央石柱如何向上分散，支撐整個拱形天花板。
+        </div>
+        <div class="observe-item">
+          <strong>Pyx Chamber</strong>
+          留意古老地磚、橡木門、木箱（如祭衣箱）和用來檢驗金銀幣的石桌。
+        </div>
+      </div>
+    </section>
+
+    <section id="visit-notes" class="card">
+      <div class="card-header">
+        <h2>行前與現場提醒</h2>
+      </div>
+      <ul>
+        <li><strong>動線與停留時間：</strong>這四處空間皆圍繞修道院迴廊與花園動線分布，一般包含於西敏寺參觀路線中（實際開放視當日禮拜、儀式或特殊活動而定）；若重點逛 Chapter House 與 Pyx Chamber，建議預留約 20–30 分鐘。</li>
+        <li><strong>時段與通行留意：</strong>若安排在週末（例如週六）參觀，一般觀光開放與最後入場時間通常較平日提早（週日多不開放一般觀光），且部分通道或地下室會有階梯與高低差，出發前可再確認當日開放時段與無障礙動線。</li>
+      </ul>
+    </section>
+
+    <footer class="sources">
+      <h2>官方資料</h2>
+      <ul>
+        <li><a href="https://www.westminster-abbey.org/history/explore-our-history/the-cloisters" target="_blank" rel="noopener noreferrer">Westminster Abbey – The Cloisters</a></li>
+        <li><a href="https://www.westminster-abbey.org/history/explore-our-history/abbey-gardens" target="_blank" rel="noopener noreferrer">Westminster Abbey – College Garden</a></li>
+        <li><a href="https://www.english-heritage.org.uk/visit/places/chapter-house-and-pyx-chamber/history/" target="_blank" rel="noopener noreferrer">English Heritage – Chapter House and Pyx Chamber History</a></li>
+        <li><a href="https://www.westminster-abbey.org/history/explore-our-history/pyx-chamber" target="_blank" rel="noopener noreferrer">Westminster Abbey – Pyx Chamber</a></li>
+      </ul>
+    </footer>
+  </div>
+
+  <section id="altar-shrine-chapel" class="card">
+    <div class="card-header">
+      <h2>Altar、Shrine 和 Chapel 解釋</h2>
+    </div>
+
+    <div class="note-box">
+      在 Westminster Abbey（西敏寺）參觀時，經常會看到
+      <strong>Altar、Shrine 和 Chapel</strong> 這三個英文名稱。
+      它們都與基督教信仰及教堂有關。
+      最簡單的區分方式是：
+      <strong>Altar 是祭壇、Shrine 是供奉聖人或聖物的地方、
+      Chapel 則是一個供人禮拜的空間。</strong>
+    </div>
+
+    <div class="observe-grid">
+      <div class="observe-item">
+        <strong>1. Altar（祭壇）</strong>
+        <p>
+          Altar 是教堂內舉行宗教儀式的神聖桌台或結構，
+          最重要的用途是舉行聖餐禮（Eucharist /
+          Holy Communion），紀念耶穌的最後晚餐。
+        </p>
+
+        <h3>常見特徵</h3>
+        <ul>
+          <li>通常呈現桌台或平台的形式。</li>
+          <li>常擺放十字架、蠟燭及鮮花。</li>
+          <li>神父或牧師在此主持聖餐等宗教儀式。</li>
+          <li>通常位於教堂較前方或東端的聖所。</li>
+        </ul>
+
+        <div class="note-box">
+          <strong>Westminster Abbey Example</strong>
+          <p>
+            <strong>High Altar（主祭壇）</strong>
+            位於西敏寺東端，是舉行重要宗教禮拜的地方。
+          </p>
+        </div>
+      </div>
+
+      <div class="observe-item">
+        <strong>2. Shrine（聖龕／聖祠）</strong>
+        <p>
+          Shrine 是與聖人（Saint）、神聖人物或宗教聖物
+          有關的神聖場所或建築。
+          人們到 Shrine 主要是為了祈禱、敬仰及紀念。
+        </p>
+
+        <h3>常見特徵</h3>
+        <ul>
+          <li>可能包含聖人的墓穴或聖物（Relics）。</li>
+          <li>可能有精緻的石雕、裝飾或紀念性建築。</li>
+          <li>信徒可以在此祈禱或表達敬意。</li>
+          <li>主要用途不是舉行聖餐儀式。</li>
+        </ul>
+
+        <div class="note-box">
+          <strong>Westminster Abbey Example</strong>
+          <p>
+            <strong>Shrine of St Edward the Confessor
+            （懺悔者聖愛德華聖祠）</strong>
+            與聖愛德華的墓葬及其聖人崇敬傳統有關，
+            是西敏寺極重要的宗教場所。
+          </p>
+        </div>
+      </div>
+
+      <div class="observe-item">
+        <strong>3. Chapel（小教堂／禮拜堂）</strong>
+        <p>
+          Chapel 是專門用來舉行基督教禮拜、祈禱或宗教活動的
+          空間，可以是獨立的小教堂，也可以是大型教堂內的一部分。
+        </p>
+
+        <h3>常見特徵</h3>
+        <ul>
+          <li>通常設有 Altar（祭壇）。</li>
+          <li>可能包含墓穴、紀念碑或 Shrine。</li>
+          <li>可供小型禮拜及個人祈禱。</li>
+          <li>可能以聖人、人物或特定宗教目的命名。</li>
+        </ul>
+
+        <div class="note-box">
+          <strong>Westminster Abbey Example</strong>
+          <p>
+            <strong>Lady Chapel（聖母禮拜堂）亦稱 Henry VII's Chapel（亨利七世禮拜堂）</strong>
+以精美扇形拱頂聞名的 獨立華麗禮拜空間， 同時也是多位英國王室成員的安葬地, 內有亨利七世、
+            伊莉莎白·約克等人的陵墓。
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <h3>三者的主要差異比較</h3>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>Altar</th>
+            <th>Shrine</th>
+            <th>Chapel</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>中文名稱</td>
+            <td>祭壇</td>
+            <td>聖龕／聖祠</td>
+            <td>小教堂／禮拜堂</td>
+          </tr>
+          <tr>
+            <td>本質</td>
+            <td>神聖桌台或結構</td>
+            <td>神聖場所或紀念性建築</td>
+            <td>禮拜及祈禱的空間</td>
+          </tr>
+          <tr>
+            <td>主要用途</td>
+            <td>舉行宗教儀式</td>
+            <td>敬仰、紀念及祈禱</td>
+            <td>禮拜及祈禱</td>
+          </tr>
+          <tr>
+            <td>是否有墓穴</td>
+            <td>通常沒有</td>
+            <td>可能有</td>
+            <td>有些會有</td>
+          </tr>
+          <tr>
+            <td>是否可以包含 Altar</td>
+            <td>本身就是 Altar</td>
+            <td>可能設有祭壇</td>
+            <td>通常設有祭壇</td>
+          </tr>
+          <tr>
+            <td>是否可以位於大型教堂內</td>
+            <td>可以</td>
+            <td>可以</td>
+            <td>可以</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>三者之間的關係</h3>
+
+    <p>
+      一座 Chapel（禮拜堂）裡面可以設有 Altar（祭壇），
+      也可能有 Shrine（聖祠）或墓穴。
+    </p>
+
+    <div class="flow-row">
+      <div class="flow-node">
+        <strong>Chapel</strong>
+        <span>可以是教堂 (Church) 內的一個獨立禮拜空間，也可以是一座獨立的宗教建築 (通常較為小型)。</span>
+      </div>
+
+      <div class="flow-sep">→</div>
+
+      <div class="flow-node">
+        <strong>Altar</strong>
+        <span>舉行宗教儀式的祭壇</span>
+      </div>
+
+      <div class="flow-sep">＋</div>
+
+      <div class="flow-node">
+        <strong>Shrine</strong>
+        <span>供奉或紀念聖人的場所</span>
+      </div>
+    </div>
+  </section>
+
+<section id="church-abbey-cathedral" class="card">
+  <div class="card-header">
+    <h2>Church、Abbey 與 Cathedral 的差異</h2>
+  </div>
+
+  <p>
+    這三個名稱代表不同的概念。<strong>Church</strong>
+    著重宗教禮拜功能；<strong>Abbey</strong>
+    著重修道院共同體及其歷史；<strong>Cathedral</strong>
+    則指主教座堂，重點在它作為教區主教所在地的宗教地位。
+  </p>
+
+  <div class="observe-grid">
+    <div class="observe-item">
+      <strong>Church（教堂）</strong>
+      <p>
+        供基督徒禮拜、祈禱及舉行宗教儀式的場所。
+        可以是社區堂區教堂（Parish Church），
+        不一定有修士或修女居住；規模可大可小。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>Abbey（修道院）</strong>
+      <p>
+        由修士（Monks）或修女（Nuns）組成的宗教共同體
+        及其修道院建築群，通常由院長（Abbot）
+        或女院長（Abbess）領導。
+        建築群可能包括教堂、迴廊、宿舍、餐廳及花園。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>Cathedral（主教座堂）</strong>
+      <p>
+        一個教區（Diocese）主教的正式座堂，
+        是主教座位（Cathedra）所在的教堂。
+        它的身分取決於主教職務，而不是建築規模；
+        不一定比其他教堂大。
+      </p>
+    </div>
+  </div>
+
+  <h3>三者不是互斥的分類</h3>
+
+  <p>
+    一座 Abbey 通常有自己的主要教堂，稱為
+    <strong>Abbey Church（修道院教堂）</strong>；
+    Cathedral 本身也是 Church。
+    因此，Church、Abbey 和 Cathedral 並不是三種
+    完全互不相關的建築。
+  </p>
+
+  <div class="note-box">
+    <strong>簡單記法</strong>
+    <ul>
+      <li><strong>Church：</strong>看它做什麼——禮拜與祈禱。</li>
+      <li><strong>Abbey：</strong>看它的組織與歷史——修士或修女的宗教共同體。</li>
+      <li><strong>Cathedral：</strong>看它的宗教地位——主教的正式座堂。<br>判斷一座教堂是否稱為 Cathedral，不是看它有多大、多漂亮或多有名，而是看它是否具有主教座堂的宗教地位。
+      </li>
+    </ul>
+  </div>
+
+  <h3>以倫敦的景點為例</h3>
+
+  <div class="observe-grid">
+    <div class="observe-item">
+      <strong>Westminster Abbey（西敏寺）</strong>
+      <p>
+        原為本篤會修道院（Benedictine Abbey），
+        曾有修士共同生活。
+        16 世紀修道院共同體解散後，
+        建築仍保留 Abbey 的歷史名稱。
+        現在是 Royal Peculiar（王室直屬教堂），
+        不是倫敦教區的 Cathedral。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>St Paul's Cathedral（聖保羅大教堂）</strong>
+      <p>
+        是倫敦教區（Diocese of London）的 Cathedral，
+        也是 Church。它是主教座堂，
+        並非因為規模宏大才稱為 Cathedral。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>St Paul's Church, Covent Garden（演員教堂）</strong>
+      <p>
+        是一座堂區教堂（Parish Church），
+        與 Covent Garden 的劇場及演藝文化有深厚關係；
+        它不是 Abbey，也不是 Cathedral。
+      </p>
+    </div>
+  </div>
+
+  <h3>相關英文詞彙</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>英文</th>
+          <th>中文</th>
+          <th>意思</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Church</td>
+          <td>教堂</td>
+          <td>禮拜與祈禱的場所</td>
+        </tr>
+        <tr>
+          <td>Abbey</td>
+          <td>修道院</td>
+          <td>修士／修女共同體及其修道院建築群</td>
+        </tr>
+        <tr>
+          <td>Abbey Church</td>
+          <td>修道院教堂</td>
+          <td>修道院內主要供禮拜使用的教堂</td>
+        </tr>
+        <tr>
+          <td>Cathedral</td>
+          <td>主教座堂</td>
+          <td>教區主教的正式座堂</td>
+        </tr>
+        <tr>
+          <td>Monastery</td>
+          <td>男修道院／修道院</td>
+          <td>修士共同生活的修道院</td>
+        </tr>
+        <tr>
+          <td>Convent</td>
+          <td>女修道院</td>
+          <td>修女共同生活的修道院</td>
+        </tr>
+        <tr>
+          <td>Chapel</td>
+          <td>小教堂／禮拜堂</td>
+          <td>較小或附屬的禮拜空間</td>
+        </tr>
+        <tr>
+          <td>Priory</td>
+          <td>隱修院／小型修道院</td>
+          <td>由 Prior 或 Prioress 管理的修道院共同體</td>
+        </tr>
+        <tr>
+          <td>Abbot</td>
+          <td>修道院院長</td>
+          <td>男性修道院共同體的領導者</td>
+        </tr>
+        <tr>
+          <td>Abbess</td>
+          <td>女修道院院長</td>
+          <td>女性修道院共同體的領導者</td>
+        </tr>
+        <tr>
+          <td>Diocese</td>
+          <td>教區</td>
+          <td>由主教管理的教會行政區域</td>
+        </tr>
+        <tr>
+          <td>Cathedra</td>
+          <td>主教座位</td>
+          <td>代表主教職權的正式座位</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</section>
+
+<section id="monk-priest-father" class="card">
+  <div class="card-header">
+    <h2>Monk、Priest 與 Father 的差異</h2>
+  </div>
+
+  <p>
+    在基督教傳統中——尤其是天主教、東正教與聖公宗脈絡下——<strong>Monk（修士／修道士）</strong>、<strong>Priest（神父／司祭）</strong>與 <strong>Father（神父，通常指司鐸的尊稱）</strong> 指的是不同的身分、召命或稱呼。它們可以重疊在同一個人身上，但不能直接畫上等號。
+  </p>
+
+  <div class="observe-grid">
+    <div class="observe-item">
+      <strong>Monk（修士／修道士）</strong>
+      <p>
+        指修道生活身分。加入修道群體並依循修道規則與誓願（通常為神貧、貞潔、服從）生活的人；多數住在修道院或 Abbey，重心在於定時祈禱、讀經、勞動、研讀或抄寫經書與群體生活。不一定接受神職按立。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>Priest（神父／司祭）</strong>
+      <p>
+        指神職身分。領受聖秩聖事或按立（Ordination），負責主持彌撒／禮儀、施行聖事（如告解、聖體聖事、洗禮、病人傅油）、講道與牧養。可服務於堂區（教區神父），也可在修道院、學校或機構服務。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>Father（神父／尊稱）</strong>
+      <p>
+        指表示敬重與屬靈父親身分的稱呼，而非獨立的聖秩級別。常見於稱呼神父，在修道院語境下也可用於院長（如 Father Abbot）或部分傳統下的修士。
+      </p>
+    </div>
+  </div>
+
+  <h3>三種可能出現的重疊情況</h3>
+
+  <p>
+    Monk 與 Priest／Father 並非互斥，在實務與歷史上可能出現以下三種情況：
+  </p>
+
+  <div class="observe-grid">
+    <div class="observe-item">
+      <strong>1. Monk but not Father</strong>
+      <p>
+        住在修道院遵守會規與誓願的修士，但未接受神職按立。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>2. Father but not Monk</strong>
+      <p>
+        接受神職按立的神父，但不屬於修道群體，例如一般服務於堂區的教區神父。
+      </p>
+    </div>
+
+    <div class="observe-item">
+      <strong>3. Monk and Father</strong>
+      <p>
+        既是修道院修士，也同時領受神職按立成為神父。
+      </p>
+    </div>
+  </div>
+
+  <div class="note-box">
+    <strong>簡單記法與西敏寺脈絡</strong>
+    <ul>
+      <li><strong>Monk：</strong>選擇怎樣過修道生活的人（修道生活身分）。</li>
+      <li><strong>Priest：</strong>接受神職、執行聖事與牧職的人（神職身分）。</li>
+      <li><strong>Father：</strong>對神父（以及部分修院傳統中特定對象）的尊稱。</li>
+      <li><strong>回到 Westminster Abbey（西敏寺）：</strong>西敏寺最初為本篤會修道院（Benedictine Abbey），昔日修士在此共同生活、祈禱與遵守會規；其中部分修士同時是 Priests（神父），但並非所有修士都是神父。</li>
+    </ul>
+  </div>
+
+  <h3>重點對照一覽</h3>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>項目</th>
+          <th>Monk（修士／修道士）</th>
+          <th>Priest（神父／司祭）</th>
+          <th>Father（神父／尊稱）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>核心意義</strong></td>
+          <td>修道生活身分</td>
+          <td>神職身分（按立／聖秩）</td>
+          <td>敬重與屬靈父親的稱呼</td>
+        </tr>
+        <tr>
+          <td><strong>主要生活／職責</strong></td>
+          <td>依會規與誓願過修道生活、祈禱、勞動、研讀</td>
+          <td>主持彌撒／禮儀、施行聖事、講道與牧養</td>
+          <td>稱呼神父；修院傳統中亦可見於院長或特定修士</td>
+        </tr>
+        <tr>
+          <td><strong>是否住修道院</strong></td>
+          <td>通常是</td>
+          <td>不一定（多數教區神父服務於堂區）</td>
+          <td>不一定</td>
+        </tr>
+        <tr>
+          <td><strong>是否一定是神父</strong></td>
+          <td>否</td>
+          <td>是（天主教／東正教／聖公宗聖秩語境）</td>
+          <td>是稱呼，非獨立聖秩等級</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="st-pauls-vs-westminster-abbey" class="card">
+  <div class="card-header">
+    <h2>St Paul's Cathedral 與 Westminster Abbey 的地位與體系差異</h2>
+  </div>
+
+  <p>
+    不能簡單地說 <strong>St Paul's Cathedral（聖保羅座堂）</strong> 和 <strong>Westminster Abbey（西敏寺）</strong> 哪一個地位比較高，因為兩者屬於不同的宗教行政體系，職責與歷史角色也不同。
+  </p>
+
+  <h3>一、英國聖公會的宗教行政架構</h3>
+
+  <p>
+    一般而言，英國聖公會（Church of England）的行政及宗教管轄層級如下（以下為簡化架構，不代表所有職務都是直接上下級關係）：
+  </p>
+
+  <div class="note-box">
+    <strong>簡化組織層級一覽</strong>
+    <ul>
+      <li><strong>君主（Sovereign）：</strong>英國國教最高名義領袖（Supreme Governor）。</li>
+      <li><strong>坎特伯里大主教（Archbishop of Canterbury）：</strong>全英聖公會最重要的宗教領袖。</li>
+      <li><strong>教區主教（Diocesan Bishops）：</strong>管理各自的教區。</li>
+      <li><strong>教區內的教堂（Churches）：</strong>包括 Cathedral 和一般 Parish Churches。</li>
+    </ul>
+  </div>
+
+  <h3>二、St Paul's Cathedral 與 Westminster Abbey 的定位</h3>
+
+  <div class="observe-grid">
+    <div class="observe-item">
+      <strong>St Paul's Cathedral（聖保羅座堂）</strong>
+      <ul>
+        <li>屬於倫敦教區（Diocese of London），由倫敦主教（Bishop of London）領導教區。</li>
+        <li>Cathedral 是教區的主教座堂。</li>
+        <li>由院長（Dean）負責大教堂的日常管理。</li>
+      </ul>
+    </div>
+
+    <div class="observe-item">
+      <strong>Westminster Abbey（西敏寺）</strong>
+      <ul>
+        <li>屬於 Royal Peculiar（王室直屬教堂），不屬於任何一般教區。</li>
+        <li>不受倫敦主教管轄，直接隸屬英國君主的特殊宗教管轄權。</li>
+        <li>由 Dean of Westminster 負責管理。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>三、誰的地位比較高？</h3>
+
+  <p>
+    要看比較的是哪一種地位：若談教區宗教行政地位，St Paul's 是倫敦教區的核心教堂；若談王室及英國國家典禮地位，Westminster Abbey 有非常特殊的歷史地位。不過，Westminster Abbey 並不是因為 Royal Peculiar 就比 St Paul's 在所有宗教層面都高一級。
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <colgroup>
+          <col style="width: 20%;">
+          <col style="width: 40%;">
+          <col style="width: 40%;">
+      </colgroup>
+      <thead>
+        <tr>
+          <th>比較項目</th>
+          <th>St Paul's Cathedral</th>
+          <th>Westminster Abbey</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>教區行政地位</strong></td>
+          <td>倫敦教區主教座堂</td>
+          <td>不屬於教區</td>
+        </tr>
+        <tr>
+          <td><strong>主教管轄</strong></td>
+          <td>受倫敦主教管轄</td>
+          <td>不受一般教區主教管轄</td>
+        </tr>
+        <tr>
+          <td><strong>王室關係</strong></td>
+          <td>沒有 Royal Peculiar 身分</td>
+          <td>Royal Peculiar</td>
+        </tr>
+        <tr>
+          <td><strong>王室加冕典禮</strong></td>
+          <td>不是主要舉行場所<br>容納人數較多，常舉行大型國家典禮或特定王室盛事（如 1981 年查爾斯與黛安娜婚禮）</td>
+          <td>傳統加冕場所<br>自 1066 年以來歷代君主加冕場所，也是許多王室婚禮與王室安葬地</td>
+        </tr>
+        <tr>
+          <td><strong>國家重要典禮</strong></td>
+          <td>有，例如國葬、感恩禮拜</td>
+          <td>有，例如加冕、王室婚禮</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note-box">
+    <strong>延伸觀察</strong>
+    Westminster Abbey 雖然不是 Cathedral，卻比許多 Cathedral 更具有英國王室與國家歷史象徵意義。
+  </div>
+</section>
+
+</body>
+</html>
