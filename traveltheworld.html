@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="shortcut icon" href="LIZ/ImageF/1snake.ico">
+  <title>The World & Travel Log</title>
+  <style>
+    /* Reset and set up main page vertical scrolling */
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background-color: #f4f4f4;
+      scroll-behavior: smooth;
+    }
+
+    /* Sticky Top Navigation Bar (Two Rows Stacked Layout) */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 15px 20px;
+      background-color: #ffffff;
+      border-bottom: 2px solid #eaeaea;
+    }
+
+    /* Big title centered at the top */
+    .page-title {
+      margin: 0 0 10px 0;
+      font-size: 28px;
+      font-weight: 800;
+      color: #111111;
+      text-align: center;
+    }
+
+    /* Navigation rows container */
+    .nav-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      width: 100%;
+      align-items: center;
+    }
+
+    /* Individual navigation row */
+    .nav-row {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Row separator line */
+    .nav-divider {
+      width: 80%;
+      height: 1px;
+      background-color: #eaeaea;
+      margin: 2px 0;
+    }
+
+    .nav-link {
+      color: #333333;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: #007bff;
+      text-decoration: underline;
+    }
+
+    /* Each Topic Section */
+    .topic-section {
+      display: flex;
+      width: 100vw;
+      box-sizing: border-box;
+      background-color: #ffffff;
+      scroll-margin-top: 150px; 
+    }
+
+    /* Left and Right columns inside each topic row */
+    .left-page, .right-page {
+      flex: 1;
+      height: 100%;
+      overflow-y: auto;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+
+    /* Alternate background colors slightly for visual clarity */
+    .topic-section:nth-child(even) {
+      background-color: #fafafa;
+    }
+
+    /* --- TABLE STYLING --- */
+    .styled-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+      font-size: 14px;
+      text-align: left;
+      table-layout: fixed;
+    }
+
+    .styled-table th {
+      background-color: #d4edda;
+      color: #155724;
+      padding: 12px 15px;
+      font-weight: 600;
+    }
+
+    .styled-table td {
+      padding: 10px 15px;
+      border-bottom: 1px solid #dddddd;
+      color: #333333;
+      word-break: break-word;
+      vertical-align: top;
+    }
+
+    .styled-table th:first-child,
+    .styled-table td:first-child {
+      width: 35%;
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    .styled-table th:last-child,
+    .styled-table td:last-child {
+      width: 65%;
+    }
+
+    .styled-table tbody tr:nth-of-type(even) {
+      background-color: #f9f9f9;
+    }
+
+    .styled-table tbody tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    /* General text links and lists */
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 5px 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    /* Footer return link */
+    .page-footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      background-color: #ffffff;
+      border-top: 1px solid #eaeaea;
+    }
+ .footer-content {
+      display: inline-block;
+      text-align: left;
+    }
+
+    .flag-img {
+      width: 45px;
+      height: 30px;
+      margin-bottom: 5px;
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation with Two-Row Stacked Layout -->
+  <nav class="top-nav">
+    <h1 class="page-title">The World & Travel Log</h1>
+    <div class="nav-rows">
+      <!-- Row 1: General World & Travel Guides -->
+      <div class="nav-row">
+        <a href="#topicGeneral" class="nav-link">General & Resources</a>
+        <a href="#topicWeather" class="nav-link">Weather & Maps</a>
+        <a href="#topicEurope" class="nav-link">Europe & UK</a>
+      </div>
+      <div class="nav-divider"></div>
+      <!-- Row 2: Travel Logs Only -->
+      <div class="nav-row">
+        <a href="#topicLogOverview" class="nav-link">Log Overview</a>
+        <a href="#topicLogMongolia" class="nav-link">Mongolia Log ('03)</a>
+        <a href="#topicLogAmsterdam" class="nav-link">Amsterdam Log ('03)</a>
+        <a href="#topicLogTibetNepal" class="nav-link">Tibet & Nepal Log ('02)</a>
+        <a href="#topicLogSpain" class="nav-link">Spain Log ('01)</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TOPIC SECTION: General, Travel Guides, Money & Flags -->
+  <div id="topicGeneral" class="topic-section">
+    <div class="left-page">
+      <h2>General Information & Airlines</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Airlines & Services</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Major Airlines</td>
+                <td>
+                  <ul>
+                    <li><a href="https://www.klm.com/home/us/en" target="_blank">KLM Royal Dutch Airlines</a></li>
+                    <li><a href="https://www.norwegian.com/en/" target="_blank">Norwegian</a></li>
+                    <li><a href="http://www.malaysiaairlines.com/my/en.html" target="_blank">Malaysia Airlines</a></li>
+                    <li><a href="http://www.china-airlines.com" target="_blank">China Airlines</a></li>
+                    <li><a href="http://emirates.com" target="_blank">Emirates (UAE)</a></li>
+                    <li><a href="http://www.singaporeair.com/saa/app/saa" target="_blank">Singapore Airlines</a></li>
+                    <li><a href="https://www.aa.com/index.jhtml" target="_blank">American Airlines</a></li>
+                    <li><a href="http://www.koreanair.com" target="_blank">Korean Air</a></li>
+                    <li><a href="http://www.miat.com" target="_blank">MIAT Mongolian Airlines</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="right-page">
+      <h2>Traveling Resources</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Topic</th>
+                <th>Resources & Links</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>USA: Health & Safety</td>
+                <td>
+                  <ul>
+                    <li><a href="http://cdc.gov/travel" target="_blank">CDC.gov Travel Health</a></li>
+                    
+                    <li><a href="https://travel.state.gov/content/travel/en.html" target="_blank">US State Department Travel Services</a></li>
+                  </ul>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Plug, socket & voltage by country</td>
+                <td>
+                  <ul>         
+                    <li><a href="https://www.worldstandards.eu/electricity/plug-voltage-by-country/">WorldStandards</a></li>
+                  </ul>
+                </td>
+            </tr>
+
+
+            <tr>
+                <td>Guidebooks & Planning</td>
+                <td>
+                  <ul>
+                    <li><a href="http://tripprep.com" target="_blank">TripPrep.com</a></li>
+                    <li><a href="http://www.lonelyplanet.com/destinations" target="_blank">Lonely Planet</a></li>
+                    <li><a href="http://www.roughguides.com" target="_blank">Rough Guides</a></li>
+                    <li><a href="http://unclaimedbaggage.com" target="_blank">Unclaimed Baggage (Shopping)</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Weather & Maps -->
+  <div id="topicWeather" class="topic-section">
+    <div class="left-page">
+      <h2 id="weather">Weather & Local Forecasts</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Location</th>
+                <th>Forecast Links</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>San Francisco / Monterey</td>
+                <td><a href="http://www.wrh.noaa.gov/Monterey" target="_blank">SF Weather (NOAA)</a></td>
+            </tr>
+            <tr>
+                <td>Poppy Ridge (94550)</td>
+                <td><a href="http://weather.lycos.com" target="_blank">Lycos Weather Forecast</a></td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="right-page">
+      <h2>Global Maps & Timezone</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Region</th>
+                <th>Map Resources</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>World & Europe Maps</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.vtourist.com/webmap" target="_blank">Virtual Tourist World Map</a></li>
+                    <li><a href="http://www.atlapedia.com/index.html" target="_blank">Atlapedia (Countries A-Z & Maps)</a></li>
+                    <li><a href="http://www.worldtimezone.com/time-europe.htm" target="_blank">Europe Time Zones Map</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Flags</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.flags.net/indext.htm" target="_blank">Flag Database</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Europe, UK & Egypt -->
+  <div id="topicEurope" class="topic-section">
+    <div class="left-page">
+      <h2>Netherlands, Belgium & Central Europe</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Country / City</th>
+                <th>Resources & Guides</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Netherlands (Amsterdam)</td>
+                <td>
+                  <ul>
+                    <li><a href="http://homepages.cwi.nl/~steven/amsterdam.html" target="_blank">Internet Guide to Amsterdam</a></li>
+                    <li><a href="http://www.amsterdam.nl" target="_blank">Amsterdam.nl Official</a></li>
+                    <li><a href="http://www.amsterdam-webcams.com" target="_blank">Amsterdam Webcams</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Belgium (Brussels)</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.visitbelgium.com/bxbrus01.htm" target="_blank">Official Belgian Tourism</a></li>
+                    <li><a href="http://www.brussels.irisnet.be" target="_blank">Official Brussels Site</a></li>
+                    <li><a href="http://www.timeout.com/brussels" target="_blank">Time Out: Brussels</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Czech Republic & Poland</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.czechtours.com/romantic" target="_blank">Czech Tour Romantic Guide</a></li>
+                    <li><a href="http://www.explore-poland.pl/" target="_blank">Explore Poland</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Portual</td>
+                <td>
+                  <ul>
+                    <li><a href="http://portugaltravelguide.com/en/troia.htm" target="_blank">Portugal Travel Guide</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="right-page">
+      <h2>United Kingdom & Egypt</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Destination</th>
+                <th>Resources</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>London & England</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.officiallondontheatre.co.uk" target="_blank">London Theatre Guide</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Egypt</td>
+                <td>
+                  <ul>
+                    <li><a href="http://egyptcenter.com" target="_blank">Egypt Center Search Engine</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Travel Log Overview -->
+  <div id="topicLogOverview" class="topic-section">
+    <div class="left-page">
+      <h2>Travel Log: Recent & Major Adventures</h2>
+      <p>Welcome to my travel logs highlighting unforgettable expeditions around the world!</p>
+      <ul>
+        <li><a href=tohoku_autumn_travelogue_2026.html><img class="flag-img" src="ImageF/Flag_of_Japan.svg.webp" style="border: 1px solid #ccc;" alt="Japan">Japan</a> : 東北紅葉狩・錦秋奧入瀨・明月松間照 Nov 06 - 12, 2026</li>
+        <li><strong>Antarctica:</strong> 2005</li>
+        <li><img class="flag-img" src="ImageF/peru.gif" alt="Peru"><strong>Peru:</strong> 2004</li>
+        <li><img class="flag-img" src="ImageF/mongolia.gif" alt="Mongolia"><strong>Mongolia:</strong> July 1 - 15, 2003</li>
+      </ul>
+    </div>
+    <div class="right-page">
+      <h2>Featured Log Highlights</h2>
+      <p>Browse detailed day-by-day itineraries below across Europe, Asia, and the Americas, ranging from active cycling tours in Spain to deep cultural immersion in Tibet and Mongolia.</p>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Mongolia Log 2003 -->
+  <div id="topicLogMongolia" class="topic-section">
+    <div class="left-page">
+      <div style="display: flex; align-items: center; margin-bottom: 15px;">
+        <img class="flag-img" src="ImageF/mongolia.gif" alt="Mongolia Flag">
+        <h2 style="margin: 0;">Mongolia Travel Log (July 2003)</h2>
+      </div>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Itinerary & Highlights</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>July 1 - 2</td>
+                <td>SFO - Inchon/Korea - Ulaanbaatar. Spirit was high heading into the capital.</td>
+            </tr>
+            <tr>
+                <td>July 3</td>
+                <td>Flew to South Gobi (Omnogobi) on a noisy old Russian airplane. Explored Yolyn Am gorge in Gurvansaikhan Mountains and walked on the glacier. Visited Dalanzadgad.</td>
+            </tr>
+            <tr>
+                <td>July 4</td>
+                <td>Drove 180km to Khongoryn Els sand dunes. Visited a nomadic family, tasted airag (fermented mare's milk), bread, and dry cheese. Climbed the incredible sand dunes against strong winds.</td>
+            </tr>
+            <tr>
+                <td>July 5</td>
+                <td>Stayed with nomads, tasted camel milk yogurt and camel milk vodka. A young local boy read his textbook for me. Heavy rain at night.</td>
+            </tr>
+            <tr>
+                <td>July 6</td>
+                <td>Drove to Bayan Zag (Flaming Cliffs). Climbed and looked for dinosaur bones with the entire national park feeling like it belonged to us.</td>
+            </tr>
+            <tr>
+                <td>July 7</td>
+                <td>Drove toward Ongi River. Rescued a stuck German tour jeep/soap car from the mud swamp. Stayed by the only river in the South Gobi, enjoyed evening table tennis and stargazing.</td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="right-page">
+      <h2>Mongolia Travel Reflections</h2>
+      <p><strong>Reflections:</strong> Traveling through the Gobi Desert offered a once-in-a-lifetime wilderness experience, complete with nomad hospitality, vast steppes, and memorable desert rainstorms.</p>
+      
+      <h2>More Info</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Mongolia Links</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Official Sites</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.pmis.gov.mn/engmain.htm" target="_blank">Government of Mongolia</a></li>
+                    <li><a href="http://www.mongoliatourism.gov.mn/" target="_blank">Mongolian Tourism Board</a></li>
+                    <li><a href="http://www.odci.gov/cia/publications/factbook/geos/mg.html" target="_blank">CIA World Factbook</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Tours & Travel</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.selenatravel.com/english.html" target="_blank">Selena Travel (Naadam Festival)</a></li>
+                    <li><a href="http://www.gobiexpeditions.com" target="_blank">Gobi Expedition</a></li>
+                    <li><a href="http://www.exploremongolia.com/naadam_festival_tour.htm" target="_blank">Explore Mongolia</a></li>
+                    <li><a href="http://www.nomadicjourneys.com" target="_blank">Nomadic Journeys</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Amsterdam Log 2003 -->
+  <div id="topicLogAmsterdam" class="topic-section">
+    <div class="left-page">
+      <div style="display: flex; align-items: center; margin-bottom: 15px;">
+        <img class="flag-img" src="ImageF/nl.gif" alt="Netherlands Flag">
+        <h2 style="margin: 0;">Amsterdam Travel Log (June 2003)</h2>
+      </div>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Activities</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>May 31 - Jun 1</td>
+                <td>Arrived via Schiphol Airport. Explored Dam Square, Damstraat, and the Red Light District. Stayed near NH Grand Hotel Krasnapolsky.</td>
+            </tr>
+            <tr>
+                <td>June 2</td>
+                <td>Took bus 172 to Aalsmeer to witness the massive morning flower auction. Headed to Cisco office for work afterward.</td>
+            </tr>
+            <tr>
+                <td>June 3 - 4</td>
+                <td>Delivered presentations and handled technical hands-on labs. Visited the powerful Van Gogh Museum and sampled traditional Dutch heavy food.</td>
+            </tr>
+            <tr>
+                <td>June 5</td>
+                <td>Visited Koog-Zaandijk and Zaanse Schans to view historic working windmills. Toured the Anne Frank House and enjoyed an evening canal cruise.</td>
+            </tr>
+            <tr>
+                <td>June 6</td>
+                <td>Museum day: Amsterdam Historic Museum, Rijksmuseum, Stedelijk Museum, and De Nieuwe Kerk. Enjoyed dinner at a contemporary orange restaurant.</td>
+            </tr>
+            <tr>
+                <td>June 7 - 8</td>
+                <td>Spent the last day sketching at a brown café (Net Molenpad) and dining at De Belhamel. Flown back via Chicago.</td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="right-page">
+      <h2>Amsterdam Canal Facts</h2>
+      <ul style="line-height: 1.8;">
+        <li><strong>Amstel River:</strong> The only real river in Amsterdam from which its name originates.</li>
+        <li><strong>Canals & Bridges:</strong> Approximately 100 canals spanning ~1,000 km, crossed by 1,000 bridges.</li>
+        <li><strong>House Boats:</strong> About 2,500 house boats regulated tightly to prevent increases.</li>
+        <li><strong>Architecture:</strong> Narrow, steep winding stairs require pulley hoist beams to move furniture.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Tibet & Nepal Log 2002 -->
+  <div id="topicLogTibetNepal" class="topic-section">
+    <div class="left-page">
+      <div style="display: flex; align-items: center; margin-bottom: 15px;">
+        <img class="flag-img" src="ImageF/Flag_of_Nepal.svg.webp" alt="Nepal Flag">
+        <h2 style="margin: 0;">Nepal & Tibet Travel Log (May-June 2002)</h2>
+      </div>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Overland Expedition Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>May 21 - 23</td>
+                <td>Flight delays from SFO/Taipei, arriving in Kathmandu, Nepal. Handled local airport chaos and guides.</td>
+            </tr>
+            <tr>
+                <td>May 24</td>
+                <td>Kathmandu Valley tour: Swayambhu Stupa, Patan Durbar Square, Pashupatinath, and Bouddha Mandala.</td>
+            </tr>
+            <tr>
+                <td>May 25</td>
+                <td>Crossed the border from Kodari into China/Zhangmu. Stayed in primitive, cold conditions in Nyalam.</td>
+            </tr>
+            <tr>
+                <td>May 26 - 28</td>
+                <td>Crossed Lalungla and Gyatchu La passes (experiencing altitude sickness). Reached Shigatse and visited Tashilunpo Monastery.</td>
+            </tr>
+            <tr>
+                <td>May 29 - 31</td>
+                <td>Traveled via Yamdrok Tso Lake to Lhasa. Toured the Potala Palace, Sera Monastery (monk debates), Jokhang Temple, and Barkhor bazaar.</td>
+            </tr>
+            <tr>
+                <td>June 1 - 3</td>
+                <td>Flew back over Mt. Everest to Kathmandu, tasted King's Yogurt in Bhaktapur, and returned home to SFO.</td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="right-page">
+      <h2>Tibet Highlights</h2>
+      <p>An incredible overland journey touching the roof of the world, exploring ancient monasteries, high altitude mountain passes, and vibrant spiritual culture in Lhasa.</p>
+    
+      <h2>More Info</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Category</th>
+                <th>Tibet Links</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Guides & Maps</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.webguidetibet.com" target="_blank">WebGuide Tibet (Climate, Geography, Travel)</a></li>
+                    <li><a href="http://www.tibettrip.com/cityguide/index.htm" target="_blank">Tibet City Guide</a></li>
+                    <li><a href="http://www.visittibet.com" target="_blank">Visit Tibet Travel Guide & Permit Requirements</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Culture & Tours</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.tibetart.com/welcome.cfm" target="_blank">Himalayan Art</a></li>
+                    <li><a href="http://www.tibet-tour.com/" target="_blank">Tibet-Tour.com</a></li>
+                    <li><a href="http://www.infohub.com/TRAVEL/SIT/sit_pages/Tibet.html" target="_blank">InfoHub Tibet Tours</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TOPIC SECTION: Spain Log 2001 -->
+  <div id="topicLogSpain" class="topic-section">
+    <div class="left-page">
+      <div style="display: flex; align-items: center; margin-bottom: 15px;">
+        <img class="flag-img" src="ImageF/spain.gif" alt="Spain Flag">
+        <h2 style="margin: 0;">Spain Biking Tour Log (April-May 2001)</h2>
+      </div>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Andalucia & Barcelona Itinerary</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>April 24 - 27</td>
+                <td>Flew to Madrid, took AVE train to Sevilla for Feria de Sevilla and watched bullfighting (El Juli).</td>
+            </tr>
+            <tr>
+                <td>April 28 - May 2</td>
+                <td>Biked through Carmona, Palma del Rio, Almodovar castle, Cordoba mosque, and Montilla wine country.</td>
+            </tr>
+            <tr>
+                <td>May 3 - 5</td>
+                <td>Biked to Rute and Antequera despite rain. Explored Granada, the Alhambra fortress, and enjoyed flamenco in a Gypsy cave.</td>
+            </tr>
+            <tr>
+                <td>May 6 - 8</td>
+                <td>Took sleeper train to Barcelona. Explored Museu Picasso, La Boqueria market, Parc Guell, and Gaudi's Sagrada Familia before flying home.</td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="right-page">
+      <h2>Easy Rider Tour Notes</h2>
+      <p>An amazing cycling and cultural adventure across southern Spain's olive country, historical castles, and architectural masterpieces in Barcelona.</p>
+      
+      <h2>More Info</h2>
+      <table class="styled-table">
+        <thead>
+            <tr>
+                <th>Region / City</th>
+                <th>Spain Resources</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Official Offices</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.okspain.org" target="_blank">Tourist Office of Spain (USA)</a></li>
+                    <li><a href="http://www.tourspain.es/turespai/marcoi.htm" target="_blank">Official Tours Spain</a></li>
+                    <li><a href="http://www.red2000.com/spain/index.html" target="_blank">All About Spain</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Madrid</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.gomadrid.com/sitemap.html" target="_blank">Go Madrid Guide & Itineraries</a></li>
+                    <li><a href="http://www.las-ventas.com" target="_blank">Las Ventas BullRing</a></li>
+                    <li><a href="http://museoprado.mcu.es/prado/html/ihome.html" target="_blank">Museo del Prado</a></li>
+                    <li><a href="http://www.museothyssen.org" target="_blank">Museo Thyssen-Bornemisza</a></li>
+                  </ul>
+                </td>
+            </tr>
+            <tr>
+                <td>Barcelona</td>
+                <td>
+                  <ul>
+                    <li><a href="http://www.bcn.es/english/ihome.htm" target="_blank">Official Barcelona City Site (Transport & Walking)</a></li>
+                    <li><a href="http://www.barcelona-on-line.es/eng/turisme/bcn_rambla.htm" target="_blank">Visiting La Rambla</a></li>
+                    <li><a href="http://www.playafun.com/barcelona/boqueria/index.html" target="_blank">Boqueria Market</a></li>
+                  </ul>
+                </td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+<div class="page-footer">
+    <a href="lchen.html"><img src="ImageF/panic2.gif" alt="Home" style="vertical-align: middle; margin-right: 5px;"><i>Home</i></a>
+    <address style="margin-top: 10px; font-style: normal; color: #666;">
+    <div class="footer-content">
+      Created By: Liz Chen + Gemini<br>
+      First Created: Oct 22, 2026 <br>
+      Gemini AI converted and combined the manually created world.html and travel.html to modern format
+    </div>
+</div>
+
+</body>
+</html>

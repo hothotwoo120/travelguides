@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東北紅葉狩・錦秋奧入瀨・明月松間照 — 2026 日本七日紀行</title>
+<style>
+  :root {
+    --bg-paper: #faf7f2;
+    --bg-card: #ffffff;
+    --bg-accent: #f3ece1;
+    --bg-note: #f7f4ee;
+    --ink-main: #2c2825;
+    --ink-sub: #5c544d;
+    --ink-muted: #8a8077;
+    --maple-red: #9e3b2b;
+    --maple-gold: #c68b33;
+    --pine-green: #385143;
+    --indigo-accent: #2f4356;
+    --border-soft: #e4dcd0;
+    --shadow-card: 0 8px 24px rgba(44, 40, 37, 0.06);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 18px;
+  }
+
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink-main);
+    font-family: "Noto Serif TC", "Songti TC", "PMingLiU", Georgia, serif;
+    line-height: 1.9;
+    font-size: 1.05rem;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(145deg, #2b3a34 0%, #3e2723 58%, #6d2e23 100%);
+    color: #fbf8f3;
+    padding: 4rem 1rem 3.4rem;
+    text-align: center;
+    position: relative;
+    border-bottom: 4px solid var(--maple-gold);
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.4rem 1.15rem;
+    border: 1px solid rgba(251, 248, 243, 0.35);
+    border-radius: 999px;
+    margin-bottom: 1.25rem;
+    color: #ebd9be;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.2rem, 4.4vw, 3.2rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.18rem;
+    color: #e6dccb;
+    letter-spacing: 0.05em;
+    max-width: 1120px;
+    margin: 0 auto 1.75rem;
+    line-height: 1.75;
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1.25rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.98rem;
+    color: #dfd3c3;
+  }
+
+  .hero-meta span {
+    background: rgba(255, 255, 255, 0.09);
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+  }
+
+  /* Sticky Navigation */
+  .day-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 0.55rem 0.75rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .day-nav + .day-nav {
+    border-top: 1px solid rgba(228, 220, 208, 0.65);
+    padding-top: 0.45rem;
+    padding-bottom: 0.55rem;
+  }
+
+  .day-nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--ink-sub);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.35rem 0.85rem;
+    margin: 0 0.15rem;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .day-nav a:hover {
+    background: var(--maple-red);
+    color: #fff;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1280px;
+    width: 96%;
+    margin: 0 auto;
+    padding: 2rem 0.75rem 4.5rem;
+  }
+
+  /* Intro & Cultural Preface */
+  .preface-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-left: 5px solid var(--maple-red);
+    border-radius: 12px;
+    padding: 1.75rem 1.85rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 6.5rem;
+  }
+
+  .preface-box h2 {
+    font-size: 1.55rem;
+    color: var(--maple-red);
+    margin-bottom: 0.95rem;
+    letter-spacing: 0.04em;
+  }
+
+  .preface-box h3 {
+    font-size: 1.22rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .preface-box p,
+  .preface-box ol li {
+    font-size: 1.05rem;
+    line-height: 1.85;
+  }
+
+  .poem-card {
+    background: var(--bg-accent);
+    border-radius: 10px;
+    padding: 1.25rem 1.45rem;
+    margin: 1.2rem 0;
+    border: 1px solid #e0d3bf;
+  }
+
+  .poem-card .poem-title {
+    font-weight: 700;
+    color: var(--pine-green);
+    font-size: 1.12rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .poem-card .poem-verse {
+    font-size: 1.18rem;
+    letter-spacing: 0.05em;
+    color: var(--ink-main);
+    line-height: 1.92;
+  }
+
+  .poem-card .poem-note {
+    margin-top: 0.7rem;
+    font-size: 1.02rem;
+    color: var(--ink-sub);
+    line-height: 1.78;
+  }
+
+  /* Keyword Pills Grid */
+  .lexicon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+    margin: 1.35rem 0 2.25rem;
+  }
+
+  .lexicon-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+  }
+
+  .lexicon-item h3 {
+    font-size: 1.2rem;
+    color: var(--maple-red);
+    margin-bottom: 0.3rem;
+  }
+
+  .lexicon-item .ruby-sub {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem;
+    color: var(--ink-muted);
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+
+  .lexicon-item p {
+    font-size: 1.02rem;
+    color: var(--ink-sub);
+    line-height: 1.75;
+  }
+
+  /* Day Sections */
+  .day-section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 1.85rem 1.9rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 6.5rem;
+  }
+
+  .day-header {
+    border-bottom: 2px solid var(--bg-accent);
+    padding-bottom: 1rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .day-tag {
+    display: inline-block;
+    background: var(--maple-red);
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    padding: 0.28rem 0.85rem;
+    border-radius: 5px;
+    margin-bottom: 0.55rem;
+  }
+
+  .day-header h2 {
+    font-size: 1.75rem;
+    color: var(--ink-main);
+    line-height: 1.42;
+    margin-bottom: 0.4rem;
+  }
+
+  .day-route {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 1rem;
+    color: var(--pine-green);
+    font-weight: 600;
+    line-height: 1.65;
+  }
+
+  .narrative p {
+    margin-bottom: 1.1rem;
+    text-align: justify;
+    font-size: 1.06rem;
+  }
+
+  /* Cultural & Botanical Sidebars */
+  .cultural-note {
+    background: var(--bg-note);
+    border-left: 4px solid var(--pine-green);
+    border-radius: 0 10px 10px 0;
+    padding: 1.2rem 1.35rem;
+    margin: 1.35rem 0;
+  }
+
+  .cultural-note h4 {
+    color: var(--pine-green);
+    font-size: 1.16rem;
+    margin-bottom: 0.6rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .cultural-note p, .cultural-note li {
+    font-size: 1.03rem;
+    color: var(--ink-sub);
+    line-height: 1.8;
+  }
+
+  .cultural-note ul {
+    padding-left: 1.25rem;
+    margin-top: 0.4rem;
+  }
+
+  .cultural-note li {
+    margin-bottom: 0.4rem;
+  }
+
+  /* Art & Spot Cards */
+  .spot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.1rem;
+    margin: 1.35rem 0;
+  }
+
+  .spot-card {
+    background: #fcfaf6;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 1.2rem 1.35rem;
+    font-size: 1.02rem;
+    line-height: 1.75;
+    color: var(--ink-sub);
+  }
+
+  .spot-card h4 {
+    color: var(--maple-red);
+    font-size: 1.14rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .spot-card p {
+    font-size: 1.02rem;
+    color: var(--ink-sub);
+    line-height: 1.75;
+    margin-bottom: 0;
+  }
+
+  /* Stay & Practical Info Box */
+  .stay-box {
+    margin-top: 1.5rem;
+    background: linear-gradient(to right, #f5efe6, #faf7f2);
+    border: 1px solid #dfd4c3;
+    border-radius: 10px;
+    padding: 1.2rem 1.35rem;
+  }
+
+  .stay-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px dashed #cfc2ae;
+    padding-bottom: 0.65rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .stay-title {
+    font-weight: 700;
+    color: var(--indigo-accent);
+    font-size: 1.2rem;
+  }
+
+  .stay-tag {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.92rem;
+    color: var(--maple-gold);
+    font-weight: 700;
+  }
+
+  .stay-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.6rem 1.1rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.98rem;
+    color: var(--ink-sub);
+    line-height: 1.7;
+  }
+
+  .stay-details div strong {
+    color: var(--ink-main);
+  }
+
+  .schedule-strip {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e6dccd;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.96rem;
+    color: var(--pine-green);
+    font-weight: 600;
+    line-height: 1.65;
+  }
+
+  /* Reference Table */
+  .ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.1rem 0;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  .ref-table th, .ref-table td {
+    border: 1px solid var(--border-soft);
+    padding: 0.7rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .ref-table th {
+    background: var(--bg-accent);
+    color: var(--ink-main);
+    font-weight: 700;
+    font-size: 1.04rem;
+  }
+
+  .ext-link {
+    color: var(--maple-red);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--maple-red);
+  }
+
+  .ext-link:hover {
+    border-bottom-style: solid;
+  }
+
+  footer {
+    text-align: center;
+    padding: 2.25rem 0.75rem 3.25rem;
+    color: var(--ink-muted);
+    font-size: 0.98rem;
+    border-top: 1px solid var(--border-soft);
+  }
+
+  @media (max-width: 640px) {
+    html {
+      font-size: 17px;
+    }
+    .container {
+      width: 99%;
+      padding: 1.5rem 0.4rem 3.5rem;
+    }
+    .day-section, .preface-box {
+      padding: 1.25rem 0.95rem;
+    }
+    .hero {
+      padding: 3rem 0.75rem 2.5rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-badge">2026 Autumn Travelogue · 晴日旅遊 SJL07261106A</div>
+  <h1>東北紅葉狩・錦秋奧入瀨・明月松間照</h1>
+  <p class="hero-subtitle">從關東水戶一路向北，走進茨城、福島、宮城、岩手、秋田與青森的七日錦秋詩篇</p>
+  <div class="hero-meta">
+    <span>📅 2026.11.06 (五) – 11.12 (四)</span>
+    <span>✈️ JAL JL802 / JL146 / JL809</span>
+    <span>🧭 導遊：張鉅偉（阿偉）</span>
+  </div>
+</header>
+
+<nav class="day-nav" aria-label="行程導覽">
+  <a href="#preface">序章・秋意與詩</a>
+  <a href="#day1">Day 1 茨城水戶</a>
+  <a href="#day2">Day 2 磐城・蛇の鼻・飯坂</a>
+  <a href="#day3">Day 3 松島・平泉</a>
+  <a href="#day4">Day 4 角館・抱返</a>
+  <a href="#day5">Day 5 十和田・奧入瀨・美術館</a>
+  <a href="#day6">Day 6 弘前・東京灣</a>
+  <a href="#day7">Day 7 濱離宮・歸途</a>
+</nav>
+
+<nav class="day-nav appendix-nav" aria-label="附錄導覽">
+  <a href="#appendix1">附錄一 裸身共浴文化</a>
+  <a href="#appendix2">附錄二 地域刻板印象</a>
+  <a href="#appendix3">附錄三 會席料理</a>
+  <a href="#appendix4">附錄四 日本咖啡文化</a>
+  <a href="#appendix5">附錄五 東北農產品</a>
+  <a href="#appendix6">附錄六 旅行團獨特經驗</a>
+</nav>
+
+<main class="container">
+
+  <!-- Preface & Cultural Lexicon -->
+  <section id="preface" class="preface-box">
+    <h2>序章：時間的旅人，與一場如錦緞般的紅葉狩</h2>
+    <p>日本全國共有 <strong>47 個都道府縣</strong>（1 都：東京都、1 道：北海道、2 府：大阪府與京都府，以及 43 縣）。這趟為期七天的旅程，自關東地方北部的 <strong>茨城縣</strong> 啟程，一路北上縱貫本州東北六縣中的五縣（福島 、宮城、岩手、秋田、青森）。東北因緯度較高、向來是日本秋季紅葉狩的熱門路線。</p>
+
+    <div class="poem-card">
+      <div class="poem-title">跨時空的旅人對話：李白與松尾芭蕉</div>
+      <div class="poem-verse">
+        「月日は百代の過客にして、行きかふ年もまた旅人なり。」<br>
+        <span style="font-size:1.02rem; color:var(--ink-sub);">—— 松尾芭蕉（1644–1694）《奧之細道》/ Oku no Hosomichi 開篇名句</span>
+      </div>
+      <p class="poem-note">
+        俳聖<strong>松尾芭蕉</strong> （Matsuo Bashō）在元祿時期踏上通往東北深處的幽僻小路，寫下不朽遊記《奧之細道》。這句「日月乃百代過客，往而復返的歲月亦為旅人」，正與唐代詩人李白《春夜宴從弟桃花園序》中「夫天地者，萬物之逆旅也；光陰者，百代之過客也」遙相呼應。我們每個人都是時間旅途中的過客，而秋天的這七天，便是為山林停駐的一首俳句。
+      </p>
+    </div>
+
+    <div class="poem-card" style="background:#f4f7f4; border-color:#d5e0d7;">
+      <div class="poem-title">行程詩眼：王維《山居秋暝》</div>
+      <div class="poem-verse">
+        空山新雨後，天氣晚來秋。<strong>明月松間照，清泉石上流。</strong><br>
+        竹喧歸浣女，蓮動下漁舟。隨意春芳歇，王孫自可留。
+      </div>
+    </div>
+
+    <div class="lexicon-grid">
+      <div class="lexicon-item">
+        <h3>紅葉狩</h3>
+        <span class="ruby-sub">Mo-mi-ji-ga-ri/も・み・じ・が・り</span>
+        <p>「山野に紅葉をたずねて観賞すること」，也就是到山野尋訪、欣賞秋季變色的葉子.<br>
+          「狩」本意為狩獵，古代日本貴族將入山尋訪秋葉比喻為「狩獵美景」的雅趣。泛指到山林、庭園或風景名勝，欣賞秋天變色的樹葉，不只限於紅色的楓葉</p>
+      </div>
+      <div class="lexicon-item">
+        <h3>錦秋</h3>
+        <span class="ruby-sub">Kinshū / きんしゅう</span>
+        <p>「錦」為色彩斑斕的絲織錦緞。「錦秋」形容秋日山林如華美織錦般層次豐富，既有烈焰般的紅楓，也有金黃銀杏與常綠松柏相襯。</p>
+      </div>
+      <div class="lexicon-item">
+        <h3>風物詩</h3>
+        <span class="ruby-sub">Fūbutsushi / ふうぶつし</span>
+        <p>原指吟詠四季的詩歌，後引申為最能喚起季節記憶的代表景物——春櫻、夏風鈴、秋日滿山紅葉與烤地瓜、冬日暖桌與除夜鐘聲。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAY 1 -->
+  <article id="day1" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 1 · 2026/11/06 (週五)</span>
+      <h2>啟程！追隨《奧之細道》的足跡，初抵水戶黃門之鄉</h2>
+      <div class="day-route">桃園機場 (JL802 10:40) ➔ 東京成田空港 (14:40) ➔ 茨城水戶</div>
+    </div>
+
+    <div class="narrative">
+      <p>一大早 08:40 在桃園機場第二航廈日本航空櫃台集合，搭乘 <strong>JL802</strong> 班機於午後 14:40 抵達東京成田空港。隨即乘車向北駛入關東地方北部的<strong>茨城縣（Ibaraki，注音：ㄘˊ城）</strong> (關東的一個縣)，正式揭開這趟東北紅葉狩的序幕。</p>
+      <p>日本移民局 隊伍很長，Visit Japan Web 和 機器 都尚未開放，給我們使用當好玩的嗎? 我傻傻的排機器，最後還是要走 人工。團員提領行李準備搭車時 沒有時間 走行程。在高速公路看到 「牛久大佛」也只能 遠觀。 </p>
+      <p>抵達水戶市後 已經天黑，入住優雅寬敞的 <strong>Mito Plaza Hotel（水戶廣場飯店）</strong>。先到FamilyMart (ファミリーマート 水戸千波町西店) 買飲料，養樂多1000被同團的四大美女和曹先生夫婦買光，我們只能買其他近期流行品 「特水」。傻傻的買了8瓶 (後來 每日車上發水，旅館提供瓶裝水，特水無用武之地，帶著很重)。
+      </p>
+      <p>晚餐 豬肉洋食套餐 (不咋地)，小阿姨直接吐掉。當晚氣溫17 C 相當怡人，飯後在街上和飯店公園散步。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>📜 歷史小札：水戶黃門大人——德川光圀（1628–1701）</h4>
+      <p>來到水戶，不能不提家喻戶曉的「水戶黃門大人」（水戸黄門様 / Mito Kōmon-sama），也就是江戶時代水戶藩第二代藩主<strong>德川光圀</strong> Tokugawa Mitsukuni（年代約橫跨中國明末清初）：</p>
+      <ul>
+        <li><strong>稱呼由來：</strong>他曾任官職「權中納言」，在漢風官名別稱中對應漢代的「黃門侍郎」，因此被尊稱為水戶黃門。</li>
+        <li><strong>學者與美食先驅：</strong>他設立「彰考館」、開創水戶學派並主持編纂巨著《大日本史》；同時好奇心極強，被公認為日本歷史上第一位品嚐<strong>拉麵、餃子、起司與冰淇淋</strong>的人。</li>
+        <li><strong>印籠傳說：</strong>民間戲劇《水戶黃門漫遊記》中，每當隨從亮出印有德川三葉葵家紋的「印籠」懲奸除惡，便成為日本文化最經典的畫面。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏨 宿：水戶廣場飯店 Mito Plaza Hotel</span>
+        <span class="stay-tag">茨城県水戸市千波町 2078-1</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>晚餐：</strong>1F 餐廳 ROS 洋食套餐（18:30~）</div>
+        <div><strong>早餐：</strong>2F 宴會場和食自助餐（07:00~09:30，需餐券）</div>
+        <div><strong>周邊便利：</strong>全家便利商店距離約 200 公尺（步行 5 分鐘）</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/07)：06:30 Morning Call ｜ 07:00 早餐 ｜ 08:45 上車出發</div>
+    </div>
+  </article>
+
+  <!-- DAY 2 -->
+  <article id="day2" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 2 · 2026/11/07 (週六)</span>
+      <h2>秋詩翩翩：常陸海濱遊園火車、國寶白水阿弥陀堂 與 夜燈 花と歴史の郷·蛇の鼻</h2>
+      <div class="day-route">水戶 ➔ 國營常陸海濱公園 ➔ 白仙（日式午餐）➔ 願成寺・白水阿弥陀堂 ➔ 本宮市・蛇の鼻 ➔ 福島飯坂・穴原溫泉</div>
+    </div>
+
+    <div class="narrative">
+      <p>準時從水戶出發，參觀 <strong>常陸海濱公園</strong>（<a class="ext-link" href="https://www.hitachikaihin.jp/foreign-language/tw/tw.html">Hitachi Seaside Park</a>）。原本每逢 10 月上旬至下旬，見晴之丘/Miharashi no Oka 會有約 4 萬株圓滾滾的<strong>掃帚草（Kochia / 波波草）</strong>由翠綠漸變為金紅與茶金，可惜今年 <strong>11/04 已經全部剪除謝幕</strong>，無緣看到成片波波草的壯闊。我們搭上<strong>遊園火車</strong>繞行園區一圈，車上播放著日文解說，聽不懂說了什麼，就隨意看看。上火車前，大家在玫瑰花園 照像，下火車後，集合離開前 <strong>曹先生夫婦</strong> 買了香味四溢的 烤地瓜請大家品嚐，好甜。午餐在傳統日式料理店<strong>「白仙」</strong>享用，穿拖鞋，脫拖鞋，換拖鞋... 好像回到 豐原婆婆家。</p>
+      <p>聽不懂遊園火車日文解說，下載 即時翻譯App 以備不時之需。</p>
+      <p>午後進入 <strong>福島縣 磐城市</strong> / Fukushima-ken Iwaki-shi，先造訪建於西元 1160 年（平安時代末期）的<strong>願成寺・白水阿弥陀堂</strong> （白水阿彌陀堂 しらみずあみだどう Shiramizu Amidado）— 福島縣內唯一的<a class="ext-link" href="https://kunishitei.bunka.go.jp/heritage/detail/102/204">國寶建造物</a>。白水阿彌陀堂內部禁止攝影，我跟參訪遊客同跪坐堂內聆聽日文解說並使用iPhone即時翻譯App(s)， App(s) deplay 加上  free-trial 容量限制，效果不理想。<br>
+      牆上畫作因堂內光線不好，看不清楚 。</p>
+      <p>
+     堂內 須彌壇上 中央爲阿彌陀三尊， 前方左右兩側分別安置 持國・多聞 兩尊護法神像:<br>
+      阿彌陀如來坐像: 位於中央的本尊，端坐於九重蓮華座上。<br>
+      觀世音菩薩像: 侍立於阿彌陀如來左側。<br>
+      勢至菩薩像: 侍立於阿彌陀如來右側。<br>
+      持國天王立像<br>
+      多聞天王立像</p>
+      <div class="poem-card" style="background:#f4f7f4; border-color:#d5e0d7;">
+      <div class="poem-title">擷取 即時翻譯App 的一段 日文解說 內容挺有趣的</div>
+      <div class="poem-verse">菩薩像前左側的<strong>多聞天王</strong>雙眼大大張開，是一身武人形象，雙腳踩踏天邪鬼，威風凜凜地護持著後面的三尊。
+      </div>
+    </div>
+      <p>黃昏來到福島縣 本宮市(Motomiya-shi) 的<strong>「蛇の鼻」</strong> (Ja no Hana) (花與歷史之鄉 <a class="ext-link" href="https://janohana.com/zh-hant/">蛇之鼻</a> / <a class="ext-link" href="https://www.audiotour.jp/player/basic_blk/01.html?mcode=janohana">AudioTour</a>, the tour only work when open from iPhone）。先到 國家登錄有形文化財，<strong>「蛇の鼻御殿」</strong>  (<a class="ext-link" href="https://janohana.com/goten/">蛇之鼻御殿</a>），沒日幣現金，用美金購買了蛇的護身符。<br>
+        參觀完御殿，燈光已開啟 (2026.11.7 - 11.23，16:30～19:30 園內紅葉點燈)，燈效下的秋葉，色彩層次變得更加出色；驚喜看見戴上2隻眼睛被修剪成<strong>❤️ 形狀的波波草</strong>。</p>
+      <p>夜宿飯坂的<strong>穴原溫泉 吉川屋</strong>，穿上溫泉旅館提供美麗的綠色<strong>浴衣</strong>與外套享用<strong>会席料理</strong> 總料理長 大右 博幸。當晚和小阿姨一起泡溫泉。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏛️ 文化深讀：白水阿彌陀堂、蛇の鼻與波波草冷知識</h4>
+      <ul>
+        <li><strong>白水阿彌陀堂配置：</strong>堂內供奉木造阿彌陀如來坐像與脇侍菩薩等造像，外圍淨土式庭園水池與古殿相映，體現平安時代末期的淨土信仰。</li>
+        <li><strong>蛇之鼻信仰與御殿：</strong>蛇在日本民俗中常與水神、財神（如弁財天）相連，明治時期豪農伊藤家所建的蛇之鼻御殿登錄為國家有形文化財，歷史與風雅兼具。</li>
+        <li><strong>陸地上的魚子醬：</strong>掃帚草學名 <em>Bassia scoparia</em>（地膚），果實「地膚子」在秋田縣等地加工製成「とんぶり」，口感微脆帶草本清香，被譽為「畑のキャビア（陸地上的魚子醬）」。</li>
+      </ul>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🍁 植物觀察：日本楓樹 與 Sunnyvale 後院楓樹</h4>
+      <p>在 日本 看到全樹是鮮紅的楓葉，似乎不是隨季節變化的紅，是紅色葉子的樹種 例如 <em>Acer palmatum 、Acer japonicum</em> - 紅葉品種楓系 （例如：'Tamukeyama'、'Crimson Queen'... <a class="ext-link" href="https://kawasakimidori.main.jp/webzukan/momiji_p2.html">品種圖鑑</a>）。Sunnyvale 後院有2棵楓樹，一株綠色葉子coral 樹幹，秋天變色。另一株樹葉生出來就是深紅色。 <br>
+        日本的楓樹感覺比較秀氣，看到的紅葉品種 顏色偏鮮豔的多，深紅的少， 比 Sunnyvale 那顆紅楓 美。紅色楓葉的概念不是所謂的 紅葉（こうよう）； こうよう 泛指秋天樹葉由綠轉紅、黃等顏色的現象 i.e. 泛指楓紅、銀杏金黃與山毛櫸橙褐交織的秋色。</p>
+      <p>這次旅遊主題 是 紅葉（こうよう）： 追逐 樹葉變色、秋季紅葉的景觀 ，拜訪 「紅葉の名所」（こうようのめいしょ） </p>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">♨️ 宿：穴原溫泉 吉川屋（天保 12 年 / 1841 年創業老舗）</span>
+        <span class="stay-tag">福島県福島市飯坂町湯野字新湯 6</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>名湯美肌：</strong>弱鹼性單純泉，俯瞰摺上川溪谷，對舒緩疲勞、神經痛與去角質美膚尤佳。</div>
+        <div><strong>大浴場 (1F)：</strong>14:00~24:00 / 05:00~10:00（<strong>05:00 男女湯對調</strong>，毛巾自房間攜帶）。</div>
+        <div><strong>館內樂趣：</strong>3F 大廳 15:00~18:00 設有「水龍頭果汁」；2F 貸切風呂 45 分鐘 ¥2,750。</div>
+        <div><strong>餐食與房務：</strong>晚餐 4F 天翔廳會席料理（18:30~）；早餐 3F 自助餐（06:45）；金屬鑰匙手動上鎖。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/08)：06:00 Morning Call ｜ 06:45 早餐 ｜ 08:00 上車出發</div>
+    </div>
+  </article>
+
+  <!-- DAY 3 -->
+  <article id="day3" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 3 · 2026/11/08 (週日)</span>
+      <h2>秋彩風物詩：宮城 瑞嚴寺、円通院枯山水、達谷窟毘沙門堂・岩面大佛 與 佳松園的浴衣海報夜</h2>
+      <div class="day-route">飯坂 ➔ 松島・円通院 ➔ 平泉・達谷窟毘沙門堂 ➔ 岩手花卷溫泉・佳松園</div>
+    </div>
+
+    <div class="narrative">
+      <p>今日一路北行跨越宮城縣與岩手縣 (Miyagi-ken 和 Iwate-ken)。上午先往宮城縣松島 瑞巖寺。311 大地震引發的海嘯襲擊松島灣時，由於灣內兩百多座島嶼起到了天然防波堤的作用，削弱了海浪的威力。海水一路湧入瑞巖寺的表參道，最終在距離本堂不遠的參道中段停了下來。寺方在海水停止處設立了「<strong>3.11津波到達地点</strong>」木牌，作為災難記憶的見證<br>
+        海嘯雖然沒有沖毀國寶級的本堂與庫裏建築，但倒灌的海水帶來的嚴重鹽害，導致表參道兩旁數百年歷史的古杉樹大量枯死。為了安全與重整，寺方最終砍伐了約 300 至 400 棵受損的百年老杉，使原本濃密遮天的參道變得開闊許多，只剩下少數在海嘯到達點後方（較高處）的巨杉依然挺拔。</p>
+     <p>
+      然後參觀 日本三景之一的伊達光宗的菩提寺——<strong>円通院</strong>（<a class="ext-link" href="https://www.entuuin.or.jp">圓通院</a> <a class="ext-link" href="https://www.entuuin.or.jp">Entsuin</a>）。入口處的<strong>枯山水庭園</strong>是熱門拍照打卡點，以白砂與岩石勾勒出沉靜意象；「三慧殿」供奉仙台藩祖伊達政宗的嫡孫伊達光宗。 </p>
+      <p>
+      大寶購買了福島縣非常有代表性的傳統玩具 「赤牛」 赤べこ（あかべこ／Akabeko）。
+      我則在海邊閒晃時看見遠處 紅色的 <strong>福浦橋</strong> 跨海連結海岸和海上的島，決定一探究竟快速向前邁進，上橋需要收費+時間不夠=返回遊覽車。  <br>
+       <br>
+喜多方拉麵（喜多方ラーメン／きたかたラーメン）是福島縣的代表性美食,喜多方拉麵的湯底通常以豬骨和小魚乾（煮干し）為基礎，也有使用雞骨、昆布等食材的店家。<br>
+宮城縣，尤其是仙台市的代表性美食 為 牛舌料理（牛タン料理／ぎゅうたんりょうり）
+  </p>
+      <p>下午進入岩手縣<a class="ext-link" href="https://hiraizumi.or.jp/heritage/">平泉</a>，參看 外有三層「鳥居」- 嵌在峭壁岩窟中的 <strong><a class="ext-link" href="http://www.iwayabetto.com/top.html">達谷窟毘沙門堂</a></strong>, 建築蓋在朱紅色的高大柱子上，是仿效 京都清水寺「舞台式」建築，高懸於岩壁之上；左邊高大石壁上有天然形成的頭像，是著名的 <strong>「岩面大佛」（磨崖仏）</strong> (<a class="ext-link" href="https://aitrec.jp/TagengoPJ/Iwate/VR/takkoku/takkoku.html">岩面大佛</a> 磨崖佛)。一開始 找不到大佛的真容，拍照 > 放大照片 > 指認 鼻子 眼睛 > 搞定。</p>
+      <p>「蝦蟆ヶ池」(蝦蟇池）中心的小島上有座「弁天堂」(辨天堂) 是大家拍照打卡的景點。據說 這裡是 不歡迎情侶的蝦蟇ヶ池 </p>
+      <p>傍晚抵達接待過日本皇室的<strong>花卷溫泉 佳松園</strong>。回東京前沒有太多採購機會，晚餐前佳松園貼心派了小巴士載我們到<strong>鶴羽藥妝（Tsuruha Drug）</strong>補貨。小阿姨的 化妝水失蹤，我需要「小粉紅」(日本的產品名稱是「スルーベール」, Surūbēru)，<a class="ext-link" href="https://cn.mimaki-family.com/item/detail?item_prefix=TF&item_code=160494&item_branch=002">表飛鳴</a> (新ビオフェルミンSプラス錠).... 店內說國語的藥劑師 幫忙挑選 威力強大的小粉紅 和解說用法；因當場開封服用，不能退稅 需另外結帳 (剛開始 不知道有說中文店員，對著年輕女店員說 toilet 指指屁屁 作微蹲狀，她直接把我帶到 廁所去. 這個動作真的像是 找廁所 不是 買藥)。</p>
+      <p>
+        房間提供的浴衣太普通，採購完畢 到 佳松園Lobby 各自挑選浴衣；晚間在寬敞氣派的大宴會場享用奢華的<strong>会席料理</strong> (贅沢な会席料理/ぜいたくな かいせきりょうり), 次日早餐同樣也是奢華会席料理，Menu 上都有料理長 <strong>市川 慶</strong> 的蓋章。大宴會場 浴衣合照隊形 按插花原理站位，效果就像<strong>韓劇海報</strong>！,</p>
+        <p>佳松園的湯泉<strong>人很少</strong>，當晚和第二天清晨連泡2次</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>⛩️ 文化辨析：枯山水，神社「鳥居」vs 寺廟「山門」＆ 毘沙門天</h4>
+      <ul>
+        <li><strong>枯山水</strong> 枯山水（かれせんずい/Karesansui）是日本式寫意園林。由细沙碎石鋪地，加上叠放有致的石组所構成的縮微式園林景觀，偶爾也包含苔藓、草坪或其他自然元素。枯山水并没有水景，其中的“水”通常由砂石表现，而“山”通常用石塊表现。有時在沙子的表面畫上纹路来表现水的流动。</li>
+        <li><strong>松島</strong> 並非單一一座島嶼，而是指松島灣及其沿岸地區，因灣內散布著約 260 座長滿黑松與紅松的大小島嶼而得名</li>
+        <li><strong>表參道</strong>（日語：表参道／おもてさんどう，Omotesandō）是指前往神道教神社的「正面參拜道路」</li>
+        <li><strong>鳥居與山門：</strong>日本神道教神社的入口標誌稱為<strong>「鳥居」</strong>，象徵區隔神域與人間；而佛教寺院的山門或正門入口建築則稱為<strong>「山門」</strong>（因古寺多建於山林之間）。</li>
+        <li><strong>北方守護神毘沙門天：</strong><strong>毘沙門天</strong>（ㄆㄧˊ ㄕㄚ ㄇㄣˊ ㄊㄧㄢ，梵文 Vaiśravaṇa，又稱多聞天）是佛教四大天王之一，負責守護北方（其餘三位為東方持國天、南方增長天、西方廣目天）。寺院中的毘沙門天多身穿盔甲、腳踩邪鬼，一手托<strong>寶塔</strong>象徵守護佛法，一手持<strong>長槍或三叉戟</strong>降伏邪魔；在日本民間更名列「七福神」之一，象徵戰勝厄運與財運福德。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">👑 宿：花卷溫泉 <a class="ext-link" href="https://www.hanamakionsen.co.jp/kashoen/">佳松園</a>（接待過日本皇室的極上之宿）</span>
+        <span class="stay-tag">岩手県花巻市湯本 1-125</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>數寄屋美學與泡湯：</strong>隱身於赤松林中的純日式旅館，入夜後中庭點燃篝火，獨家源泉具極佳美肌效果，且<strong>泡湯人很少</strong>。</div>
+        <div><strong>貼心禮遇：</strong>晚餐前提供小巴士接駁至<strong>鶴羽藥妝</strong>採購；4F Lobby 提供免費自選花色浴衣（不喜歡房內浴衣可至大廳挑選）；房內冰箱飲料全數免費，花色小袋子可帶回留念。</div>
+        <div><strong>奢華會席料理：</strong>晚餐與次日早餐皆為 2F 寬敞場地的奢華會席料理（晚餐 18:30，Menu 附<strong>料理長蓋章</strong>，用餐時專人入房鋪床）；2F 溫泉開放至 25:00 / 隔日 03:00~，休憩所有免費飲品。</div>
+        <div><strong>通訊與賣店：</strong>房卡感應；房間對撥 <code>7+房號</code>；4F 賣店 15:00~21:30 / 07:30~11:00。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/09)：06:30 Morning Call ｜ 07:00 奢華會席早餐 ｜ 08:15 上車出發</div>
+    </div>
+  </article>
+
+  <!-- DAY 4 -->
+  <article id="day4" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 4 · 2026/11/09 (週一)</span>
+      <h2>微雨中的陸奧小京都「角館」・武家屋敷散策 與 四季彩・抱返り渓谷 健行</h2>
+      <div class="day-route">花卷 ➔ 角館武家屋敷・青柳家 ➔ 四季彩・抱返り渓谷 健行 ➔ 秋田鹿角・湯瀨溫泉</div>
+    </div>
+
+    <div class="narrative">
+      <p>在佳松園享用附有料理長蓋章的奢華会席料理早餐時，小粉紅發作，因為房間太遠 - 馬上入女湯處理，好險!<br>
+        上午帶點小雨、氣溫有些低，為了 「抱返り渓谷」健行（<a class="ext-link" href="https://akita-fun.jp/spots/14">抱返溪谷</a>）出動 雪衣和馬丁靴！<br>
+        <br>
+        今天進入秋田縣。上午先前往被譽為「東北小京都」的<strong>角館</strong>，參觀最具代表性的武士宅邸之一 <strong>「<a class="ext-link" href="http://www.samuraiworld.com">青柳家</a>」</strong>。大家都在青柳家買紀念品，我的是 明信片。 </p>
+        
+        <p>花相當多時間在 青柳家 （我和小阿姨應該是最後出來的團員） + 小雨 + 遊客很多 = 未能享受「散策」。去集合地點 角館樺細工傳承館 避雨避寒休息去了。大寶買了 角館必吃的特色冰淇淋 <strong>醬油淇淋</strong>，但不記得滋味了。</p>
+        <p>前往午餐（根據記憶和走去角館郵便局的路線，應該是「料亭 川竹（りょうてい かわたけ）」）途經郵便局，餐後告知阿偉先行離開 買郵票去。郵便局 貨架上居然有 大白菜等蔬果。我前面只有一位 灰髮阿巴桑 動作超級超級慢，把一堆零錢 散放在 counter, 一個一個的慢慢數 不知大嬸要拖多久 好緊張喔。等待時 對郵便局 年輕服務小姊姊 指著明信片說 stamp，  服務小姊姊 客氣的讓我等 ... 買了2張 100日圓郵票(寄一張國際明信片 100日圓)，趕快歸隊。</p>
+      <p>下午轉往素有「東北耶馬溪」美譽的<strong>抱返溪谷</strong> 健行 — 抱返溪谷位於秋田縣 的角館町 溪水是青綠 碧綠的 跟海水很不一樣。當天 沿著溪畔步道前行，飄著小雨仍須打傘，沿途看到熊鈴 會大聲敲打 過過「驚熊癮」。順利、平安地到達 目的地-瀑布 拍個照 打個卡 完成溪谷健後折返出發原點。</p>
+      <p>一旦健行開始 喜歡勇往直前 不能停，不喜歡 停停 走走 加拍照，總把 姐夫 大寶 小阿姨 拋在腦後。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>📖 日語小詞典：「武家屋敷」（ぶけやしき / Buke-yashiki）的字義趣味</h4>
+      <p>中文的「敷」常作「鋪設、塗敷」（如敷床、敷藥），日文動詞「敷く（しく）」亦有鋪墊之意（如布団を敷く＝鋪被褥）；但名詞<strong>「屋敷（やしき）」</strong>則是一個整體詞彙，專指「宅邸、府邸」。因此「角館武家屋敷」指的便是江戶時代武士家族居住的歷史宅邸群。</p>
+      <p>
+      散策（さんさく / sansaku）＝ 散步、漫步、閒逛、遊覽
+      </p>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">♨️ 宿：湯瀨溫泉旅館（沿米代川而建的溪谷美人湯）</span>
+        <span class="stay-tag">秋田県鹿角市八幡平字湯瀬湯端 43</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>三種湯泉體驗：</strong>① 本館 3F「冥想 森の湯」（18 歲以上大人專用靜謐冥想湯）；② 別館 1F 女性半露天「美人の湯」；③ 別館 B1 男性半露天「仙人の湯」（<strong>男女湯不對調</strong>）。</div>
+        <div><strong>餐食與飲料吧：</strong>晚餐本館 2F「八幡平」會席料理（18:30）；早餐本館 2F「吉祥」自助餐（07:30~09:00）；1F 大廳 06:00~11:00 / 15:00~23:00 提供咖啡、茶飲及含酒精飲料。</div>
+        <div><strong>館內規定：</strong><strong>全館禁煙</strong>（吸煙區位於 1F 大廳）；Wi-Fi ID <code>湯澤</code> 免密碼；R2R <code>2+房號</code>；貸切內湯 45 分鐘 ¥1,500。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/10)：07:00 Morning Call ｜ 07:30 早餐 ｜ 09:00 上車出發</div>
+    </div>
+  </article>
+
+  <!-- DAY 5 -->
+  <article id="day5" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 5 · 2026/11/10 (週二)</span>
+      <h2>逐楓追影攝：殘雪十和田湖畔、奧入瀨溪流與十和田市現代美術館</h2>
+      <div class="day-route">鹿角 ➔ 秋田・十和田湖（乙女の像・十和田神社）➔ 青森・王子飯店（午餐）➔ 青森・奧入瀨溪步道 ➔ 十和田市現代美術館 ➔ 星野集團・青森屋</div>
+    </div>
+
+    <div class="narrative">
+      <p>日本文人<strong>大町桂月</strong>曾留下名言：<em>「遊必十和田湖，走必<a class="ext-link" href="https://towadako.or.jp/wp-content/themes/towadako/pdf/map/map_oirase.pdf">奧入瀨溪</a>三里半」</em> <br>
+        今日一早先到<strong>十和田湖</strong>（ <a class="ext-link" href="https://towadaartcenter.com/">Towadako</a>），昨晚山區下雪，湖畔與林間還留著一層<strong>餘雪未消</strong>的銀白 - 美。沿著湖畔走到著名的<strong>乙女の像」</strong> おとめのぞう（otome no zō）後，轉往林間的<strong>十和田神社</strong>與<strong>稻荷神社</strong>；因為一時沒留意是神社非佛寺，在殿前虔誠地默念 <strong>心經</strong>！中午在湖邊的<strong>十和田王子大飯店</strong> （<a class="ext-link" href="https://www.princehotels.co.jp/towada/">Towada Prince Hotel</a>）享用西式洋食午餐+各色美景(淡藍的天空，灰白的山頭，深綠的松樹，紅橘的楓葉，黃綠的垂柳，白色的雪，淺綠的草 和 藍灰的湖水 )。</p>
+      <p>下午進入<strong><a class="ext-link" href="https://www.shirakami-visitor.jp/aomoris-nature-parks/park/towada_hachimantai/">十和田八幡平國立公園</a></strong>，運転手 川木 (Kawamoto) 特別讓我們在 <strong>銚子大滝</strong> 下車 照相。隨後展開<strong>奧入瀨溪流（Oirase Keiryū）</strong> 步道健行，從 雲井の滝（くもいのたき）出發, 石ヶ戸休憩所(石之戶休憩所)結束。溪水在覆滿綠苔的巨岩間奔流，頭頂則是楓紅、山毛櫸金黃與常綠林木交織成「錦秋奧入瀨」的寫照，大家腳程都很棒，提早完成了步行！</p>
+      <p>奧入瀨溪流健行完成後，參觀 <strong>十和田市現代美術館</strong>（<a class="ext-link" href="https://towadaartcenter.com/zh-hant/about/">Towada Art Center</a>）。這座美術館旨在將各種藝術作品融入環境、振興當地景觀設計，許多展品就大搖大擺地放在戶外馬路旁讓大家自由欣賞。展覽的藝術作品 都很有趣，大多可以和人互動，不能互動的有 館內人員駐守。剛開始 搞不清楚 駐守人員 是否是 藝術品的一部分，差點摸了上去。</p>
+      <p>🔴 🔴 🔴 離開前10分鐘 還好大寶找到我，帶我去參觀 <a class="ext-link" href="https://towadaartcenter.com/collection/edificio-buenos-aires/">建物―ブエノスアイレス</a>，不然就錯過這個讓我非常驚艷的作品</p>
+      <p> 天冷又有可能下雨，私房景點-划獨木舟 取消，因為身上會弄濕。所以有時間 參觀 十和田市現代美術館. 一人退團費 ¥2,500. 後來全部用來買 阿偉 推薦的產品 權充小費 (晴日說無需另付小費，這是我們的心意)</p>
+    </div>
+
+    <div class="spot-grid">
+      <div class="spot-card">
+        <h4>🗿 乙女の像 &amp; 🌊 銚子大瀧</h4>
+        <p>十和田湖畔休屋的 <strong>乙女の像（Otome no Zo）</strong>由雕塑家兼詩人高村光太郎於 1953 年創作，兩位少女在殘雪湖光中靜謐相對；<br>
+          <br>
+          <strong>銚子大滝</strong> （銚子大瀧 / Choshi-otaki， 注音：ㄉㄧㄠˋ ㄗˇ ㄉㄚˋ ㄌㄨㄥˊ。 日文中「滝」為「瀧」的簡化/異體用法，意為瀑布, 大滝/大瀧 是「大瀑布」）寬約 20 公尺、落差 7 公尺，是奧入瀨溪流本流上唯一的瀑布，也是鮭魚溯流終點「魚止之瀧」。</p>
+      </div>
+      <div class="spot-card">
+        <h4>「苔女」（苔ガール)）</h4>
+        是指喜歡觀察、拍攝並享受苔蘚微觀世界的女性族群。日本青森縣的奧入瀨溪流擁有約 300 種苔蘚（佔日本約 1,800 種的近六分之一），並被選定為「日本的貴重苔蘚之森」，是苔蘚愛好者與「苔女」熱門的朝聖地。
+      </div>
+      <div class="spot-card">
+        <h4>🔴 十和田市現代美術館（Towada Art Center）</h4>
+        <p>建築師<strong>西澤立衛</strong>以散落街區的獨立白盒子與玻璃窗打破室內外界線，匯聚 33 位藝術家的 38 件永久收藏。戶外展區矗立著<strong>草間彌生</strong>的大型圓點作品<strong>《愛是永遠，在十和田歌唱》</strong> （Love Forever, Singing in Towada）（草間彌生於 2026 年 8 月 14 日以 97 歲高齡辭世，這些充滿生命力的圓點更顯永恆）。<br>
+        <a class="ext-link" href="https://towadaartcenter.com/zh-hant/overview/" target="_blank" rel="noopener">美術館簡介 ↗</a> ｜ <a class="ext-link" href="https://towadaartcenter.com/zh-hant/collection/" target="_blank" rel="noopener">館藏作品一覽 ↗</a></p>
+      </div>
+    </div>
+
+    <div class="cultural-note">
+      <h4>🏮 文化小札：青森睡魔祭的由來與地方特色</h4>
+      <p>青森睡魔祭（ねぶた／ねぷた，1980 年指定為國家重要無形民俗文化財）是東北最具代表性的夏日祭典之一，也是星野集團「青森屋」館內祭典氛圍的核心靈感。它的由來交織了民俗信仰與歷史傳說：</p>
+      <ul>
+        <li><strong>「眠流」與七夕燈籠流：</strong>過去酷暑農忙時人易昏沉倦怠、也易招致病氣；人們會在七夕前後舉行「眠流（ねむりながし）」儀式，將睡意與穢氣託付燈籠或紙船隨水漂流而去，祈求無病息災與精神抖擻。七夕習俗與地方燈籠工藝結合後，逐漸發展成華麗的大型燈籠花車，早期燈籠內點燃蠟燭，也因此被稱為「火之祭典」。</li>
+        <li><strong>坂上田村麻呂傳說：</strong>民間另流傳平安時代初期征夷大將軍坂上田村麻呂征討蝦夷時，以巨型燈籠與鼓笛聲勢震懾敵軍的說法；現代史學多將其視為後世附會的傳說。</li>
+        <li><strong>各地「ねぶた」與「ねぷた」差異：</strong>青森市多製作立體武將、神話與歌舞伎人形花車，伴隨「跳人（ハネト）」與「ラッセーラー」吆喝；弘前市常見扇形燈籠，正面多為英勇武將、背面多為優雅「見返り美人」；五所川原市「立佞武多」則以高達約 20 多公尺的垂直高聳燈籠山車聞名。</li>
+      </ul>
+    </div>
+
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🏮 宿：星野集團 <a class="ext-link" href="https://hoshinoresorts.com/zh_cn/hotels/oirasekeiryu/">青森屋</a>（沉浸式青森睡魔祭溫泉度假村）</span>
+        <span class="stay-tag">青森県三沢市字古間木山 56 · 本館 4026 房</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>絕景「浮湯」：</strong>本館 1F 大浴場露天風呂彷彿漂浮於池水之上，露天風呂直接面對山间溪流 未設屏障（14:30~24:00 / 05:00~11:30）；另有敷地內古湯「元湯」需搭專用接駁車前往（05:00~09:00）。</div>
+        <div><strong>祭典夜宴：</strong>西館 1F 自助晚餐（19:00，報房號入場）；<strong>21:00「夜間表演 Show」</strong>（晴日全團招待！）全程日文  <font color="red">聽不懂</font> 中途離席的人不多 因為我們被放在距離出口最遠的座位，演員都是 溫泉度假村的員工 自行在工作之餘 自發練習；演後還可至「ヨッテマレ酒場」小酌。</div>
+        <div><strong>蘋果汁水龍頭：</strong>じゃわめぐ広場 15:00~20:00 / 08:00~12:00 扭開水龍頭就有香甜青森蘋果汁；2F 囲炉裏 Lounge 06:00~23:00 提供免費飲品。 晴日像喂豬一樣提供美食，沒有空間享受 免費食物。</div>
+        <div><strong>館內穿搭：</strong>房內備有「作務衣」與拖鞋，全館皆可穿著；備品請於 2F 大廳旁自取。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/11)：無 Morning Call（請自設鬧鐘）｜ 06:30 早餐 ｜ 08:00 上車出發</div>
+    </div>
+  </article>
+
+  <!-- DAY 6 -->
+  <article id="day6" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 6 · 2026/11/11 (週三)</span>
+      <h2>秋與紅葉の呢喃：深秋的弘前城，飛返璀璨東京灣</h2>
+      <div class="day-route">青森屋 ➔ 弘前公園 ➔ 青森機場 (JL146 15:05) ➔ 東京羽田 (16:25) ➔ 東京灣 LA VISTA</div>
+    </div>
+
+    <div class="narrative">
+      <p>清晨出青森屋時，氣溫已降至攝氏 <strong>2 度</strong>（白天高溫僅約 5 度，上午帶著 60% 降雨機率的清冷寒意），東北的深秋! <br>
+        剛到弘前 開始下小雨 ，撐著雨傘 從中央高校口 進入 <strong>弘前公園</strong>（<a class="ext-link" href="https://www.hirosakipark.com/zh-tw/">Hirosaki Castle Park</a>). 弘前城 (ひろさきじょう，Hirosaki-jō) 2006 年被列入「日本名城百選」(<a class="ext-link" href="https://jokaku.jp/business/great-castles/">日本城郭協会</a>), 是東北地方唯一保留江戶時代原建天守的城堡，也是日本現存12座天守之一。 </p>
+      <p>
+        弘前城本丸 (位於 弘前公園內的中央偏北位置，弘前城天守就坐落在本丸。我們走上本丸 看被移動的 天守) 東側的石垣 (<a class="ext-link" href="https://www.hirosakipark.jp/map.html">地図でみる弘前公園</a>)，過去就已經發現有向外凸起的情況。由於有倒塌的危險，因此決定將石垣拆除後進行修復 (<a class="ext-link" href="https://www.hirosaki-kanko.or.jp/edit.html?id=ishigaki">弘前城本丸石牆修理</a>)。為了施工，2015 年將天守 (てんしゅ，tenshu )整座建築利用特殊工程向內移動約 70 公尺。
+        我們參訪時 2026.11.11 天守 正在進行 回遷活動 封閣 不能進。</p>
+      <p>因為天候不佳，弘前城西邊的 岩木山（いわきさん，Iwaki-san）山頭 被 雲層遮蔽，本丸西南的四角亭上 看不到 這座別名 津輕富士（つがるふじ，Tsugaru Fuji）的山頭</p>
+      <p>午餐是法式料理 <a class="ext-link" href="https://chezange.com">Chez Ange</a>, 小小的餐廳。全程和餐廳員工說法文，我只會2句，兩句綽綽有餘 <strong>bon appétit</strong>/開動/Itadakimasu (いただきます or 頂きます) 和 <strong>merci</strong>/謝謝/Arigatō (ありがとう). 離開時，主廚和工作人員照例在餐廳外揮手相送 。</p>
+      <p>午後前往青森機場，搭乘日本航空國內線 <strong>JL146</strong>，15:05 起飛 16:25 降落東京羽田機場。在青森機場 買東北限定的伴手禮 和  日本製 青森snoopy手帕。氣溫回升至 <strong>13 度</strong>，我們從北國山林瞬間切換回繁華璀璨的東京灣岸。</p>
+      <p>入住豐洲的 <strong>東京灣 LA VISTA</strong>後，跟導遊 阿偉 坐捷運2站到 <strong>LaLaport 豐洲</strong> 自由覓食。我們選 <a class="ext-link" href="https://kaneko-hannosuke.com/shop/?id=0020011">金子半之助</a> 的天婦羅蓋飯. A, B, C, S 四種選擇都各來一份（<a class="ext-link" href="https://www.tendon.kingoshou.com">台灣</a>， <a class="ext-link" href="https://tempura-kaneko-hannosuke.com">US</a> 也有店）飯後 他們要逛 台灣到處都是的 Uniqlo,因為銷售的產品一樣，我零興趣便逛超市買鹽昆布。後來在超市遇見大寶，她也買昆布鹽。<br>
+        飯店 <strong>14 樓高空景觀溫泉大浴場</strong>（內湯為天然溫泉），都是人 感覺悶 有點窒息，很快就撤了。</p>
+      <p>東京灣 LA VISTA 房間的夜景 無敵棒!</p>
+    </div>
+    <div class="cultural-note">
+      <h4>弘前城天守曳戻し</h4>
+- 曳（ひき，hiki）：拉、拖<br>
+- 戻し（もどし，modoshi）：移回、恢復原位<br>
+弘前城天守曳戻し (<a class="ext-link" href="https://www.hirosaki-kanko.or.jp/edit.html?id=ishigaki">天守の移動</a>): 不是重建一座天守，而是把原本的天守整座移回原址。
+<br>
+      「曳家」とは、建物を解体せずに移動させる工事のことです<br>
+      弘前城的石垣（石砌城牆）需要修復，為了施工，2015 年將天守整座建築利用特殊工程向內移動約 70 公尺，暫時安置在別處。<br>
+      石垣修復完成後，再將天守移回原來的位置，這個工程就稱為「天守曳戻し」。<br>
+<br>
+      <h4>天守</h4>
+      <p>天守（てんしゅ,tenshu）是日本城堡中最高、最具代表性的建築，通常具有以下功能：
+        <ul>
+          <li>軍事防禦：作為瞭望及防守據點。</li>
+          <li>徵權力：代表城主的地位與權威。</li>
+          <li>城堡地標：從遠處就能辨認城堡的位置。</li>
+        </ul>
+        有天守的城:例如：姬路城、松本城、弘前城。<br>
+        沒有現存天守的城 例如：江戶城。江戶城原本有天守，但在1657年明曆大火後燒毀，後來沒有重建。</p>
+    </div>
+    <div class="cultural-note">
+    <h4>「○○富士」</h4>
+    「○○富士」是民間對山形的稱呼，通常因為山體呈現優美、對稱的圓錐形，像富士山一樣.<br>
+    - 富士山: 日本富士 (ふじさん，Fujisan), 海拔 3,776 公尺, 最高的一座 富士<br>
+    - 岩木山: 津輕富士（つがるふじ，Tsugaru Fuji）<br>
+    - 羊蹄山: 蝦夷富士（えぞふじ）<br>
+    - 岩手山: 南部富士（なんぶふじ）
+    </div>
+    
+    <div class="stay-box">
+      <div class="stay-header">
+        <span class="stay-title">🌃 宿：東京灣 LA VISTA（La Vista Tokyo Bay）</span>
+        <span class="stay-tag">東京都江東区豊洲 6-4-40</span>
+      </div>
+      <div class="stay-details">
+        <div><strong>高空名湯與宵夜：</strong>14F 景觀大浴場（毛巾自房內攜帶，換新至 2F 櫃台）；2F 免費拉麵宵夜 22:00~23:30。</div>
+        <div><strong>早餐與報到：</strong>1F 下車乘手扶梯上 2F 大廳領房卡；2F 和洋自助早餐 06:00~09:00（出示房卡即可）。</div>
+        <div><strong>周邊採買：</strong>飯店大門對面即有 7-11（07:00~23:00）；隔壁大樓 2F 為スギ薬局（09:00~23:00）。</div>
+      </div>
+      <div class="schedule-strip">⏰ 隔日作息 (11/12)：自行設定鬧鐘 ｜ 06:00~09:00 自行前往 2F 享用早餐</div>
+    </div>
+  </article>
+
+  <!-- DAY 7 -->
+  <article id="day7" class="day-section">
+    <div class="day-header">
+      <span class="day-tag">DAY 7 · 2026/11/12 (週四)</span>
+      <h2>都會中的江戶遺韻：濱離宮恩賜庭園與歸途</h2>
+      <div class="day-route">豐洲 ➔ 東京紅葉名所・濱離宮恩賜庭園 ➔ 成田機場 (JL809 18:05) ➔ 桃園機場 (21:15)</div>
+    </div>
+
+    <div class="narrative">
+      <p>旅程的最後一天，在享用和洋自助早餐後展開。走訪緊鄰東京灣的<strong>濱離宮恩賜庭園</strong> — 這座江戶時代德川將軍家的庭園 - 古典的松林與背後摩天大樓群的天際線同框。「潮入之池」是以引海水入池的人工池塘，池塘與大海之間設有人工水閘（水門），用來調節海水的進出與控制水位。</p>
+      <p>
+        <strong>潮入之池</strong>: 因引入東京灣的海水，以鯔魚爲首的小鱸魚,鰕虎魚,鰻魚 等海水魚棲息於此。<br>
+        <strong>鷹狩</strong>: 放鷹捕獵水鳥與野禽. 濱離宮恩賜庭園的前身「濱御殿」原本是一片蘆葦叢生的海濱濕地，是德川將軍家專門用來進行鷹狩的「御鷹場」。</p>
+      <p>為避免塞車 提早離開東京都 到 成田機場旁的 Aeon Mall 午餐。途經銀座看到 <a class="ext-link" href="https://www.kabuki-za.co.jp">歌舞伎座</a>（Kabukiza）人潮準備入場（早場 11:00AM, 3:41PM 結束）有很多是穿制服的學生。<a class="ext-link" href="https://www.kabuki-bito.jp">歌舞伎</a>在「<a class="ext-link" href="https://zh.wikipedia.org/zh-hant/國寶_(電影)">国宝</a>」這部2025年上映的日本歌舞伎劇情電影上演後 翻紅 重新進入大眾視野。 原來想去看，但是演出時間不配合且要團體行動而作罷.<br>
+       Aeon Mall 很多在地平價商店, 大寶和小阿姨要吃 超市便當，午餐就是 便當+養樂多1000. 其他台灣旅行社 也是先 到Aeon Mall吃飯 再去機場.</p>
+      <p>機場退稅: 新制 2026.11.01 上路，唯一退稅品表飛鳴 在 大寶的收據，所以她和小阿姨一起去退稅<br>
+        我們搭 <a class="ext-link" href="https://www.jal.co.jp/jp/en/inter/baggage/selfbaggagedrop/">日航</a>，可以使用自助機（KIOSK）check-in 及印 行李條碼，自行將行行李條碼綁貼在行李上，然後前往自助行李託運/Self-service check-in kiosk and Self Baggage Drop. <br>
+        我的美國護照無法通過 Self-service Kiosk check-in, 被送到 人工櫃檯 Counter J. 被詢問是否有台灣護照... 人工櫃檯同時check-in行李. 排隊時間長的唯一好處 - 一次搞定<br>
+        KIOSK check-in: 行李條碼 很多人不會粘的 得找 機場工作人員幫忙； 讓後排隊送行李進去，送行李也是機器處理。觀察的結果: 大多數旅客需要工作人員的協助才能完成行李交付。<br>
+       ANA and JAL 的國際航班 可以使用 Counter K 的 <a class="ext-link" href="https://www.narita-airport.jp/html/faceexpress/en/index.html">Face Express</a> , a boarding procedure using facial recognition technology. 我去了 被直接送到 Counter J.<br>
+        Check-in 真是一陣混亂啊!<br> 
+        帶著小阿姨 一路過關斬將，是第二組到達登機門的團員。<br>
+        搭乘 <strong>JL809</strong>，18:05 起飛 於 21:15 平安返抵桃園國際機場。正如松尾芭蕉所言，歲月與我們皆是旅人，而這場 2026 年深秋的「東北紅葉狩」，已成過往跟我說再見。</p>
+    </div>
+
+    <div class="cultural-note">
+      <h4>成田機場 Narita Airport</h4>
+      出境 Departure <a class="ext-link" href="https://www.narita-airport.jp/en/airportguide/inter-dep/">International flights</a>
+      <h4>🍁 旅遊小筆記：日文「紅葉（こうよう）」vs「紅葉（もみじ）」</h4>
+      <p>「紅葉名所」（日文：紅葉の名所，讀作 こうようのめいしょ / Kōyō no Meisho）: 是指「觀賞秋天紅葉的著名景點」或「賞楓勝地」. 「紅葉（こうよう） 泛指秋季所有樹葉轉紅、轉黃的景觀（包含楓樹、銀杏、山毛櫸等）</p>
+      <p>
+        若特指掌狀葉片的「楓葉」，日文則讀作 <strong>もみじ（Momiji）</strong>。了解這個小區別，下次在秋日造訪日本名園時，更能體會日本人對四季色彩細膩入微的鑑賞力。</p>
+    </div>
+</article>
+
+ <section id="appendix1" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+
+  <h2 style="color: var(--indigo-accent);">附錄一：日本「裸身共浴文化」（Naked Bathing Culture）的歷史與規範</h2>
+
+  <p>
+    日本人習慣在溫泉、公共澡堂裸身一起泡澡，
+    並不是近代才形成的習俗，而是有數百年歷史的生活文化。
+  </p>
+
+  <p>
+    這種文化的核心是：大家在同一個浴池中裸身沐浴，
+    不以裸體視為羞恥，而將共浴視為清潔身體、
+    放鬆身心及社交的一部分。
+  </p>
+
+  <p>
+    不過，日本的裸身共浴文化並非從古至今都完全相同。
+    它經歷了佛教寺院沐浴、公共浴場興起、江戶時代男女混浴，
+    以及明治時代西方觀念影響等不同階段。
+  </p>
+
+  <h3 style="color: var(--indigo-accent);">一、日本裸身共浴文化的歷史演變</h3>
+
+  <h3>1. 古代至平安時代（約 6–12 世紀）：宗教與潔淨</h3>
+
+  <p>
+    日本早期的沐浴文化與佛教及神道教的潔淨觀念有關。
+  </p>
+
+  <ul>
+    <li>佛教寺院設有浴堂，供僧侶及民眾洗浴。</li>
+    <li>沐浴不只是清潔身體，也具有淨化身心的宗教意義。</li>
+    <li>當時主要的洗浴方式之一是蒸氣浴，與今天整個身體浸泡在熱水中的方式不同。</li>
+  </ul>
+
+  <p>
+    到了平安時代，已有公共浴場的相關記載。
+  </p>
+
+  <h3>2. 鎌倉至室町時代（12–16 世紀）：公共浴場逐漸普及</h3>
+
+  <p>
+    寺院浴堂逐漸成為一般民眾也能使用的公共沐浴場所。
+  </p>
+
+  <ul>
+    <li>有些寺院免費提供浴場，兼具慈善與宗教傳播功能。</li>
+    <li>溫泉也逐漸成為人們休息、療養的場所。</li>
+    <li>公共浴場開始從宗教場所延伸到一般社會生活。</li>
+  </ul>
+
+  <h3>3. 江戶時代（1603–1868）：裸身共浴文化的發展高峰</h3>
+
+  <p>
+    這是日本公共裸浴文化非常重要的發展時期。
+    隨著城市人口增加，公共澡堂成為庶民日常生活的一部分。
+  </p>
+
+  <p>當時的特色：</p>
+
+  <ul>
+    <li>人們通常裸身進入公共浴池。</li>
+    <li>有些澡堂男女一起泡澡，稱為「混浴」（こんよく，Konyoku）。</li>
+    <li>澡堂不只是洗澡的地方，也是居民聊天、交換消息、建立人際關係的社交場所。</li>
+    <li>有些澡堂設有女性服務人員，稱為「湯女」（ゆな）。</li>
+  </ul>
+
+  <p>
+    江戶幕府曾多次試圖禁止男女混浴，尤其在 18 世紀後期，
+    但各地執行情況並不一致。江戶以外的部分地區，
+    男女混浴仍相當普遍。
+  </p>
+
+  <div>
+    <strong>值得注意：裸身與男女混浴是兩件不同的事。</strong>
+    <p>
+      即使男女分開洗浴，大家仍然可能在各自的浴池中完全裸身。
+      因此，日本裸身沐浴文化並不等於男女混浴文化。
+    </p>
+  </div>
+
+  <h3>4. 明治時代（1868–1912）：西方文化改變日本的沐浴習慣</h3>
+
+  <p>
+    明治維新後，日本積極向西方學習，希望被歐美國家視為
+    現代化、文明的國家。
+  </p>
+
+  <p>
+    當時西方訪客對日本男女裸身一起泡澡的習俗感到驚訝，
+    部分人甚至將其視為不文明的行為。
+  </p>
+
+  <p>日本政府因此開始改變公共浴場的規定：</p>
+
+  <ul>
+    <li>1869 年，東京開始禁止公共澡堂男女混浴。</li>
+    <li>1870 年代，相關限制逐漸加強。</li>
+    <li>1879 年，東京制定較完整的澡堂管理規則，規範衛生、消防及男女分浴等事項。</li>
+  </ul>
+
+  <p>
+    這些改變使男女混浴逐漸減少，
+    但並沒有消除日本人裸身泡澡的習慣。
+  </p>
+
+  <h3>5. 現代（20 世紀至今）：裸身文化仍然存在</h3>
+
+  <p>
+    今天，日本的裸身沐浴文化仍然保留在不同類型的浴場：
+  </p>
+
+  <ul>
+    <li>
+      <strong>溫泉（おんせん，Onsen）：</strong>
+      男女通常分開泡澡。
+    </li>
+    <li>
+      <strong>錢湯（せんとう，Sentō）：</strong>
+      社區公共澡堂，通常男女分浴。
+    </li>
+    <li>
+      <strong>混浴溫泉（こんよく，Konyoku）：</strong>
+      男女可以一起裸身泡澡，但現今已比較少見。
+    </li>
+  </ul>
+
+  <p>
+    現代日本人仍普遍將裸身泡澡視為正常的生活習慣，
+    而不是帶有性意味的活動。
+  </p>
+
+  <h3 style="color: var(--indigo-accent);">二、為什麼日本人不覺得裸身泡澡尷尬？</h3>
+
+  <p>這與日本傳統的生活觀念有幾個關係：</p>
+
+  <ol>
+    <li>
+      <strong>裸體不等於性：</strong>
+      在浴池裡，裸體主要是為了沐浴，不代表性暗示。
+    </li>
+    <li>
+      <strong>公共衛生：</strong>
+      進入浴池前先清洗身體，是共同遵守的衛生規範。
+    </li>
+    <li>
+      <strong>社交文化：</strong>
+      澡堂是人們聊天、交流的地方。
+    </li>
+    <li>
+      <strong>身心潔淨：</strong>
+      沐浴除了清潔身體，也帶有放鬆與淨化的文化意義。
+    </li>
+  </ol>
+
+  <div>
+    <strong>裸の付き合い（はだかのつきあい，Hadaka no Tsukiai）</strong>
+    <p>
+      中文可以理解為「坦誠相見的交往」。
+    </p>
+    <p>
+      意思是大家在澡堂裡不分社會地位、職業及身分，
+      放下外在的差異，以比較自然、沒有拘束的方式相處。
+    </p>
+  </div>
+
+  <h3 style="color: var(--indigo-accent);">三、幾個重要日文詞彙</h3>
+
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>日文</th>
+        <th>讀音</th>
+        <th>中文意思</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>裸浴</td>
+        <td>はだかゆ</td>
+        <td>裸身沐浴</td>
+      </tr>
+      <tr>
+        <td>混浴</td>
+        <td>こんよく</td>
+        <td>男女共浴</td>
+      </tr>
+      <tr>
+        <td>温泉</td>
+        <td>おんせん</td>
+        <td>溫泉</td>
+      </tr>
+      <tr>
+        <td>銭湯</td>
+        <td>せんとう</td>
+        <td>公共澡堂</td>
+      </tr>
+      <tr>
+        <td>湯治</td>
+        <td>とうじ</td>
+        <td>溫泉療養</td>
+      </tr>
+      <tr>
+        <td>裸の付き合い</td>
+        <td>はだかのつきあい</td>
+        <td>坦誠相見的交往</td>
+      </tr>
+      <tr>
+        <td>露天風呂</td>
+        <td>ろてんぶろ</td>
+        <td>露天浴池</td>
+      </tr>
+    </tbody>
+  </table>
+
+   <h3 style="color: var(--indigo-accent);">四、孩童混浴的年齡規定</h3>
+<p>
+  日本厚生勞動省在 2020 年將公共浴場及旅館共同浴池的男女混浴年齡指引，
+  從約 10 歲下調至約 7 歲。
+  2023 年的通知再次說明，原則上約 7 歲以上的男女不應混浴。
+  實際執行仍要看地方自治體的規定。
+</p>
+
+<table class="ref-table">
+  <thead>
+    <tr>
+      <th>孩子年齡</th>
+      <th>跟異性家長進入浴池</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0–6 歲</td>
+      <td>通常可以，但要看當地及浴場規定</td>
+    </tr>
+    <tr>
+      <td>7 歲以上</td>
+      <td>原則上不可以</td>
+    </tr>
+    <tr>
+      <td>更大年齡</td>
+      <td>應進入與自己性別相同的浴池</td>
+    </tr>
+  </tbody>
+</table>
+
+<div>
+  <strong>重要提醒</strong>
+  <p>
+    日本並不是全國統一規定 6 歲以下都可以跟異性家長入浴。
+    各地方自治體的規定，以及旅館或溫泉設施本身的規則，
+    都可能有所不同。前往泡湯前，最好先向浴場確認。
+  </p>
+</div>
+
+  <h3 style="color: var(--indigo-accent);">五、日本溫泉與浴場對「刺青（タトゥー）」的限制與近期改變</h3>
+
+  <p>
+    長期以來，日本多數溫泉旅館、公共澡堂（錢湯）及健身房浴場都明文禁止身上有刺青（入れ墨／タトゥー）的客人進入大浴場。這項規定並非出於衛生考量，而是源於歷史與社會文化背景。
+  </p>
+
+  <ul>
+    <li>
+      <strong>禁止的歷史原因：</strong>江戶時代刺青曾作為刑罰標記；近代則與日本黑道組織（ヤクザ，Yakuza）緊密連結。為了維持浴場的安寧與避免其他泡湯客感到不安或恐懼，業者普遍採取「一律禁止刺青者入場」的自主管理規範（並非日本國家法律規定）。
+    </li>
+    <li>
+      <strong>近年觀念轉變與政策放寬：</strong>隨著訪日外國觀光客大幅增加，以及刺青在現代轉變為個人時尚、紀念或藝術表現，日本觀光廳與許多地方政府近年積極鼓勵溫泉業者放寬限制，以友善多元文化。
+    </li>
+  </ul>
+
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>應對與放寬方式</th>
+        <th>說明與常見規定</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>使用「刺青遮蓋貼布」</strong><br>（タトゥーカバーシール）</td>
+        <td>許多連鎖飯店（如星野集團、ドーミーイン／LA VISTA 系列等）允許小型刺青者，只要能用官方提供或自備的防水膚色貼布完全遮蓋（常見尺寸限制如 8cm × 10cm 或 10cm × 12cm 以內，最多 1～2 張），即可進入大浴場。</td>
+      </tr>
+      <tr>
+        <td><strong>預約「貸切風呂」（私人湯屋）</strong></td>
+        <td>若刺青面積較大無法用貼布遮蓋，許多傳統溫泉旅館（如本次入住的吉川屋、湯瀨溫泉）提供付費預約的私人包廂湯屋，可安心享受泡湯。</td>
+      </tr>
+      <tr>
+        <td><strong>選擇「刺青友善（Tattoo Friendly）」浴場</strong></td>
+        <td>近年部分都市錢湯、新式溫泉設施及特定地區（如大分縣別府溫泉、兵庫縣城崎溫泉的部分外湯）已全面開放有刺青者直接入浴，無需遮蓋。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div>
+    <strong>泡湯小提醒</strong>
+    <p>
+      儘管限制正逐步鬆綁，各家傳統旅館的規定仍不盡相同。若有刺青，建議在入住或購票前先向櫃台確認是否提供遮蓋貼布或需預約私人湯屋，以免在更衣室入口遇到尷尬。
+    </p>
+  </div>
+
+  <h3 style="color: var(--indigo-accent);">六、歷史觀察</h3>
+  <div>
+    <p>
+      日本今天的裸身泡澡習慣，其實是傳統生活文化的延續；
+      但男女分浴的制度，則很大程度受到明治時代現代化
+      及西方社會觀念的影響。這兩者並不矛盾。
+    </p>
+  </div>
+
+  <p>
+    註：以上為日本裸身共浴文化的歷史概述。
+    各地浴場的習俗、刺青規定與男女分浴準則，在不同時代及地區可能有所差異。
+  </p>
+
+</section>
+
+
+  <section id="appendix2" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+    <h2 style="color: var(--indigo-accent);">附錄二：日本地域刻板印象（旅程中的搞笑知識）</h2>
+
+    <p>
+      在日本的民間玩笑與地域觀察裡，把<strong>京都</strong>、<strong>大阪</strong>與<strong>東京</strong>放在一起對照，就像一齣三幕喜劇：一個說話像在解謎、一個直球對決不按牌理、一個快步如風又客氣到讓人猜不透。以下整理成旅途中的搞笑冷知識，聽聽笑笑就好，千萬別當真！
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">一、 京都人「腹黑」：客氣背後藏著多少弦外之音？</h3>
+
+    <ul>
+      <li><strong>千年古都的高難度密碼：</strong>京都因長期作為皇室、貴族與傳統工藝重鎮，社交語言極為含蓄委婉，生怕直接戳破氣氛。外地人常覺得京都人話裡有話，便戲稱為「腹黑」。</li>
+      <li><strong>經典搞笑名言「要喝茶泡飯嗎？」：</strong>聽起來像熱情招待，實則可能是委婉暗示「你坐很久了，該回家囉」；若被稱讚「你家的孩子真有精神（元気がいいですね）」，有時也可能是在說「有點吵喔」——聽懂京都話，彷彿在考高級聽力測驗。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">二、 大阪人「日本體制外」：商人魂與不走尋常路的自在</h3>
+
+    <ul>
+      <li><strong>不按武家官僚牌理出牌：</strong>大阪自古是商業與庶民文化重鎮，不像江戶／東京以武家幕府與官僚體制為中心，因此常給人一種「不受傳統規矩或繁文縟節拘束、像在體制外自由呼吸」的印象。</li>
+      <li><strong>直率、重性價比與「笑」的信仰：</strong>大阪人講話直接、愛吐槽、算帳精明又重人情味，連日常對話都帶著漫才節奏；在他們眼裡，「不好笑」或「沒意思」比什麼都嚴重。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">三、 東京人特性：節奏快、邊界感強，其實很多是「外地移民」</h3>
+
+    <ul>
+      <li><strong>「移民城市」的開放與客氣疏離：</strong>東京匯聚了來自日本各地與海外的人，許多「東京人」往上追兩三代其實來自東北、關西或九州；因此對新事物接受度高，但人際互動講究禮貌與分寸，不會過度打聽私事。</li>
+      <li><strong>效率至上與「不給人添麻煩」：</strong>大都會步調快、規則多，東京人習慣把「不造成他人困擾」放在前面，表面溫和有禮、動作俐落，但要真正走進內心往往需要慢慢熟絡；對部分東京人來說，日本地圖甚至簡化成「東京」與「東京以外（地方）」兩種模式。</li>
+    </ul>
+
+    <p>
+      註：以上地域性格說法多屬文化調侃與刻板印象，實際相處時，每個地方都有溫暖直爽的人，也有細膩講究的一面。
+    </p>
+  </section>
+
+  <section id="appendix3" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+    <h2 style="color: var(--indigo-accent);">附錄三：日本會席料理（かいせきりょうり）的文化與餐桌體驗</h2>
+
+    <h3 style="color: var(--indigo-accent);">一、什麼是「会席料理」？</h3>
+    <p>
+      日文寫作<strong>会席料理</strong>，讀作 <strong>かいせきりょうり</strong>（Kaiseki Ryōri）。
+      日本觀光廳的說明是：
+    </p>
+    <blockquote style="margin: 0.8rem 0 1rem; padding: 0.85rem 1.15rem; background: var(--bg-note); border-left: 4px solid var(--maple-gold); color: var(--ink-sub); font-size: 1.03rem; line-height: 1.8;">
+      会席料理とは、宴会や会食においてコース形式で出される日本料理のことです。
+      <br>
+      會席料理是指在宴會或聚餐場合，以套餐形式提供的一種日本料理。
+    </blockquote>
+    <p>
+      換句話說，會席料理是一套為宴客、聚餐而設計的日本料理套餐。透過菜色、上菜次序、季節食材、器皿與擺盤，
+      組成一場完整的用餐體驗。
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">二、會席料理通常有哪些菜色？</h3>
+    <p>
+      會席料理的內容會隨餐廳、旅館、季節與套餐等級而變化，並沒有每一家都完全相同的固定菜單。
+      常見菜色包括：
+    </p>
+    <table class="ref-table">
+      <thead>
+        <tr><th>日文名稱</th><th>讀音</th><th>常見內容／中文理解</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>先付・前菜</td><td>さきづけ・ぜんさい</td><td>開胃小菜，常以小份量呈現當季食材</td></tr>
+        <tr><td>お椀・吸物</td><td>おわん・すいもの</td><td>湯品，講究高湯與清雅風味</td></tr>
+        <tr><td>造り・刺身</td><td>つくり・さしみ</td><td>生魚片或其他生食料理</td></tr>
+        <tr><td>焼物</td><td>やきもの</td><td>燒烤料理，例如烤魚</td></tr>
+        <tr><td>煮物</td><td>にもの</td><td>燉煮或煮物，呈現食材本身與高湯風味</td></tr>
+        <tr><td>蒸物</td><td>むしもの</td><td>蒸製料理，例如茶碗蒸</td></tr>
+        <tr><td>揚物</td><td>あげもの</td><td>炸物</td></tr>
+        <tr><td>食事</td><td>しょくじ</td><td>主食，常見為米飯、味噌湯與漬物</td></tr>
+        <tr><td>水菓子</td><td>みずがし</td><td>水果或甜點，作為餐末</td></tr>
+      </tbody>
+    </table>
+    <p>
+      以上是常見類型的整理，不代表每一套會席料理都會全部出現，也不表示必然依照這個順序上菜。
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">三、會席料理與懷石料理：讀音相同，源流與目的不同</h3>
+    <p>
+      <strong>会席料理</strong>與<strong>懐石料理</strong>的日文讀音相同，都是「かいせきりょうり」，
+      但傳統上是兩種不同的飲食文化。
+    </p>
+    <table class="ref-table">
+      <thead>
+        <tr><th>比較</th><th>会席料理</th><th>懐石料理</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>文化源流</td><td>宴席、宴客與飲酒聚餐</td><td>日本茶道</td></tr>
+        <tr><td>主要目的</td><td>款待賓客，享受豐富的宴席料理</td><td>在品茶前適度進食，襯托茶味</td></tr>
+        <tr><td>菜色特色</td><td>菜色較豐富，常見刺身、燒物、煮物、蒸物、炸物、飯食及甜點</td><td>傳統上較簡樸、適量，重視時令與茶事節奏</td></tr>
+        <tr><td>基本精神</td><td>宴飲與款待</td><td>茶道、節制與季節感</td></tr>
+      </tbody>
+    </table>
+    <p>
+      懷石料理常以「一汁三菜」作為理解其傳統餐食結構的基礎。
+      「懷石」一詞則有禪僧以溫熱石頭置於懷中抵禦飢餓的典故。
+      兩者雖然同音，也都重視季節食材與料理美感，但不能因此視為同一種料理。
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">四、實際用餐時，會席料理一定一道一道上嗎？</h3>
+    <p>
+      這次旅行的實際經驗是：<strong>並非所有菜餚都嚴格地一道吃完、再上一道。</strong>
+      入席時，桌上通常已先擺好部分冷菜；之後再由服務人員協助加熱桌上的生食材，
+      或陸續送上熱菜。也就是說，實際供餐方式會依旅館、餐廳與菜色安排而有所不同。
+    </p>
+    <p>
+      因此，會席料理的「コース形式（套餐形式）」不必然代表每一道菜都在客人面前逐一現做、
+      逐道上桌；重點是整套餐食的安排與款待方式。
+    </p>
+
+<h3 style="color: var(--indigo-accent);">五、幾個實用日文詞彙</h3>
+<table class="ref-table">
+  <thead>
+    <tr>
+      <th>日文</th>
+      <th>讀音</th>
+      <th>羅馬拼音</th>
+      <th>中文意思</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>会席料理</td>
+      <td>かいせきりょうり</td>
+      <td>kaiseki ryōri</td>
+      <td>宴席形式的日本料理套餐</td>
+    </tr>
+    <tr>
+      <td>懐石料理</td>
+      <td>かいせきりょうり</td>
+      <td>kaiseki ryōri</td>
+      <td>茶道中的懷石料理</td>
+    </tr>
+    <tr>
+      <td>料理長</td>
+      <td>りょうりちょう</td>
+      <td>ryōrichō</td>
+      <td>料理長、主廚</td>
+    </tr>
+    <tr>
+      <td>献立</td>
+      <td>こんだて</td>
+      <td>kondate</td>
+      <td>菜單、餐點安排</td>
+    </tr>
+    <tr>
+      <td>旬</td>
+      <td>しゅん</td>
+      <td>shun</td>
+      <td>當令、盛產季節</td>
+    </tr>
+    <tr>
+      <td>お品書き</td>
+      <td>おしながき</td>
+      <td>oshinagaki</td>
+      <td>菜單、料理項目表</td>
+    </tr>
+  </tbody>
+</table>
+
+    <h3 style="color: var(--indigo-accent);">六、參考資料</h3>
+    <ul>
+      <li>日本觀光廳：<a class="ext-link" href="https://www.mlit.go.jp/kankocho/content/810002414.pdf" target="_blank" rel="noopener">觀光從業人員培訓教材（会席料理的定義）</a></li>
+      <li>日本文化廳：<a class="ext-link" href="https://www.bunka.go.jp/tokei_hakusho_shuppan/tokeichosa/syokubunka_mukei_chosa/pdf/93710601_01.pdf" target="_blank" rel="noopener">食文化的無形文化財登錄等調查（日本料理）報告</a></li>
+      <li>日本日文百科辭典：<a class="ext-link" href="https://kotobank.jp/word/%E4%BC%9A%E5%B8%AD%E6%96%99%E7%90%86-42589" target="_blank" rel="noopener">会席料理</a></li>
+    </ul>
+    <p style="color: var(--ink-muted); font-size: 0.98rem;">
+      註：菜色種類與供餐方式會依店家、季節及套餐內容而異。本附錄同時整理日本觀光廳教材中的定義，以及本次東北旅行的實際用餐筆記。
+    </p>
+  </section>
+
+  <section id="appendix4" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+    <h2 style="color: var(--indigo-accent);">附錄四：日本咖啡文化</h2>
+
+    <p>
+      從明治時期的洋味沙龍與跨洋移民潮，到引進巴西咖啡、走向都市日常，再淬鍊出講究細節的精緻職人美學，以下依年代脈絡梳理日本咖啡文化的演變：
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">一、 1888 年（明治 21 年）：鄭永慶「可否茶館」與鄭氏傳說</h3>
+
+    <ul>
+      <li><strong>上野的「可否茶館」：</strong>1888 年，出身長崎鄭氏家族的<strong>鄭永慶</strong>在東京上野開設了一般常被視為日本早期代表性咖啡館的「可否茶館」。店名「可否」與日語「咖啡」發音相近，兼具巧思並融入閱讀報刊、下棋與藝文沙龍氛圍。</li>
+      <li><strong>鄭家的有趣傳說：</strong>坊間故事與旅遊逸聞常把鄭永慶與明末清初的<strong>鄭成功家族</strong>淵源連結在一起，為「姓鄭的商人開咖啡館」增添跨海家族傳奇色彩（不過從嚴謹史料與喫茶史來看，「日本第一家咖啡館」的認定仍有不同視角，且可否茶館因當時消費習慣尚未普及而營運數年後歇業）。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">二、 1907–1908 年（明治末期）：移民巴西的起點與原因</h3>
+
+    <p>
+      <strong>1908 年 6 月 18 日</strong>，日本移民船「笠戶丸」（Kasato Maru）載著 <strong>781 名日本移民</strong>（多來自沖繩、鹿兒島、熊本、福島與廣島等地）抵達巴西聖保羅州桑托斯港，多數被安排至咖啡園從事農業勞動，開啟大規模移居巴西的序幕。主要原因包括：
+    </p>
+
+    <ul>
+      <li><strong>人口增加與農地不足：</strong>明治時代日本人口快速成長，農村耕地有限，農民謀生不易。</li>
+      <li><strong>經濟貧困：</strong>許多農村家庭收入微薄，盼望赴海外打拚、改善家境。</li>
+      <li><strong>美國限制日本移民：</strong>1907 年日美紳士協定限制日本勞工移美後，日本移民方向逐步轉向南美洲。</li>
+      <li><strong>巴西農業勞動力需求：</strong>當時巴西咖啡種植業（尤以聖保羅州咖啡園為代表）急需大量農業工人，加上政府補助與契約誘因促成往來。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">三、 1911 年（明治 44 年）：銀座「老聖保羅咖啡館」與巴西咖啡普及</h3>
+
+    <ul>
+      <li><strong>平價推廣與大眾化：</strong>1911 年在東京銀座開幕的<strong>「カフェ・パウリスタ（Café Paulista / 老聖保羅咖啡館）」</strong>由水野龍促成並以巴西聖保羅為名，以相對平易近人的價格提供巴西咖啡與點心，讓咖啡逐步走出少數菁英圈，融入都市日常與喫茶店文化。該館在 <strong>1923 年關東大地震</strong>後一度結束咖啡館營業、轉向咖啡豆批發；水野龍後來專注巴西移民事業並由相關團隊接手（1943 年公司更名為日東珈琲），曾任焙煎與經營幹部的<strong>長谷川主計</strong>於戰後 <strong>1947 年</strong>就任社長。歷經長谷川主計辭世、兒子<strong>長谷川浩一</strong>接棒，並於 <strong>1970 年</strong>在銀座重新開設店鋪，至今由長谷川主計的孫子<strong>長谷川勝彦</strong>擔任現任社長。今天走進店裡喝到的咖啡，雖非創辦人親手經營時代的味道，但經營脈絡仍可一路回溯至創辦人時代。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">四、 隨後演變：從「喝巴西豆」到日本的精緻咖啡文化</h3>
+
+    <p>
+      巴西咖啡豆的穩定引進與推廣，幫助咖啡融入日本城市生活；而日本隨後將細膩與職人精神注入咖啡世界——從烘焙度精準掌控、手沖濾杯與手沖壺的器具工藝設計，到靜謐講究的喫茶店與精品咖啡空間體驗——使「喝咖啡」在日本昇華為兼具工藝美學與生活儀式感的精緻文化，並與巴西等產區維持長期的產業與文化連結。
+    </p>
+  </section>
+
+  <section id="appendix5" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+    <h2 style="color: var(--indigo-accent);">附錄五：東北農產品</h2>
+
+    <p>
+      東北地區孕育出許多極具代表性的稻米品種。以下整理旅途中阿偉提過我還記得的兩款東北名米。團員都說米飯好好吃，我不怎麼吃米飯也吃不出太大差別，感覺不出 那個 <strong>好好吃</strong> 是個怎麼回事。沒有請教過餐廳員工 我們的米飯 是什麼品種。
+    </p>
+
+    <h3 style="color: var(--indigo-accent);">一、 一見鍾情（ひとめぼれ / Hitomebore）</h3>
+
+    <ul>
+      <li><strong>產地與由來：</strong>主要產於宮城縣與岩手縣，承襲越光米血統培育而成，名字寓意「讓人一見就愛上的好米」。</li>
+      <li><strong>口感與特色：</strong>黏度與硬度取得溫和平衡，米粒柔軟細緻、質地溫潤，風味不搶戲，在日常和食與家庭料理中相當百搭。</li>
+    </ul>
+
+    <h3 style="color: var(--indigo-accent);">二、 青天の霹靂（せいてんのへきれき / Seiten no Hekireki）</h3>
+
+    <ul>
+      <li><strong>產地與由來：</strong>青森縣的代表性品牌米，也是青森縣產米史上首個獲得日本穀物檢定協會「食味排行榜」最高等級「特A」評價的品種，於 2015 年正式上市。「青天」象徵青森蔚藍開闊的天空，「霹靂」則寓意如晴空驚雷般帶來的美味衝擊。</li>
+      <li><strong>口感與特色：</strong>米粒偏大、煮熟後帶有柔和光澤與適度硬度，保溫後不易塌陷；兼具黏性與清爽俐落的尾韻，甜味優雅耐吃。</li>
+    </ul>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th>米種名稱</th>
+          <th>日文與羅馬拼音</th>
+          <th>代表產地</th>
+          <th>風味與口感重點</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>一見鍾情</strong></td>
+          <td>ひとめぼれ（Hitomebore）</td>
+          <td>宮城縣、岩手縣</td>
+          <td>口感柔軟細緻、溫和平衡，百搭配菜</td>
+        </tr>
+        <tr>
+          <td><strong>青天の霹靂</strong></td>
+          <td>青天の霹靂（Seiten no Hekireki）</td>
+          <td>青森縣</td>
+          <td>米粒偏大、黏性與清爽尾韻兼具，甜味優雅耐吃</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3 style="color: var(--indigo-accent);">三、 柿子（柿・かき）和蘋果（りんご）</h3>
+    日本的柿子和蘋果都是秋季到冬季的代表性水果，第一天入住水戶廣場飯店，晴日就派送1個大蘋果一個大柿子給每位團員。每天都被餵得太脹 沒有空間容納額外食物。不能帶回台灣，最後都吃了。柿子放在背包保護，一路上 被捂成軟柿子，還好沒破。掰開用吸食的方法"喝光"。
+  </section>
+
+  <section id="appendix6" class="preface-box" style="border-left-color: var(--indigo-accent); margin-bottom: 2rem;">
+    <h2 style="color: var(--indigo-accent);">附錄六：旅行團獨特經驗</h2>
+    遊覽車離開時，旅館的員工 或是 餐廳員工 主廚 會出來送客，一直揮手 直到 離開視線。遊覽車的窗戶 是 外面看不到裡面，我們用力的招回去，車外看不到，但是回饋的心是熾熱的！
+  </section>
+
+  
+</main>
+
+<footer>
+  <p>2026 東北紅葉狩・七日紀行 ｜ 整理自個人隨行筆記與晴日旅遊行程手冊</p>
+</footer>
+
+</body>
+</html>
