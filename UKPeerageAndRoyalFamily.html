@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UK Peerage &amp; Royal Family 英國貴族爵位與王室頭銜完整導覽</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #1f2421;
+      --muted: #5c6460;
+      --accent: #1b4332;
+      --accent-soft: #e9f2ee;
+      --gold: #8c6239;
+      --gold-soft: #f7f1e8;
+      --border: #dfe3e0;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-behavior: smooth;
+      scroll-padding-top: 64px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    header {
+      background: linear-gradient(135deg, #163829 0%, #244f3c 100%);
+      color: #fff;
+      padding: 2.4rem 1.25rem 2rem;
+      border-bottom: 4px solid #b08d57;
+    }
+
+    .container {
+      width: 96%;
+      max-width: 1600px;
+      margin: 0 auto;
+      padding: 0 0.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #d9c39e;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: 1.95rem;
+      line-height: 1.3;
+    }
+
+    header p {
+      margin: 0;
+      color: #e4ece7;
+      font-size: 1rem;
+      max-width: 760px;
+    }
+
+    nav.toc {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+      padding: 0.65rem 0;
+    }
+
+    .toc-inner {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.9rem;
+      align-items: center;
+    }
+
+    .toc a {
+      text-decoration: none;
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.25rem 0.55rem;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+    }
+
+    .toc a:hover {
+      background: var(--accent-soft);
+    }
+
+    main {
+      padding: 1.75rem 0 3.5rem;
+    }
+
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.6rem 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+      /* keep your existing styles, and add: */
+      scroll-margin-top: 64px;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 0.9rem;
+      font-size: 1.42rem;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent-soft);
+      padding-bottom: 0.45rem;
+    }
+
+    h3 {
+      margin-top: 1.4rem;
+      margin-bottom: 0.55rem;
+      font-size: 1.12rem;
+      color: #1f3a2e;
+    }
+
+    p {
+      margin: 0.65rem 0;
+    }
+
+    ul, ol {
+      margin: 0.6rem 0 0.9rem 1.25rem;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0 1.25rem;
+      font-size: 0.95rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.65rem 0.8rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    tr:nth-child(even) td {
+      background: #fcfcfb;
+    }
+
+    .callout {
+      background: var(--gold-soft);
+      border-left: 4px solid #b08d57;
+      padding: 0.9rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin: 1rem 0;
+      font-size: 0.96rem;
+    }
+
+    .qa-box {
+      background: #f4f7f5;
+      border: 1px solid #d7e2dc;
+      border-radius: 8px;
+      padding: 0.95rem 1.1rem;
+      margin: 1rem 0;
+    }
+
+    .qa-q {
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      margin-right: 0.35rem;
+    }
+
+    .ipa {
+      font-family: "Lucida Sans Unicode", "Arial Unicode MS", sans-serif;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    footer a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 1.55rem;
+      }
+      section.card {
+        padding: 1.25rem 1.15rem;
+      }
+      table {
+        font-size: 0.88rem;
+      }
+      th, td {
+        padding: 0.5rem 0.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">UK PARLIAMENT &amp; MONARCHY · COMPANION GUIDE</div>
+      <h1>UK Peerage &amp; Royal Family 英國貴族爵位與王室頭銜</h1>
+      <p>整理收錄 Hereditary 與 Peers 世襲爵位繼承規則與生物遺傳差異、《2013年王位繼承法》比較，以及王室頭銜（Prince / Duke）與一般貴族爵位（Earl / Baron）制度對照。</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="章節導覽">
+    <div class="container toc-inner">
+      <a href="#heredity-vs-peerage">世襲爵位</a>
+      <a href="#crown-succession">王位繼承 vs. 貴族繼承</a>
+      <a href="#royal-vs-peerage">王室頭銜 vs. 貴族爵位</a>
+      <a href="#five-ranks">五級貴族與爵位授予</a>
+      <a href="#current-royals">現任皇室成員</a>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!--  世襲爵位繼承 vs 生物遺傳 -->
+    <section id="heredity-vs-peerage" class="card">
+      <h2>英國貴族世襲爵位繼承</h2>
+      <p>貴族爵位雖然稱為「世襲」（hereditary），但它本質上是一套<strong>嚴格的法律與文書繼承規則</strong>，與生物學上的 DNA 遺傳有根本差異。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>繼承規則</th>
+            <th>英國貴族世襲爵位繼承</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>決定機制</strong></td>
+            <td>由創設爵位時的制誥（Letters Patent）或召集令（Writ of Summons）及法律條款決定。</td>
+          </tr>
+          <tr>
+            <td><strong>性別與排序</strong></td>
+            <td>多數採用「男性長子繼承制」（male primogeniture）或「僅限男性後代」，長女常無法繼承。</td>
+          </tr>
+          <tr>
+            <td><strong>婚姻與身分限制</strong></td>
+            <td>通常嚴格要求「婚生」（legitimate）血緣，非婚生子女一般無爵位繼承權。</td>
+          </tr>
+          <tr>
+            <td><strong>無直系後代時</strong></td>
+            <td>若無符合條件的繼承人，爵位可能<strong>斷絕（extinct）</strong>；或因多位姊妹並列而<strong>懸缺（in abeyance）</strong>。</td>
+          </tr>
+          <tr>
+            <td><strong>旁系遞補</strong></td>
+            <td>無子時可依規定傳給弟弟、姪子甚至遠房男性堂表親，屬於「法律順位遞補」。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>三個具體例子</h3>
+      <ul>
+        <li><strong>例子一（只有女兒、沒有兒子）：</strong>某位公爵或伯爵只有兩位女兒、沒有兒子。在生物遺傳上，兩位女兒都帶有並延續父母的基因；但在限定「合法男性後代」的爵位規則下，該貴族過世後<strong>爵位會直接斷絕（extinct）</strong>，女兒無法自動繼承。</li>
+        <li><strong>例子二（無直系子女、傳給旁系）：</strong>一位男爵終身未婚無子，但有弟弟。法律上弟弟可依法遞補成為下一任男爵；若弟弟也無子，則可能再輪到其他符合條款的男性親戚。</li>
+        <li><strong>例子三（古老召集令男爵爵位的「懸缺」）：</strong>少數古老的英格蘭男爵爵位（Barony by Writ）允許女性繼承，但若持有人過世時留下多位女兒而無兒子，法律上每位女兒繼承權平等，爵位會進入 <strong>in abeyance（懸缺／凍結）</strong>狀態，直到只剩單一繼承脈絡或由君主裁定為止。</li>
+      </ul>
+    </section>
+
+    <!-- 王位繼承 vs 一般貴族爵位繼承 -->
+    <section id="crown-succession" class="card">
+      <h2>英國王位繼承規則 vs. 一般貴族世襲爵位繼承</h2>
+      <p>王位繼承與一般貴族爵位繼承是兩套獨立運作的體系：擁有王室血緣或王位繼承順位，不等於自動擁有某個貴族爵位；反之，擁有世襲爵位也不代表自動進入王位繼承順位。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>英國王位繼承（《2013年王位繼承法》後）</th>
+            <th>一般貴族世襲爵位繼承</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>性別排序規則</strong></td>
+            <td><strong>2011 年 10 月 28 日之後</strong>出生者採「絕對長幼序」（absolute primogeniture），不論男女長幼有序。</td>
+            <td>各自依創設文件規定，絕大多數仍為「男性優先」或「僅限男性血脈」，未隨 2013 年法案全面改成男女平權。</td>
+          </tr>
+          <tr>
+            <td><strong>法律依據與修改</strong></td>
+            <td>由國會制定《王位繼承法》規範，且因英國君主兼任其他英聯邦王國元首，修法需與相關王國協調一致。</td>
+            <td>看個別爵位的制誥（Letters Patent）或召集令（Writ）條款，不會用單一法案統一改寫所有爵位排序。</td>
+          </tr>
+          <tr>
+            <td><strong>婚姻與宗教規範</strong></td>
+            <td>與天主教徒結婚不再喪失王位繼承權（但君主本人仍須為新教／英格蘭教會信徒）；僅<strong>前 6 順位</strong>結婚須獲君主同意。</td>
+            <td>主要看「婚生」身分與個別爵位條款，無「前六順位婚姻同意」或天主教通婚除名條款。</td>
+          </tr>
+          <tr>
+            <td><strong>斷絕與懸缺機制</strong></td>
+            <td>依《1701年王位繼承法》新教後裔脈絡順延，不會出現單一家族爵位那樣的「姊妹並列懸缺（abeyance）」。</td>
+            <td>無合格繼承人即<strong>斷絕（extinct）</strong>，或因多位女性繼承人並列而<strong>懸缺（in abeyance）</strong>。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>實際例子對照</h3>
+      <ul>
+        <li><strong>夏綠蒂公主 vs. 路易王子：</strong>威爾斯親王威廉的長女夏綠蒂公主（2015 年生）出生在 2011 年 10 月 28 日之後，適用《2013年王位繼承法》，因此王位繼承順位排在弟弟路易王子（2018 年生）之前；而安妮長公主（1950 年生）因出生於該基準日之前，仍排在弟弟們之後。</li>
+        <li><strong>與天主教徒通婚：</strong>《2013年王位繼承法》實施後，與天主教徒結婚不再導致喪失王位繼承權（例如聖安德魯斯伯爵喬治因此恢復繼承順位）。</li>
+      </ul>
+    </section>
+
+    <!-- 王室頭銜 vs 一般貴族爵位 -->
+    <section id="royal-vs-peerage" class="card">
+      <h2>英國王室頭銜（Prince / Duke）vs. 一般貴族爵位（Earl / Baron）</h2>
+      <p>在英國體制中，<strong>王室頭銜（Royal Titles &amp; Styles）</strong>與<strong>貴族爵位（Peerage）</strong>是兩套不同系統，但王室成員常在結婚或成年時同時獲封貴族爵位，因此兩者經常在同一個人身上交疊。</p>
+
+      <h3>英國貴族爵位（Peerage）五等階序</h3>
+      <p>在英國貴族體系中，正式爵位由高至低分為五個等級（均屬於 Peerage）：</p>
+      <p>
+        <span class="pill">1. Duke 公爵</span>
+        <span class="pill">2. Marquess 侯爵</span>
+        <span class="pill">3. Earl 伯爵</span>
+        <span class="pill">4. Viscount 子爵</span>
+        <span class="pill">5. Baron 男爵</span>
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>王室頭銜（如 Prince / Princess / Prince of Wales）</th>
+            <th>貴族爵位（如 Duke / Earl / Baron）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>性質與身分</strong></td>
+            <td>屬於<strong>王室尊稱與頭銜</strong>，並非一般貴族爵位（Peerage）；單純擁有 Prince 頭銜並不自動成為 Peer。</td>
+            <td>屬於正式的<strong>英國貴族爵位（Peerage）</strong>，分為世襲貴族（Hereditary Peers）與終身貴族（Life Peers，多為男爵）。</td>
+          </tr>
+          <tr>
+            <td><strong>授予來源</strong></td>
+            <td>依君主頒布的王室制誥（Letters Patent，如 1917 年與 2012 年制誥）及與君主的直系血緣而定；威爾斯親王則由君主個別冊封。</td>
+            <td>由君主透過制誥（Letters Patent）授予（王室公爵多於婚禮或成年時冊封；一般貴族多依首相或獨立委員會建議冊封）。</td>
+          </tr>
+          <tr>
+            <td><strong>繼承方式</strong></td>
+            <td><strong>不無限往下世襲：</strong>隨血緣世代拉遠（如君主曾孫輩以下非長子長孫支系），若無新制誥即不再自動擁有 Prince / Princess 頭銜。</td>
+            <td><strong>世襲爵位可世代傳承：</strong>只要仍有符合該爵位條款的繼承人（含旁系），即可一代代往下繼承，直到無合格繼承人而斷絕。</td>
+          </tr>
+          <tr>
+            <td><strong>君主登基時的變化</strong></td>
+            <td>王位繼承人登基成為君主後，原本的王室繼承人頭銜（如威爾斯親王）空出，待新君主再次冊封下一任繼承人。</td>
+            <td>君主登基前持有的貴族爵位（如劍橋公爵）會<strong>與王冠合併（merge with the Crown）</strong>，之後可由君主重新冊封給其他王室成員。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>以威爾斯親王威廉（Prince William）為例看頭銜疊加</h3>
+      <ul>
+        <li><strong>Prince of Wales（威爾斯親王）：</strong>王室最高階繼承人頭銜，由國王查爾斯三世冊封，<strong>不是</strong>父子自動世襲的固定爵位。</li>
+        <li><strong>Duke of Cornwall（康沃爾公爵）：</strong>特殊的世襲公爵爵位與領地，依法自動歸「君主最年長的在世兒子且為王位第一順位繼承人」所有。</li>
+        <li><strong>Duke of Cambridge（劍橋公爵）：</strong>正式的貴族公爵爵位（Peerage），2011 年結婚時由伊莉莎白二世冊封；未來威廉登基為國王時，該爵位將與王冠合併。</li>
+      </ul>
+    </section>
+
+
+    <!-- 5. 五級貴族與爵位授予 -->
+    <section id="five-ranks" class="card">
+      <h2>The Five Ranks of the Peerage：五級貴族爵位與誰可以取得</h2>
+      <p><strong>The Peerage</strong> 是英國正式貴族爵位制度；<strong>Peer</strong> 指持有其中一種貴族爵位的人。傳統貴族爵位由高至低分為五級。這是爵位的等級次序，不代表五種政府職位，也不等於王室頭銜。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>等級</th>
+            <th>爵位英文</th>
+            <th>中文</th>
+            <th>女性形式／稱謂</th>
+            <th>歷史與制度重點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1</strong></td>
+            <td><strong>Duke</strong></td>
+            <td>公爵</td>
+            <td>Duchess</td>
+            <td>五級中最高。歷史上常授予王室成員或與王室關係密切的人，後來亦曾授予非王室人士。</td>
+          </tr>
+          <tr>
+            <td><strong>2</strong></td>
+            <td><strong>Marquess</strong></td>
+            <td>侯爵</td>
+            <td>Marchioness</td>
+            <td>位於公爵之下、伯爵之上。名稱與歷史上的邊境領地（marches）及其管理、防衛有關。</td>
+          </tr>
+          <tr>
+            <td><strong>3</strong></td>
+            <td><strong>Earl</strong></td>
+            <td>伯爵</td>
+            <td>Countess</td>
+            <td>英國非常古老的貴族稱號之一。英國傳統使用 Earl；歐洲其他地區常見的對應稱號是 Count。</td>
+          </tr>
+          <tr>
+            <td><strong>4</strong></td>
+            <td><strong>Viscount</strong></td>
+            <td>子爵</td>
+            <td>Viscountess</td>
+            <td>位於伯爵之下、男爵之上。名稱源自拉丁文，原意與伯爵的副手或代理人有關。</td>
+          </tr>
+          <tr>
+            <td><strong>5</strong></td>
+            <td><strong>Baron</strong></td>
+            <td>男爵</td>
+            <td>Baroness</td>
+            <td>五級中最低的一級。現代英國新授予的終身貴族爵位通常屬於 Baron 或 Baroness。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <strong>女性稱謂要注意：</strong>表中的 Duchess、Marchioness、Countess、Viscountess、Baroness 可以是女性本人持有的爵位，也可能是男性爵位持有人的妻子的禮遇稱謂；是否由女性本人持有爵位，須看該爵位的授予及繼承條款。
+      </div>
+
+      <h3>誰可以取得貴族爵位？</h3>
+      <p>取得爵位的方式，主要要分清楚<strong>世襲貴族（Hereditary Peerage）</strong>與<strong>終身貴族（Life Peerage）</strong>。兩者的取得方式、能否傳給子女，以及現代政治功能都不同。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>比較項目</th>
+            <th>Hereditary Peerage<br>世襲貴族</th>
+            <th>Life Peerage<br>終身貴族</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>如何取得</strong></td>
+            <td>通常由家族上一代傳承；繼承人必須符合該爵位創設文件所訂的條件。歷史上亦可由君主創設新的世襲爵位。</td>
+            <td>由君主正式授予個人。現代一般依首相建議，亦有經獨立提名程序推薦的人選。</td>
+          </tr>
+          <tr>
+            <td><strong>出身限制</strong></td>
+            <td>繼承取決於家族關係及法律規定，而非只看個人能力。新創設世襲爵位在現代已非常少見。</td>
+            <td>不要求出身貴族家庭。來自一般家庭的人，只要獲得提名並經正式程序，也可能獲授終身貴族爵位。</td>
+          </tr>
+          <tr>
+            <td><strong>能否傳給子女</strong></td>
+            <td>可以，但只限符合該爵位繼承條款的人；不一定由長子繼承，也不一定所有子女都有繼承權。</td>
+            <td>不可以。爵位只屬於獲封者本人，去世後不由子女繼承。</td>
+          </tr>
+          <tr>
+            <td><strong>常見爵位等級</strong></td>
+            <td>歷史上可包括五級中的任何一級：Duke、Marquess、Earl、Viscount 或 Baron。</td>
+            <td>現代終身貴族通常獲授 Baron 或 Baroness。</td>
+          </tr>
+          <tr>
+            <td><strong>與上議院的關係</strong></td>
+            <td>自 2026 年 4 月 29 日起，不能再單憑世襲貴族身分取得 House of Lords 議席。</td>
+            <td>終身貴族通常可在完成相關程序後成為上議院議員；爵位本身不會傳給下一代。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>普通出身的人可以成為貴族嗎？</h3>
+      <p><strong>可以，尤其是透過 Life Peerage（終身貴族）途徑。</strong>獲授終身貴族爵位的人可能來自政治、公共服務、學術、科學、商業、文化、慈善或其他專業領域。重點不是必須有貴族血統，而是經過提名、審查及正式授爵程序。</p>
+
+      <div class="qa-box">
+        <div class="qa-q">誰決定授予終身貴族爵位？</div>
+        <p>正式授爵者是君主。現代慣例下，首相會向君主提出人選建議；非政黨政治提名亦可經 House of Lords Appointments Commission（上議院任命委員會）審查及推薦。委員會並非所有提名的最終決定者。</p>
+      </div>
+
+      <h3>五級爵位與現代授爵情況</h3>
+      <ul>
+        <li><strong>Duke（公爵）：</strong>現代新授封極為罕見，常見於王室成員獲授的公爵爵位；歷史上亦有非王室人士獲封。</li>
+        <li><strong>Marquess（侯爵）、Earl（伯爵）、Viscount（子爵）：</strong>均是正式的 Peerage 等級，但現代新授封相當罕見。</li>
+        <li><strong>Baron／Baroness（男爵／女男爵）：</strong>是現代終身貴族最常見的爵位形式，因此常在討論 House of Lords 時出現。</li>
+      </ul>
+
+      <h3>三個概念不要混淆</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>概念</th>
+            <th>中文</th>
+            <th>核心意思</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Royal Family</strong></td>
+            <td>王室</td>
+            <td>王室成員及其王室身份；Prince／Princess 等是王室頭銜，不等同於五級 Peerage 爵位。</td>
+          </tr>
+          <tr>
+            <td><strong>Hereditary Peerage</strong></td>
+            <td>世襲貴族爵位</td>
+            <td>依爵位創設文件及法律規則由合資格後代繼承。</td>
+          </tr>
+          <tr>
+            <td><strong>Life Peerage</strong></td>
+            <td>終身貴族爵位</td>
+            <td>授予個人一生，不可傳給子女；現代通常為 Baron／Baroness。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+     <!-- 現任王室成員與爵位身分 -->
+    <section id="current-royals" class="card">
+      <h2>現任英國王室成員與貴族爵位身分</h2>
+      <p>英國的 <strong>Royal Family（王室）</strong> 與 <strong>Peerage（貴族爵位體系）</strong> 是兩套分開運作的制度，但許多王室成員在結婚或成年時會同時獲封貴族爵位（尤其是公爵爵位 <strong>Dukedom</strong>）。</p>
+
+      <h3>1. 君主與君主配偶｜Monarch &amp; Consort</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>王室成員</th>
+            <th>王室身分／頭銜</th>
+            <th>貴族爵位（Peerage）狀態</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>查爾斯三世國王</strong><br>King Charles III (Monarch)</td>
+            <td>英國與英聯邦王國君主（持有王位 <strong>The Crown</strong>）</td>
+            <td>君主本身不屬於貴族爵位等級（Peerage rank）；登基前持有的康沃爾公爵（Duke of Cornwall）與羅撒西公爵（Duke of Rothesay）已隨登基移轉給威廉，其餘爵位與王冠合併。</td>
+          </tr>
+          <tr>
+            <td><strong>卡蜜拉王后</strong><br>Queen Camilla (Queen Consort)</td>
+            <td>國王的妻子</td>
+            <td>擁有王后配偶尊稱 (Queen Consort) 與身分，而非本身持有的貴族爵位等級。</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="callout">
+        <strong>稱謂區別： Queen 這個字有兩種不同身分</strong><br>
+        <strong>Queen Regnant</strong>：自己就是女王，擁有王位，例如已故英國女王 Elizabeth II。<br>
+        Prince Consort：王夫（女王的丈夫）. 英國女王 Elizabeth II 的丈夫, Prince Philip（菲利普親王）, 在實際身分上是 Prince Consort（王夫），但他從未正式獲封這個頭銜。<br>
+        <br>
+        King ： 男性君主。<br>
+        <strong>Queen Consort</strong> ： 國王的妻子。<br>
+      </div>
+
+      <h3>2. 王位第一繼承人及其直系家人｜The Heir Apparent &amp; His Immediate Family</h3>
+      <table>
+        <colgroup>
+         <col style="width: 20%;">
+         <col style="width: 30%;">
+         <col style="width: 50%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>王室成員</th>
+            <th>王室身分／頭銜</th>
+            <th>貴族爵位（Peerage）狀態</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>威爾斯親王威廉</strong><br>Prince William, Prince of Wales</td>
+            <td>王儲；持有王室頭銜 <strong>Prince of Wales（皇太子）</strong></td>
+            <td>同時持有貴族公爵爵位（世襲貴族）：<strong>Duke of Cornwall（康沃爾公爵）</strong>、<strong>Duke of Cambridge（劍橋公爵）</strong>，以及蘇格蘭的 <strong>Duke of Rothesay（羅撒西公爵）</strong>。</td>
+          </tr>
+          <tr>
+            <td><strong>威爾斯王妃凱薩琳</strong><br>Catherine, Princess of Wales</td>
+            <td>王儲妃；<strong>Princess of Wales（皇太子妃）</strong></td>
+            <td>與丈夫共享相應的公爵夫人稱謂：<strong>Duchess of Cornwall / Cambridge / Rothesay</strong>。</td>
+          </tr>
+          <tr>
+            <td><strong>喬治王子、夏綠蒂公主、路易王子</strong><br>Prince George, Princess Charlotte &amp; Prince Louis of Wales</td>
+            <td>依出生與王室制誥（Letters Patent）擁有<strong>王室王子／公主頭銜（royal prince/princess titles）</strong></td>
+            <td><strong>無個人貴族爵位（Not peerage titles）：</strong>目前僅持有王室頭銜；按慣例通常在成年或結婚時才會由君主冊封公爵等貴族爵位。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>3. 年輕支系與其他近親王室成員｜Younger Branch &amp; Other Close Royals</h3>
+      <table>
+        <colgroup>
+         <col style="width: 20%;">
+         <col style="width: 30%;">
+         <col style="width: 50%;">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>王室成員</th>
+            <th>王室身分／頭銜</th>
+            <th>貴族爵位（Peerage）狀態</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>薩塞克斯公爵哈利王子</strong><br>Prince Harry, Duke of Sussex</td>
+            <td>持有王室頭銜 <strong>Prince（王子）</strong>（夫人梅根為 Duchess of Sussex；兩人已卸下王室核心職務）</td>
+            <td>持有貴族爵位 <strong>Duke of Sussex（薩塞克斯公爵）</strong>（屬世襲貴族爵位）。</td>
+          </tr>
+          <tr>
+            <td><strong>亞契王子、莉莉貝公主</strong><br>Prince Archie &amp; Princess Lilibet</td>
+            <td>作為君主孫輩，依王室制誥擁有<strong>王室王子／公主頭銜</strong></td>
+            <td><strong>無個人貴族爵位：</strong>亞契未來為薩塞克斯公爵爵位的法定繼承人（Heir Apparent to the Dukedom）。</td>
+          </tr>
+          <tr>
+            <td><strong>安妮長公主</strong><br>Princess Anne, The Princess Royal</td>
+            <td>持有王室頭銜 <strong>Princess Royal（長公主）</strong></td>
+            <td><strong>無貴族爵位（Not a peerage rank）：</strong>其子女彼得・菲利浦斯（Peter Phillips）與札拉・廷德爾（Zara Tindall）既無王室頭銜，也無貴族爵位。</td>
+          </tr>
+          <tr>
+            <td><strong>愛丁堡公爵愛德華王子</strong><br>Prince Edward, Duke of Edinburgh</td>
+            <td>持有王室頭銜 <strong>Prince（王子）</strong>（夫人蘇菲為 Duchess of Edinburgh）</td>
+            <td>2023 年獲封 <strong>Duke of Edinburgh（愛丁堡公爵，終身爵位）</strong>，並持有世襲的威塞克斯伯爵（Earl of Wessex）等附屬爵位；其子詹姆士（James）使用禮遇頭銜 <strong>Earl of Wessex</strong>，女露易絲（Louise）使用 <strong>Lady</strong> 稱謂。</td>
+          </tr>
+          <tr>
+            <td><strong>其他旁系／資深王室公爵</strong><br>Extended / Older Royal Dukedoms</td>
+            <td>包括 <strong>格洛斯特公爵理查王子（Prince Richard）</strong>、<strong>肯特公爵愛德華王子（Prince Edward）</strong>、<strong>亞歷山德拉公主（Princess Alexandra）</strong></td>
+            <td>格洛斯特公爵（<strong>Duke of Gloucester</strong>，夫人碧姬 Birgitte）與肯特公爵（<strong>Duke of Kent</strong>）均持有世襲王室公爵爵位；亞歷山德拉公主則僅有王室公主頭銜，無貴族爵位。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="qa-box">
+        <div class="qa-q">快速判斷口訣｜Quick Rule of Thumb on Royals &amp; Peerages</div>
+        <ul>
+          <li><strong>Prince / Princess（王子／公主）：</strong>屬於<strong>王室頭銜與稱謂（Royal title/style）</strong>，依血緣、王室制誥或特別冊封而定，<strong>不是</strong>貴族爵位等級（Peerage rank）。</li>
+          <li><strong>Duke / Duchess（公爵／公爵夫人）</strong>（及附屬伯爵領 Earldoms、男爵領 Baronies）：屬於正式的<strong>貴族爵位等級（Peerage ranks）</strong>。王室公爵在貴族爵位體系中多屬世襲貴族（Hereditary Peers），但 2026 年法案生效後，單憑世襲貴族身分已不再自動擁有上議院席次。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      延伸導覽：<a href="EnglandTravel.html">英格蘭 倫敦 主頁</a>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    const toc = document.querySelector("nav.toc");
+    if (!toc) return;
+
+    function updateOffset() {
+      const offset = toc.offsetHeight + 16;
+      document.documentElement.style.setProperty("--toc-offset", offset + "px");
+      document.querySelectorAll("section.card").forEach(function (sec) {
+        sec.style.scrollMarginTop = offset + "px";
+      });
+    }
+
+    updateOffset();
+    window.addEventListener("resize", updateOffset);
+
+    toc.querySelectorAll('a[href^="#"]').forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        const id = this.getAttribute("href").slice(1);
+        const target = document.getElementById(id);
+        if (!target) return;
+        e.preventDefault();
+        const offset = toc.offsetHeight + 16;
+        const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top: top, behavior: "smooth" });
+        history.replaceState(null, "", "#" + id);
+      });
+    });
+  })();
+</script>
+</body>
+</html>
