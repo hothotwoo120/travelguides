@@ -95,34 +95,65 @@
     border-radius: 6px;
   }
 
-  /* Sticky Navigation */
+  /* Two-Row Sticky Navigation */
   .sticky-nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(250, 247, 242, 0.96);
+    background: rgba(250, 247, 242, 0.97);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--border-soft);
-    padding: 0.55rem 0.75rem;
-    overflow-x: auto;
-    white-space: nowrap;
-    text-align: center;
+    padding: 0.45rem 0.75rem 0.55rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .nav-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.25rem 0.35rem;
+  }
+
+  .nav-row-appendix {
+    padding-top: 0.35rem;
+    border-top: 1px dashed var(--border-soft);
+  }
+
+  .nav-group-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--maple-red);
+    margin-right: 0.25rem;
   }
 
   .sticky-nav a {
     display: inline-block;
     text-decoration: none;
     color: var(--ink-sub);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 600;
-    padding: 0.32rem 0.85rem;
-    margin: 0 0.15rem;
+    padding: 0.28rem 0.8rem;
     border-radius: 999px;
     transition: all 0.2s ease;
   }
 
   .sticky-nav a:hover {
     background: var(--pine-green);
+    color: #fff;
+  }
+
+  .nav-row-appendix a {
+    background: #f3ece0;
+    color: #4b2d1b;
+  }
+
+  .nav-row-appendix a:hover {
+    background: var(--maple-red);
     color: #fff;
   }
 
@@ -141,7 +172,7 @@
     padding: 1.75rem 1.85rem;
     margin-bottom: 1.85rem;
     box-shadow: var(--shadow-card);
-    scroll-margin-top: 4.5rem;
+    scroll-margin-top: 6.2rem;
   }
 
   .panel h2 {
@@ -150,6 +181,19 @@
     margin-bottom: 0.85rem;
     padding-bottom: 0.55rem;
     border-bottom: 2px solid var(--bg-accent);
+  }
+
+  .appendix-badge {
+    display: inline-block;
+    background: var(--maple-red);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0.2rem 0.65rem;
+    border-radius: 6px;
+    vertical-align: middle;
+    margin-right: 0.5rem;
   }
 
   .map-panel-header {
@@ -350,6 +394,14 @@
     letter-spacing: 0.02em;
   }
 
+  .sub-section-title {
+    font-size: 1.15rem;
+    color: var(--indigo-accent);
+    margin: 1.35rem 0 0.5rem;
+    padding-left: 0.65rem;
+    border-left: 4px solid var(--maple-gold);
+  }
+
   .cultural-note {
     background: var(--bg-note);
     border-left: 4px solid var(--pine-green);
@@ -403,6 +455,7 @@
   @media (max-width: 760px) {
     .map-svg { min-width: 720px; }
     .panel { padding: 1.25rem 1rem; }
+    .sticky-nav a { font-size: 0.82rem; padding: 0.24rem 0.65rem; }
   }
 
   @media print {
@@ -418,23 +471,28 @@
 
 <header class="hero">
   <div class="hero-badge">Kuala Lumpur Heritage Day Trip · 吉隆坡歷史文化一日遊</div>
-  <h1>Kuala Lumpur Heritage &amp; Cultural Route · 吉隆坡歷史文化路線</h1>
-  <p class="hero-subtitle">A paced one-day itinerary starting and ending at Pusat Bandar Damansara MRT (白沙羅市中心站), connecting six landmarks via MRT Kajang Line (加影線), GoKL Red Line bus (紅線), and short heritage walks.</p>
+  <h1>Kuala Lumpur Heritage &amp; Cultural Route</h1>
+  <p class="hero-subtitle">A paced one-day itinerary starting and ending at Pusat Bandar Damansara MRT (白沙羅市中心站), connecting six landmarks via MRT Kajang Line, GoKL Red Line bus (紅線), and short heritage walks.</p>
   <div class="hero-meta">
-    <span>🚇 Base: Pusat Bandar Damansara 白沙羅市中心</span>
     <span>🏛️ 6 Landmarks 六大景點</span>
     <span>🕒 08:45 – 17:00 Paced Schedule</span>
-    <span>🍜 Central Market 茨廠街／中央藝術坊午餐</span>
   </div>
 </header>
 
+<!-- TWO-ROW STICKY NAVIGATION -->
 <nav class="sticky-nav" aria-label="Section navigation">
-  <a href="#route-maps">Route Maps (SVG)</a>
-  <a href="#day-schedule">Time-of-Day Schedule</a>
-  <a href="#step-by-step">1–6 Attractions (中英對照)</a>
-  <a href="#lunch-options">Lunch Near Central Market</a>
-  <a href="#rail-summary">Rail Summary</a>
-  <a href="#planning-notes">Planning Notes</a>
+  <div class="nav-row nav-row-main">
+    <a href="#route-maps">Route Maps 路線圖</a>
+    <a href="#day-schedule">Schedule 時段安排</a>
+    <a href="#step-by-step">Attractions 六大景點</a>
+    <a href="#rail-summary">Transport · 捷運巴士</a>
+  </div>
+  <div class="nav-row nav-row-appendix">
+    <span class="nav-group-label">附錄 Appendix：</span>
+    <a href="#appendix-1">附錄一 · Lunch &amp; Kopitiam 午餐與茶室</a>
+    <a href="#appendix-2">附錄二 · Notes 提醒與連結</a>
+    <a href="#appendix-3">附錄三 · MRT, LRT &amp; GoKL Payment 交通付款指南</a>
+  </div>
 </nav>
 
 <main class="container">
@@ -447,10 +505,10 @@
     </div>
 
     <div class="map-legend">
-      <span><i class="lg-line" style="background:#263d30"></i>MRT Kajang Line 加影線</span>
+      <span><i class="lg-line" style="background:#263d30"></i>MRT Kajang Line</span>
       <span><i class="lg-line" style="background:#c2621b"></i>GoKL Red Line 紅線巴士</span>
       <span><i class="lg-line" style="background:#6b4a7d"></i>Walking 步行路線</span>
-      <span><i class="lg-line" style="background:#0f7c8a"></i>LRT Kelana Jaya Line 格拉那再也線</span>
+      <span><i class="lg-line" style="background:#0f7c8a"></i>LRT Kelana Jaya Line</span>
       <span><i class="lg-line lg-dash"></i>Dashed = Transit</span>
       <span><i class="lg-line lg-solid"></i>Solid = Walk</span>
     </div>
@@ -494,7 +552,7 @@
 
           <!-- TRANSIT & WALKING ROUTES -->
           <path d="M110,275 L295,335 L500,455" fill="none" stroke="#263d30" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round" marker-end="url(#arr-mrt)"/>
-          <text x="275" y="302" fill="#263d30" font-size="13.5" font-weight="700" text-anchor="middle">MRT Kajang Line 加影線 (2 stops · ~7 min)</text>
+          <text x="275" y="302" fill="#263d30" font-size="13.5" font-weight="700" text-anchor="middle">MRT Kajang Line (2 stops · ~7 min)</text>
 
           <path d="M518,455 C565,435 595,395 612,358" fill="none" stroke="#c2621b" stroke-width="3.5" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#arr-bus)"/>
 
@@ -561,7 +619,7 @@
           <text x="840" y="604" fill="#574f48" text-anchor="middle" font-size="12.5">Approx. 1 km</text>
         </svg>
       </div>
-      <figcaption><strong>Map A | Full-Day Overview (全程總覽):</strong> Ride MRT Kajang Line (加影線) from Pusat Bandar Damansara (白沙羅市中心) to Muzium Negara (國家博物館站, Stop 1), connect into the heritage district (Stops 2–6), and return from Pasar Seni (茨廠街站).</figcaption>
+      <figcaption><strong>Map A | Full-Day Overview (全程總覽):</strong> Ride MRT Kajang Line from Pusat Bandar Damansara (白沙羅市中心) to Muzium Negara (國家博物館站, Stop 1), connect into the heritage district (Stops 2–6), and return from Pasar Seni (茨廠街站).</figcaption>
     </figure>
 
     <!-- MAP B: HERITAGE CORE ZOOM -->
@@ -612,7 +670,7 @@
 
           <!-- INCOMING FROM STOP 1 -->
           <path d="M210,690 C285,635 365,565 432,482" fill="none" stroke="#c2621b" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round" marker-end="url(#b-bus)"/>
-          <text x="225" y="645" fill="#c2621b" font-size="13.5" font-weight="700">From Stop 1: National Museum (GoKL Red Line 紅線)</text>
+          <text x="225" y="645" fill="#c2621b" font-size="13.5" font-weight="700">From Stop 1: National Museum (GoKL Red Line 紅線 · RM1)</text>
 
           <!-- LEG 2 -> 3 -->
           <path d="M435,462 L335,412 L272,380" fill="none" stroke="#6b4a7d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b-walk)"/>
@@ -657,7 +715,7 @@
           <circle cx="588" cy="198" r="14" fill="#c2621b" stroke="#fff" stroke-width="2.5"/>
           <text class="num" x="588" y="198" font-size="14.5">5</text>
           <text x="570" y="168" fill="#c2621b" font-size="15.5" font-weight="700" text-anchor="end">5. Merdeka Square 獨立廣場</text>
-          <text x="570" y="186" fill="#574f48" font-size="12.5" text-anchor="end">Dataran Merdeka &amp; 苏丹阿都沙末大厦</text>
+          <text x="570" y="186" fill="#574f48" font-size="12.5" text-anchor="end">Dataran Merdeka &amp; 蘇丹阿都沙末大廈</text>
 
           <circle cx="690" cy="385" r="14" fill="#6b4a7d" stroke="#fff" stroke-width="2.5"/>
           <text class="num" x="690" y="385" font-size="14.5">6</text>
@@ -691,7 +749,7 @@
   <!-- SECTION 2: TIME-OF-DAY SCHEDULE -->
   <section id="day-schedule" class="panel">
     <h2>Suggested Time-of-Day Schedule · 建議時段安排</h2>
-    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Paced around museum opening hours, morning non-Muslim visiting hours at the National Mosque (國家回教堂), and a relaxed late lunch near Central Market (中央藝術坊).</p>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Paced around museum opening hours, morning non-Muslim visiting hours at the National Mosque (國家回教堂), and a relaxed midday lunch right inside the museum precinct (with kopitiam options along the route; see <a class="ext-link" href="#appendix-1">附錄一</a>).</p>
 
     <table class="ref-table">
       <thead>
@@ -708,7 +766,7 @@
         <tr>
           <td><span class="time-badge">08:45–09:00</span></td>
           <td><strong>Pusat Bandar Damansara 白沙羅市中心 → Muzium Negara 國家博物館站</strong></td>
-          <td>Board the MRT Kajang Line (加影線, towards Kajang) for 2 stops via Semantan (士曼丹站) to Muzium Negara, then follow the museum exit.</td>
+          <td>Board the MRT Kajang Line (towards Kajang) for 2 stops via Semantan (士曼丹站) to Muzium Negara (tap Touch 'n Go card at gate), then follow the museum exit.</td>
         </tr>
         <tr>
           <td><span class="time-badge">09:00–10:30</span></td>
@@ -718,7 +776,7 @@
         <tr>
           <td><span class="time-badge">10:30–11:00</span></td>
           <td><strong>Connect to National Mosque 接駁至國家回教堂</strong></td>
-          <td>Take the GoKL Red Line (紅線巴士) from the Muzium Negara / KL Sentral area toward Masjid Negara, confirming the stop pole and live direction before boarding.</td>
+          <td>Take the GoKL Red Line (紅線巴士 · RM1.00 cashless tap on board; see <a class="ext-link" href="#appendix-3">附錄三</a>) from the Muzium Negara / KL Sentral area toward Masjid Negara, confirming the stop pole and live direction before boarding.</td>
         </tr>
         <tr>
           <td><span class="time-badge">11:00–12:00</span></td>
@@ -726,35 +784,35 @@
           <td>Visit during the morning non-Muslim visitor window (9:30 AM–12:30 PM on Mon–Thu &amp; Sat–Sun; note Friday morning visitor hours are closed until 3:00 PM) before midday prayer closures.</td>
         </tr>
         <tr class="phase-header">
-          <td colspan="3">Midday 午間 · Islamic Arts Museum &amp; Historic Station Walk</td>
+          <td colspan="3">Midday 午間 · Lunch &amp; Islamic Arts Museum 午餐與伊斯蘭藝術博物館</td>
         </tr>
         <tr>
-          <td><span class="time-badge">12:00–13:45</span></td>
+          <td><span class="time-badge">12:00–13:00</span></td>
+          <td><strong>Midday Lunch 午間用餐 (MOZA Restaurant @ IAMM)</strong></td>
+          <td>Walk ~5 minutes from the National Mosque (國家回教堂) into the Islamic Arts Museum Malaysia (伊斯蘭藝術博物館) for an air-conditioned lunch at <strong>MOZA Restaurant</strong> (or hop 1 stop on GoKL Red Line to <strong>Singgah</strong> at Muzium Negara / kopitiams at KL Sentral; see <a class="ext-link" href="#appendix-1">附錄一</a>).</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">13:00–14:30</span></td>
           <td><strong>3. Islamic Arts Museum 伊斯蘭藝術博物館</strong></td>
-          <td>Walk over (~5–8 minutes) into the adjacent Lake Gardens / Perdana Botanical Gardens (吉隆坡湖濱公園) precinct (open 9:30 AM–6:00 PM daily) and take your time through the galleries and courtyard architecture.</td>
+          <td>Explore the galleries and courtyard architecture inside the Lake Gardens / Perdana Botanical Gardens (吉隆坡湖濱公園) precinct (open 9:30 AM–6:00 PM daily) at an unhurried pace.</td>
+        </tr>
+        <tr class="phase-header">
+          <td colspan="3">Afternoon 午後 · Historic Station, Merdeka Square &amp; Central Market</td>
         </tr>
         <tr>
-          <td><span class="time-badge">13:45–14:15</span></td>
+          <td><span class="time-badge">14:30–15:00</span></td>
           <td><strong>4. KL Railway Station 吉隆坡火車總站</strong></td>
           <td>Walk south-east (~15–20 minutes) down to the historic Moorish-style railway station to admire its grand Asian and European facade.</td>
         </tr>
-        <tr class="phase-header">
-          <td colspan="3">Afternoon 午後 · Merdeka Square, Late Lunch &amp; Return</td>
-        </tr>
         <tr>
-          <td><span class="time-badge">14:15–15:00</span></td>
+          <td><span class="time-badge">15:00–15:45</span></td>
           <td><strong>5. Merdeka Square 獨立廣場 (Dataran Merdeka)</strong></td>
-          <td>Take the GoKL Red Line north (or walk ~15 minutes) to Dataran Merdeka to see the open padang, flagpole, and Sultan Abdul Samad Building (苏丹阿都沙末大厦).</td>
+          <td>Take the GoKL Red Line north (or walk ~15 minutes) to Dataran Merdeka to see the open padang, flagpole, and Sultan Abdul Samad Building (蘇丹阿都沙末大廈).</td>
         </tr>
         <tr>
-          <td><span class="time-badge">15:00–16:15</span></td>
-          <td><strong>6. Central Market 中央藝術坊 &amp; Late Lunch 午餐</strong></td>
-          <td>Walk ~10 minutes south to Central Market (or take the LRT Kelana Jaya Line 1 stop from Masjid Jamek 占美回教堂站 to Pasar Seni 茨廠街站) and enjoy an unhurried meal nearby after the peak lunch rush.</td>
-        </tr>
-        <tr>
-          <td><span class="time-badge">16:15–17:00</span></td>
-          <td><strong>Browse &amp; Ride MRT Home 逛逛與搭捷運返程</strong></td>
-          <td>Stroll through Central Market (open 10:00 AM–10:00 PM), then board the MRT Kajang Line at Pasar Seni (茨廠街站, towards Kwasa Damansara) for 3 stops via Muzium Negara and Semantan back to Pusat Bandar Damansara (白沙羅市中心).</td>
+          <td><span class="time-badge">15:45–17:00</span></td>
+          <td><strong>6. Central Market 中央藝術坊 &amp; Ride MRT Home 下午茶與搭捷運返程</strong></td>
+          <td>Walk ~10 minutes south to Central Market (or take LRT 1 stop from Masjid Jamek 占美回教堂站 to Pasar Seni 茨廠街站), browse crafts or stop by a nearby kopitiam for tea (see <a class="ext-link" href="#appendix-1">附錄一</a>), then board the MRT Kajang Line at Pasar Seni (towards Kwasa Damansara) for 3 stops back to Pusat Bandar Damansara (白沙羅市中心).</td>
         </tr>
       </tbody>
     </table>
@@ -770,7 +828,7 @@
           <div class="stop-badge" style="background:#263d30">1</div>
           <h3>National Museum<span class="zh-name">馬來西亞國家博物館 · Muzium Negara</span></h3>
         </div>
-        <span class="mode-pill mode-rail">MRT Kajang Line 加影線 · 09:00–10:30</span>
+        <span class="mode-pill mode-rail">MRT Kajang Line · 09:00–10:30</span>
         <p>From <strong>Pusat Bandar Damansara (白沙羅市中心)</strong>, take the MRT Kajang Line (towards Kajang) for 2 stops: <strong>Semantan (士曼丹) → Muzium Negara (國家博物館站)</strong>. Follow the signed museum exit directly to the entrance.</p>
         <p><a class="ext-link" href="https://www.muziumnegara.gov.my/en/getting-here" target="_blank" rel="noopener">Official getting-here info ↗</a></p>
       </article>
@@ -781,7 +839,7 @@
           <h3>National Mosque<span class="zh-name">國家回教堂 · Masjid Negara</span></h3>
         </div>
         <span class="mode-pill mode-bus">GoKL Red Line 紅線巴士 · 11:00–12:00</span>
-        <p>From the Muzium Negara / KL Sentral area, board the <strong>GoKL Red Line (紅線)</strong> to the Masjid Negara stop. Confirm the route direction on the stop pole and bus display before boarding.</p>
+        <p>From the Muzium Negara / KL Sentral area, wave down the <strong>GoKL Red Line (紅線)</strong> to the Masjid Negara stop and tap cashlessly on board (RM1.00 for non-citizens). Confirm the route direction on the stop pole and bus display before boarding.</p>
       </article>
 
       <article class="stop-card">
@@ -789,7 +847,7 @@
           <div class="stop-badge" style="background:#6b4a7d">3</div>
           <h3>Islamic Arts Museum Malaysia<span class="zh-name">馬來西亞伊斯蘭藝術博物館 · IAMM</span></h3>
         </div>
-        <span class="mode-pill mode-walk">Short Walk 步行 (~5–8 min) · 12:00–13:45</span>
+        <span class="mode-pill mode-walk">Short Walk (~5–8 min) · Lunch 12:00 + Galleries 13:00–14:30</span>
         <p>Walk directly from the National Mosque (國家回教堂) into the adjacent Lake Gardens / Perdana Botanical Gardens (吉隆坡湖濱公園) precinct. Allow unhurried time for the galleries and architecture.</p>
         <p><a class="ext-link" href="https://www.iamm.org.my/" target="_blank" rel="noopener">Museum website ↗</a></p>
       </article>
@@ -799,7 +857,7 @@
           <div class="stop-badge" style="background:#6b4a7d">4</div>
           <h3>Kuala Lumpur Railway Station<span class="zh-name">吉隆坡火車總站 · KTM Kuala Lumpur</span></h3>
         </div>
-        <span class="mode-pill mode-walk">Walk 步行 (~15–20 min) · 13:45–14:15</span>
+        <span class="mode-pill mode-walk">Walk 步行 (~15–20 min) · 14:30–15:00</span>
         <p>Walk south-east down from the museum precinct to the historic Moorish-style railway station. This is the longest walking segment in the middle cluster—take your time and stay hydrated.</p>
       </article>
 
@@ -808,8 +866,8 @@
           <div class="stop-badge" style="background:#c2621b">5</div>
           <h3>Merdeka Square<span class="zh-name">獨立廣場 · Dataran Merdeka</span></h3>
         </div>
-        <span class="mode-pill mode-bus">GoKL Red Line / Walk · 14:15–15:00</span>
-        <p>From the KTM Kuala Lumpur stop, take the <strong>GoKL Red Line (紅線)</strong> north towards Dataran Merdeka (verify direction on circular segments), or walk ~15 minutes along Jalan Sultan Hishamuddin / Jalan Raja to the square and Sultan Abdul Samad Building (苏丹阿都沙末大厦).</p>
+        <span class="mode-pill mode-bus">GoKL Red Line / Walk · 15:00–15:45</span>
+        <p>From the KTM Kuala Lumpur stop, take the <strong>GoKL Red Line (紅線)</strong> north towards Dataran Merdeka (verify direction on circular segments), or walk ~15 minutes along Jalan Sultan Hishamuddin / Jalan Raja to the square and Sultan Abdul Samad Building (蘇丹阿都沙末大廈).</p>
       </article>
 
       <article class="stop-card">
@@ -817,65 +875,18 @@
           <div class="stop-badge" style="background:#6b4a7d">6</div>
           <h3>Central Market<span class="zh-name">中央藝術坊 · Pasar Seni</span></h3>
         </div>
-        <span class="mode-pill mode-walk">~10-Min Walk + MRT Return · 15:00–17:00</span>
+        <span class="mode-pill mode-walk">~10-Min Walk + MRT Return · 15:45–17:00</span>
         <p>Walk about 10 minutes south from Merdeka Square (獨立廣場) to <strong>Central Market (中央藝術坊)</strong> (or walk to Masjid Jamek 占美回教堂站 LRT and ride the Kelana Jaya Line 1 stop to Pasar Seni 茨廠街站). Afterward, board at <strong>Pasar Seni MRT (茨廠街站)</strong> on the Kajang Line towards Kwasa Damansara for 3 stops back to <strong>Pusat Bandar Damansara (白沙羅市中心)</strong>.</p>
       </article>
 
     </div>
   </section>
 
-  <!-- SECTION 4: LUNCH OPTIONS NEAR CENTRAL MARKET -->
-  <section id="lunch-options" class="panel">
-    <h2>Lunch Options Near Central Market (Pasar Seni · 茨廠街／中央藝術坊周邊午餐)</h2>
-    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Pay close attention to closing times—traditional daytime kopitiams often close around 3:00–3:30 PM, while all-day cafes stay open into the evening if your afternoon walk runs late.</p>
-
-    <table class="ref-table">
-      <thead>
-        <tr>
-          <th style="width:25%">Restaurant / Cafe 餐廳名稱</th>
-          <th style="width:21%">Hours 營業時間</th>
-          <th style="width:26%">Location 地址</th>
-          <th style="width:28%">Style &amp; Best Fit 特色與建議</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Hock Kee Heritage 福气安康 (Medan Pasar)</strong></td>
-          <td>Daily: 8:00 AM – 10:00 PM</td>
-          <td>Ground Floor, 13 &amp; 15, Medan Pasar (steps from Merdeka Square 獨立廣場 &amp; Central Market 中央藝術坊)</td>
-          <td>Classic Malaysian kopitiam and heritage dining; ideal for a relaxed sit-down late lunch if finishing Merdeka Square around 3:00 PM.</td>
-        </tr>
-        <tr>
-          <td><strong>Raw (formerly Raw Kitchen Hall)</strong></td>
-          <td>Daily: 7:00 AM – 10:00 PM</td>
-          <td>Ground Floor, 145, Jalan Tun H S Lee (near Pasar Seni 茨廠街站)</td>
-          <td>Casual all-day dining space with broad menu options; reliable choice if your afternoon walk runs past 3:30 PM.</td>
-        </tr>
-        <tr>
-          <td><strong>Din Sun Kopitiam 鼎盛茶室@茨厂街</strong></td>
-          <td>Daily: 8:00 AM – 10:30 PM</td>
-          <td>54, Jalan Hang Kasturi (right beside Central Market 中央藝術坊)</td>
-          <td>Traditional kopitiam in the Pasar Seni / Petaling Street area with flexible hours for a late afternoon meal before boarding the MRT.</td>
-        </tr>
-        <tr>
-          <td><strong>Tamu Kopitiam</strong></td>
-          <td>Sun–Thu: 8:00 AM – 3:30 PM<br>Fri–Sat: 8:00 AM – 4:30 PM</td>
-          <td>82–84, Lorong Petaling (short walk from Pasar Seni 茨廠街站)</td>
-          <td>Traditional Malaysian kopitiam fare and drinks; best if you reach the Pasar Seni area by early afternoon.</td>
-        </tr>
-        <tr>
-          <td><strong>Malaya Cafe on Rodger Street</strong></td>
-          <td>Daily: 8:00 AM – 3:00 PM</td>
-          <td>Lot G, Pacific Express Hotel Central Market, 23 Jalan Hang Kasturi</td>
-          <td>Cozy local cafe right beside Central Market (中央藝術坊); great option only if you arrive before its 3:00 PM closing time.</td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
-
-  <!-- SECTION 5: RAIL JOURNEY SUMMARY -->
+  <!-- SECTION 4: JOURNEY SUMMARY -->
   <section id="rail-summary" class="panel">
-    <h2>Rail Journey Summary · 捷運與輕軌路線摘要</h2>
+    <h2>Transport · 捷運巴士</h2>
+
+    <h3 class="sub-section-title">1. MRT &amp; LRT Rail Segments · 捷運與輕軌路線</h3>
     <table class="ref-table">
       <thead>
         <tr>
@@ -887,33 +898,173 @@
       <tbody>
         <tr>
           <td><strong>Pusat Bandar Damansara 白沙羅市中心 → Muzium Negara 國家博物館站</strong></td>
-          <td>MRT Kajang Line 加影線 (towards Kajang)</td>
+          <td>MRT Kajang Line (towards Kajang)</td>
           <td>2 stops: Semantan (士曼丹) → Muzium Negara (國家博物館站)</td>
         </tr>
         <tr>
           <td><strong>Masjid Jamek 占美回教堂站 → Pasar Seni 茨廠街站</strong> (Optional)</td>
-          <td>LRT Kelana Jaya Line 格拉那再也線 (towards Putra Heights)</td>
+          <td>LRT Kelana Jaya Line (towards Putra Heights)</td>
           <td>1 stop; no interchange (walking directly from Merdeka Square 獨立廣場 is often quicker)</td>
         </tr>
         <tr>
           <td><strong>Pasar Seni 茨廠街站 → Pusat Bandar Damansara 白沙羅市中心</strong></td>
-          <td>MRT Kajang Line 加影線 (towards Kwasa Damansara)</td>
+          <td>MRT Kajang Line (towards Kwasa Damansara)</td>
           <td>3 stops: Muzium Negara → Semantan → Pusat Bandar Damansara</td>
         </tr>
       </tbody>
     </table>
-    <p style="font-size:0.92rem;color:var(--ink-muted)"><strong>Station note (站點提醒):</strong> Pasar Seni (茨廠街站) and Merdeka (默迪卡站) are adjacent stations on the MRT Kajang Line (加影線), but Merdeka MRT station sits east of Dataran Merdeka (獨立廣場) rather than beside the square itself. Walking or using the GoKL Red Line (紅線) fits this loop much better.</p>
+    <p style="font-size:0.92rem;color:var(--ink-muted)"><strong>Station note (站點提醒):</strong> Pasar Seni (茨廠街站) and Merdeka (默迪卡站) are adjacent stations on the MRT Kajang Line, but Merdeka MRT station sits east of Dataran Merdeka (獨立廣場) rather than beside the square itself. Walking or using the GoKL Red Line (紅線) fits this loop much better.</p>
+
+    <h3 class="sub-section-title">2. GoKL Red Line (GOKL-03) Schedule &amp; Circular Route · GoKL 紅線巴士時刻與環狀路線</h3>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.65rem;">The <strong>GoKL Red Line (GOKL-03)</strong> runs as a continuous circular route between <strong>Hab Titiwangsa (蒂蒂旺沙總站)</strong> and <strong>KL Sentral</strong> via the heritage and civic corridor, taking approximately <strong>31 minutes</strong> for a full loop.</p>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:28%">Operating Days 營運日</th>
+          <th style="width:26%">Operating Hours 營運時間</th>
+          <th style="width:24%">Frequency 班距</th>
+          <th style="width:22%">Tourist Fare 車資</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Weekdays (Mon–Fri) 平日</strong></td>
+          <td>06:00 – 23:00</td>
+          <td>Every ~10–15 minutes</td>
+          <td rowspan="2"><strong>RM1.00 / ride</strong><br>(Cashless tap/scan on board; see <a class="ext-link" href="#appendix-3">附錄三</a>)</td>
+        </tr>
+        <tr>
+          <td><strong>Weekends &amp; Public Holidays 週末及國定假日</strong></td>
+          <td>07:00 – 23:00</td>
+          <td>Every ~15 minutes</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cultural-note">
+      <h4>GoKL Red Line (GOKL-03) Circular Stop Sequence · 環狀路線 22 站順序</h4>
+      <p style="font-size:0.93rem;color:var(--ink-sub);margin-bottom:0.55rem;">Listed in loop order starting and ending at <strong>Hab Titiwangsa (Kl1818)</strong> (heritage stops highlighted in bold):</p>
+      <ol style="padding-left:1.35rem;font-size:0.94rem;color:var(--ink-sub);columns:2;column-gap:2rem;">
+        <li>Hab Titiwangsa (Kl1818) — <em>Start / End</em></li>
+        <li>Damai Service Hospital (Kl50)</li>
+        <li>Monorail Chow Kit (Kl68)</li>
+        <li>Pasar Chow Kit (Kl69)</li>
+        <li>Sri Amar (Kl70)</li>
+        <li>Pertama Complex (Kl36)</li>
+        <li>Globe KL (Kl37)</li>
+        <li>Coliseum (Kl38)</li>
+        <li><strong>KTM Kuala Lumpur (Kl1093)</strong> — <em>KL Railway Station 吉隆坡火車總站</em></li>
+        <li>KL Sentral (Utara) (Kl1077)</li>
+        <li>1 Sentral</li>
+        <li><strong>Muzium Negara (Timur) (Kl1120)</strong> — <em>National Museum 國家博物館</em></li>
+        <li><strong>Masjid Negara (Kl1065)</strong> — <em>National Mosque 國家回教堂</em></li>
+        <li><strong>Dataran Merdeka</strong> — <em>Merdeka Square 獨立廣場</em></li>
+        <li>Menara DBKL 2 (Kl39)</li>
+        <li>Medan Mara (Kl40)</li>
+        <li>Wisma Sime Darby (Kl41)</li>
+        <li>Tiong Nam (Kl42)</li>
+        <li>Chow Kit (Utara) (Kl52)</li>
+        <li>Grand Seasons Hotel (Kl53)</li>
+        <li>Hospital Kuala Lumpur (Opp) (Kl54)</li>
+        <li>Hab Titiwangsa (Kl1818) — <em>Return to terminus</em></li>
+      </ol>
+      <p style="font-size:0.91rem;color:var(--ink-muted);margin-top:0.65rem;"><strong>Boarding tip (搭乘提醒):</strong> Because GOKL-03 operates as a continuous loop, double-check the stop pole and digital bus display before boarding so you ride the shorter side of the loop toward <strong>Masjid Negara</strong> or <strong>Dataran Merdeka</strong>. Official route &amp; live schedule references: <a class="ext-link" href="https://moovitapp.com/index/en/public_transit-line-gokl_03_red-Kuala_Lumpur-1082-856288-148969425-0" target="_blank" rel="noopener">Moovit Route Map ↗</a> · <a class="ext-link" href="https://moovitapp.com/index/en/public_transit-time-gokl_03_red-Kuala_Lumpur-1082-856288-148969425-7939062-0" target="_blank" rel="noopener">Moovit Schedule ↗</a> · <a class="ext-link" href="https://www.kulqr.my/gokl-routes/gokl-03" target="_blank" rel="noopener">KULQR Stops Overview ↗</a>.</p>
+    </div>
   </section>
 
-  <!-- SECTION 6: PRACTICAL NOTES & REFERENCES -->
-  <section id="planning-notes" class="panel">
-    <h2>Useful Planning Notes &amp; Official References · 實用提醒與官方連結</h2>
+  <!-- APPENDIX 1 (附錄一): LUNCH & KOPITIAM OPTIONS -->
+  <section id="appendix-1" class="panel">
+    <h2><span class="appendix-badge">附錄一 · Appendix 1</span>Lunch &amp; Kopitiam Options · 午餐與南洋茶室推薦</h2>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Because the National Mosque (國家回教堂) and Islamic Arts Museum sit inside the quiet Lake Gardens heritage park belt, there are no traditional street-side kopitiams right at the mosque gate. Choose <strong>Part 1</strong> for air-conditioned dining steps from the mosque/museums at midday, or <strong>Part 2</strong> for classic Malaysian kopitiams just 1 bus stop away at KL Sentral or at the end of your walk near Central Market (中央藝術坊).</p>
+
+    <h3 class="sub-section-title">1. Right Beside National Mosque &amp; Museums · 國家回教堂／博物館園區內（步行 3–12 分鐘）</h3>
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:26%">Restaurant / Cafe 餐廳名稱</th>
+          <th style="width:20%">Hours 營業時間</th>
+          <th style="width:26%">Location &amp; Distance 位置與距離</th>
+          <th style="width:28%">Cuisine &amp; Best Fit 餐點特色與建議</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>MOZA Restaurant</strong></td>
+          <td>Daily: 10:00 AM – 5:00 PM</td>
+          <td>Ground Floor, Islamic Arts Museum Malaysia (伊斯蘭藝術博物館一樓 · ~5 min walk from National Mosque)</td>
+          <td>Middle Eastern &amp; Mediterranean dishes (kebabs, hummus, wraps, rice platters) in a calm, air-conditioned setting—the easiest midday lunch stop right after the mosque.</td>
+        </tr>
+        <tr>
+          <td><strong>Singgah @ Muzium Negara</strong></td>
+          <td>Daily: 7:30 AM – 5:00 PM</td>
+          <td>National Museum compound (馬來西亞國家博物館園區內 · 1 GoKL Red Line stop or ~10–12 min walk)</td>
+          <td>Local Malaysian casual meals, noodles, rice sets, and local coffee/tea in a breezy museum-garden setting.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3 class="sub-section-title">2. Traditional &amp; Modern Kopitiams Along the Route · 沿線南洋茶室（KL Sentral 與中央藝術坊周邊）</h3>
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:26%">Kopitiam / Cafe 茶室名稱</th>
+          <th style="width:20%">Hours 營業時間</th>
+          <th style="width:26%">Location &amp; Access 位置與交通</th>
+          <th style="width:28%">Style &amp; Best Fit 特色與建議</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Oriental Kopi 華陽茶室 @ NU Sentral</strong></td>
+          <td>Daily: 9:00 AM – 10:00 PM</td>
+          <td>Level Concourse, NU Sentral / KL Sentral (1–2 stops on GoKL Red Line from National Mosque)</td>
+          <td>Famous Malaysian kopitiam for nasi lemak, polo buns, egg tarts, curry mee, and Nanyang kopi; easy indoor stop if you want a kopitiam lunch at 12:00 PM.</td>
+        </tr>
+        <tr>
+          <td><strong>Kedai Kopi Malaya @ KL Sentral</strong></td>
+          <td>Daily: 7:30 AM – 9:00 PM</td>
+          <td>Lower Ground (LG), KL Sentral Station (1–2 stops on GoKL Red Line from National Mosque)</td>
+          <td>Convenient local kopitiam inside KL Sentral serving kaya butter toast, soft-boiled eggs, nasi lemak, and local mains.</td>
+        </tr>
+        <tr>
+          <td><strong>Hock Kee Kopitiam 福气安康 (Medan Pasar)</strong></td>
+          <td>Daily: 8:00 AM – 10:00 PM</td>
+          <td>13 &amp; 15, Medan Pasar (steps from Merdeka Square 獨立廣場 &amp; Central Market 中央藝術坊)</td>
+          <td>Heritage Nanyang kopitiam right along your afternoon walking route; great for afternoon tea or an early dinner before boarding Pasar Seni MRT.</td>
+        </tr>
+        <tr>
+          <td><strong>Din Sun Kopitiam 鼎盛茶室@茨厂街</strong></td>
+          <td>Daily: 8:00 AM – 10:30 PM</td>
+          <td>54, Jalan Hang Kasturi (right beside Central Market 中央藝術坊)</td>
+          <td>Traditional kopitiam next to Central Market with all-day hours for local noodles, toast, and coffee.</td>
+        </tr>
+        <tr>
+          <td><strong>Butter Kaya Kopitiam</strong></td>
+          <td>Daily: 9:00 AM – 8:30 PM</td>
+          <td>Jalan Petaling, City Centre (~5 min walk from Central Market 中央藝術坊)</td>
+          <td>Cozy Chinatown kopitiam specializing in thick kaya butter toast, nasi lemak, and Nanyang coffee.</td>
+        </tr>
+        <tr>
+          <td><strong>Ho Kow Hainan Kopitiam 何九海南茶店</strong></td>
+          <td>Tue–Fri: 7:30 AM – 2:30 PM<br>Sat–Sun: 7:30 AM – 4:00 PM<br>(Closed Mon)</td>
+          <td>1, Jalan Balai Polis (~6 min walk from Central Market 中央藝術坊)</td>
+          <td>Iconic historic Hainanese kopitiam in Chinatown; closes early (2:30 PM weekdays / 4:00 PM weekends), so visit earlier if it is a must-try.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- APPENDIX 2 (附錄二): USEFUL PLANNING NOTES & OFFICIAL REFERENCES -->
+  <section id="appendix-2" class="panel">
+    <h2><span class="appendix-badge">附錄二 · Appendix 2</span>Useful Planning Notes &amp; Official References · 實用提醒與官方連結</h2>
 
     <div class="cultural-note">
       <h4>Day-Trip Checklist · 一日遊重點提醒</h4>
       <ul>
         <li><strong>Pace the museums:</strong> Both the National Museum (馬來西亞國家博物館) and Islamic Arts Museum Malaysia (馬來西亞伊斯蘭藝術博物館) reward unhurried visits; plan a full day rather than rushing through.</li>
         <li><strong>Mosque &amp; bus checks:</strong> Confirm National Mosque (國家回教堂) non-Muslim visitor hours (9:30 AM–12:30 PM &amp; 3:00 PM–6:00 PM most days; Friday morning is closed to visitors) and check GoKL Red Line (紅線) stop poles/routes on the day of travel.</li>
+        <li><strong>Transit cards &amp; wallets:</strong> Carry a physical <strong>Touch 'n Go card</strong> for MRT/LRT tap-in/tap-out gates, and use Touch 'n Go, Apple Pay / contactless bank card, or DuitNow / TNG eWallet QR for the RM1.00 GoKL Red Line fare (see <a class="ext-link" href="#appendix-3">附錄三</a>).</li>
         <li><strong>Weather &amp; comfort:</strong> Wear supportive walking shoes, carry water, and pack a compact umbrella for afternoon tropical showers or sun.</li>
         <li><strong>Step-free access:</strong> If avoiding stairs, verify station lift locations at Muzium Negara (國家博物館站) and Pasar Seni (茨廠街站) as well as bus boarding curbs in advance.</li>
       </ul>
@@ -931,6 +1082,84 @@
         <li><a class="ext-link" href="https://www.klia2.info/buses/bus-operators/kl-hop-on-hop-off-bus/" target="_blank" rel="noopener">KL Hop-On Hop-Off Bus ↗</a></li>
         <li><a class="ext-link" href="https://www.muziumnegara.gov.my/en/getting-here" target="_blank" rel="noopener">National Museum – getting here and opening hours ↗</a></li>
         <li><a class="ext-link" href="https://www.iamm.org.my/" target="_blank" rel="noopener">Islamic Arts Museum Malaysia ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- APPENDIX 3 (附錄三): MRT, LRT & GOKL BUS PAYMENT GUIDE -->
+  <section id="appendix-3" class="panel">
+    <h2><span class="appendix-badge">附錄三 · Appendix 3</span>MRT, LRT &amp; GoKL City Bus Payment Guide · 捷運、輕軌與 GoKL 巴士付款指南</h2>
+    <p style="font-size:0.96rem;color:var(--ink-sub);margin-bottom:0.85rem;">Kuala Lumpur's rail lines (<strong>MRT &amp; LRT</strong>) and <strong>GoKL City Buses</strong> use different fare readers—know which payment methods work directly at the gate or bus reader versus at station ticket machines.</p>
+
+    <!-- PART A: MRT & LRT PAYMENT -->
+    <h3 class="sub-section-title">1. MRT &amp; LRT Payment (RapidKL 捷運與輕軌付款方式)</h3>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.65rem;">RapidKL MRT and LRT fare gates run on a closed-loop stored-value system. You tap in at your origin station and tap out at your destination station (fares are distance-based, typically ~RM1.20–RM3.00 per trip on this route).</p>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:27%">Payment Method 付款方式</th>
+          <th style="width:23%">Works at MRT / LRT Gate?</th>
+          <th style="width:50%">How It Works &amp; Where to Buy 購票與使用說明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Touch 'n Go (Physical Card)<br>實體一觸即通卡</strong></td>
+          <td><strong>Yes (Direct Tap-In / Out)</strong><br>最推薦、直接感應進站</td>
+          <td>Tap directly on the fare gate reader upon entry and exit. Physical cards cost <strong>RM10</strong> (excluding stored value) at RapidKL MRT/LRT customer service counters, convenience stores (7-Eleven, KK Mart, FamilyMart), or Watsons; reload at counters, station kiosks, or via the Touch 'n Go eWallet app (for NFC Enhanced cards).</td>
+        </tr>
+        <tr>
+          <td><strong>Rapid Kembara Day Pass<br>外籍旅客一日／三日無限次通行證</strong></td>
+          <td><strong>Yes (Loaded on TNG Card)</strong><br>適合單日多次搭乘者</td>
+          <td>Open to non-Malaysians for unlimited RapidKL MRT, LRT, Monorail, BRT, and RapidKL bus rides: <strong>RM25 (1-day)</strong> or <strong>RM55 (3-day)</strong> loaded onto a Touch 'n Go card at station counters (RM45 / RM75 bundled with a new NFC card).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- PART B: GOKL CITY BUS PAYMENT -->
+    <h3 class="sub-section-title">2. GoKL City Bus Fares &amp; Payment (GoKL 市區巴士購票與付款方式)</h3>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.65rem;">You do <strong>not</strong> buy a ticket for GoKL City Bus in advance—just walk up to a stop, wave the bus down, and tap cashlessly on the onboard reader as you board (drivers do <strong>not</strong> accept cash).</p>
+
+    <div class="callout" style="margin-top:0;margin-bottom:0.9rem;">
+      <strong>GoKL Fares at a Glance (車資重點):</strong> Non-citizens / tourists pay <strong>RM1.00 per ride</strong> on the four city-centre routes (<strong>Routes 01–04</strong>, including the Red Line 紅線, Green, Blue, and Purple lines), while feeder routes remain free.
+    </div>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:27%">Payment Method 付款方式</th>
+          <th style="width:23%">Works on GoKL Bus?</th>
+          <th style="width:50%">Practical Notes &amp; Rail Compatibility 實用提醒</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Touch 'n Go (Physical Card)<br>實體一觸即通卡</strong></td>
+          <td><strong>Yes (RM1.00)</strong><br>最推薦、通用捷運與巴士</td>
+          <td>Works reliably on GoKL onboard readers and is <strong>also required</strong> for direct gate tap-in on the <strong>MRT, LRT, Monorail, and RapidKL buses</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>Apple Pay / Samsung Pay &amp; Contactless Bank Cards<br>手機感應／感應式信用卡</strong></td>
+          <td><strong>Yes (RM1.00)</strong><br>支援感應付款</td>
+          <td>Accepted on GoKL onboard terminals via contactless Visa/Mastercard credit &amp; debit cards and NFC mobile wallets. Keep a physical Touch 'n Go card or backup card handy in case a reader has trouble with a foreign card or mobile wallet.</td>
+        </tr>
+        <tr>
+          <td><strong>QR Code Payment<br>二維碼掃碼付款</strong></td>
+          <td><strong>Yes (RM1.00)</strong><br>支援掃碼</td>
+          <td>Supported via <strong>DuitNow QR</strong> and <strong>Touch 'n Go eWallet</strong> on GoKL onboard readers when boarding.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cultural-note" style="margin-top:1rem;">
+      <h4>Transit Payment References · 相關參考資料</h4>
+      <ul>
+        <li><a class="ext-link" href="https://sonicboom.my/cashless-payment-solutions-for-transit-buses/" target="_blank" rel="noopener">SonicBoom – Cashless payment solutions for GoKL transit buses ↗</a></li>
+        <li><a class="ext-link" href="https://sidestreetguides.com/guides/kuala-lumpur-gokl-bus-foreign-visitors" target="_blank" rel="noopener">SideStreet Guides – Kuala Lumpur GoKL Bus guide for foreign visitors ↗</a></li>
+        <li><a class="ext-link" href="https://soulasia.com.my/news/gokl-city-bus-from-klcc-routes-the" target="_blank" rel="noopener">SoulAsia – GoKL City Bus routes &amp; payment overview ↗</a></li>
+        <li><a class="ext-link" href="https://soulasia.com.my/news/touch-n-go-for-tourists-where-to" target="_blank" rel="noopener">SoulAsia – Touch 'n Go card for tourists (where to buy &amp; reload) ↗</a></li>
+        <li><a class="ext-link" href="https://www.lepaklah.com/paying-for-lrt-mrt-and-buses-in-kl-in-2026-what-works-at-the-gate-and-what-doesnt" target="_blank" rel="noopener">LepakLah – Paying for LRT, MRT and Buses in KL (Gate vs. Ticket Machine Guide) ↗</a></li>
       </ul>
     </div>
   </section>
