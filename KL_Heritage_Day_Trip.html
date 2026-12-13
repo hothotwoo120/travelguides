@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuala Lumpur Heritage Day Trip – MRT, LRT &amp; GoKL Bus</title>
+<style>
+  :root {
+    --bg-page: #fdfdfc;
+    --bg-card: #ffffff;
+    --bg-accent: #faf6f0;
+    --bg-note: #f7f4ee;
+    --ink-main: #14110f;
+    --ink-sub: #332d28;
+    --ink-muted: #574f48;
+    --maple-red: #8c2f20;
+    --maple-gold: #9a6516;
+    --pine-green: #263d30;
+    --indigo-accent: #1d2d3d;
+    --bus-orange: #c2621b;
+    --walk-purple: #6b4a7d;
+    --lrt-teal: #0f7c8a;
+    --border-soft: #d6cbb9;
+    --shadow-card: 0 8px 24px rgba(20, 17, 15, 0.08);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 17px;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--ink-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero Header */
+  .hero {
+    background: linear-gradient(145deg, #1b3634 0%, #263d30 55%, #3e2723 100%);
+    color: #fbf8f3;
+    padding: 3.2rem 1rem 2.8rem;
+    text-align: center;
+    border-bottom: 4px solid var(--maple-gold);
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-size: 0.82rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 0.35rem 1.05rem;
+    border: 1px solid rgba(251, 248, 243, 0.35);
+    border-radius: 999px;
+    margin-bottom: 1rem;
+    color: #ebd9be;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.25;
+    margin-bottom: 0.7rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+    color: #e6dccb;
+    max-width: 820px;
+    margin: 0 auto 1.4rem;
+    line-height: 1.65;
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem 1rem;
+    font-size: 0.92rem;
+    color: #f4eee7;
+  }
+
+  .hero-meta span {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.35rem 0.9rem;
+    border-radius: 6px;
+  }
+
+  /* Sticky Navigation */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 247, 242, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-soft);
+    padding: 0.55rem 0.75rem;
+    overflow-x: auto;
+    white-space: nowrap;
+    text-align: center;
+  }
+
+  .sticky-nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--ink-sub);
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 0.32rem 0.85rem;
+    margin: 0 0.15rem;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+  }
+
+  .sticky-nav a:hover {
+    background: var(--pine-green);
+    color: #fff;
+  }
+
+  /* Main Container */
+  .container {
+    max-width: 1180px;
+    width: 95%;
+    margin: 0 auto;
+    padding: 1.8rem 0.5rem 4rem;
+  }
+
+  .panel {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 14px;
+    padding: 1.75rem 1.85rem;
+    margin-bottom: 1.85rem;
+    box-shadow: var(--shadow-card);
+    scroll-margin-top: 4.5rem;
+  }
+
+  .panel h2 {
+    font-size: 1.45rem;
+    color: var(--pine-green);
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.55rem;
+    border-bottom: 2px solid var(--bg-accent);
+  }
+
+  .map-panel-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.4rem 1rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .map-panel-meta {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+  }
+
+  /* Map Legend & SVG Styling */
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 1.15rem;
+    margin: 0.25rem 0 0.95rem;
+    font-size: 0.9rem;
+    color: var(--ink-sub);
+  }
+
+  .map-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+
+  .lg-line {
+    display: inline-block;
+    width: 26px;
+    height: 4px;
+    border-radius: 2px;
+  }
+
+  .lg-dash {
+    height: 0;
+    background: none;
+    border-top: 3px dashed var(--ink-muted);
+    border-radius: 0;
+  }
+
+  .lg-solid {
+    background: var(--ink-muted);
+  }
+
+  .map-figure {
+    margin: 0.9rem 0 1.4rem;
+  }
+
+  .map-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    background: #fdfbf7;
+  }
+
+  .map-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .map-svg text {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    paint-order: stroke;
+    stroke: #fdfbf7;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+  }
+
+  .map-svg text.num {
+    fill: #ffffff;
+    stroke: none;
+    text-anchor: middle;
+    dominant-baseline: central;
+    font-weight: 700;
+  }
+
+  .map-figure figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.92rem;
+    color: var(--ink-sub);
+    line-height: 1.6;
+  }
+
+  /* Stop Cards Grid */
+  .stops-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1rem;
+    margin-top: 0.75rem;
+  }
+
+  .stop-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+  }
+
+  .stop-head {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .stop-badge {
+    flex: 0 0 28px;
+    height: 28px;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: grid;
+    place-items: center;
+  }
+
+  .stop-card h3 {
+    font-size: 1.12rem;
+    color: var(--ink-main);
+  }
+
+  .mode-pill {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.18rem 0.6rem;
+    border-radius: 999px;
+    margin-bottom: 0.45rem;
+  }
+
+  .mode-rail { background: #e6f3ed; color: #176d4e; }
+  .mode-bus  { background: #fff0e4; color: #a44914; }
+  .mode-walk { background: #f0ecf9; color: #624796; }
+
+  .stop-card p {
+    font-size: 0.96rem;
+    color: var(--ink-sub);
+    line-height: 1.68;
+  }
+
+  .stop-card p + p {
+    margin-top: 0.45rem;
+  }
+
+  /* Tables & Notes */
+  .ref-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.75rem 0 1rem;
+    font-size: 0.95rem;
+  }
+
+  .ref-table th,
+  .ref-table td {
+    border: 1px solid var(--border-soft);
+    padding: 0.68rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .ref-table th {
+    background: var(--bg-accent);
+    color: var(--ink-main);
+    font-weight: 700;
+  }
+
+  .time-badge {
+    display: inline-block;
+    font-weight: 700;
+    color: var(--pine-green);
+    white-space: nowrap;
+  }
+
+  .phase-header td {
+    background: #f4efe6;
+    font-weight: 700;
+    color: var(--maple-red);
+    letter-spacing: 0.02em;
+  }
+
+  .cultural-note {
+    background: var(--bg-note);
+    border-left: 4px solid var(--pine-green);
+    border-radius: 0 10px 10px 0;
+    padding: 1.15rem 1.3rem;
+    margin: 1rem 0;
+  }
+
+  .cultural-note h4 {
+    color: var(--pine-green);
+    font-size: 1.06rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .cultural-note ul {
+    padding-left: 1.25rem;
+  }
+
+  .cultural-note li {
+    font-size: 0.96rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .callout {
+    border-left: 4px solid var(--maple-gold);
+    background: var(--bg-accent);
+    padding: 1rem 1.2rem;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.96rem;
+    margin-top: 1rem;
+  }
+
+  .ext-link {
+    color: var(--maple-red);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--maple-red);
+    font-weight: 500;
+  }
+
+  .ext-link:hover {
+    border-bottom-style: solid;
+  }
+
+  footer {
+    text-align: center;
+    color: var(--ink-muted);
+    font-size: 0.88rem;
+    padding: 1rem 0.5rem 2rem;
+  }
+
+  @media (max-width: 760px) {
+    .map-svg { min-width: 720px; }
+    .panel { padding: 1.25rem 1rem; }
+  }
+
+  @media print {
+    .sticky-nav { display: none; }
+    body { background: #fff; }
+    .panel { box-shadow: none; }
+    .map-scroll { overflow: visible; border: none; }
+    .map-svg { min-width: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-badge">Kuala Lumpur Heritage Day Trip · Public Transit &amp; Walking Guide</div>
+  <h1>Kuala Lumpur Heritage &amp; Cultural Route</h1>
+  <p class="hero-subtitle">A paced one-day itinerary starting and ending at Pusat Bandar Damansara MRT, connecting six landmarks via MRT Kajang Line, GoKL Red Line bus, and short heritage walks.</p>
+  <div class="hero-meta">
+    <span>🚇 Base: Pusat Bandar Damansara MRT</span>
+    <span>🏛️ 6 Landmarks</span>
+    <span>🕒 08:45 – 17:00 Paced Schedule</span>
+    <span>🍜 Central Market Lunch Guide</span>
+  </div>
+</header>
+
+<nav class="sticky-nav" aria-label="Section navigation">
+  <a href="#route-maps">Route Maps (SVG)</a>
+  <a href="#day-schedule">Time-of-Day Schedule</a>
+  <a href="#step-by-step">1–6 Connection Guide</a>
+  <a href="#lunch-options">Lunch Near Central Market</a>
+  <a href="#rail-summary">Rail Summary</a>
+  <a href="#planning-notes">Planning Notes</a>
+</nav>
+
+<main class="container">
+
+  <!-- SECTION 1: SVG ROUTE MAPS -->
+  <section id="route-maps" class="panel">
+    <div class="map-panel-header">
+      <h2>One-Day Route &amp; Connection Maps</h2>
+      <span class="map-panel-meta">Schematic diagram · North is up · Dashed = Rail / Bus · Solid = Walk</span>
+    </div>
+
+    <div class="map-legend">
+      <span><i class="lg-line" style="background:#263d30"></i>MRT Kajang Line (Outbound &amp; Return)</span>
+      <span><i class="lg-line" style="background:#c2621b"></i>GoKL Red Line Bus (Schematic Link)</span>
+      <span><i class="lg-line" style="background:#6b4a7d"></i>Walking Connection</span>
+      <span><i class="lg-line" style="background:#0f7c8a"></i>LRT Kelana Jaya Line (Optional)</span>
+      <span><i class="lg-line lg-dash"></i>Dashed = Transit</span>
+      <span><i class="lg-line lg-solid"></i>Solid = Walk</span>
+    </div>
+
+    <!-- MAP A: FULL DAY OVERVIEW -->
+    <figure class="map-figure">
+      <div class="map-scroll">
+        <svg class="map-svg" viewBox="0 0 1000 660" role="img" aria-label="Kuala Lumpur Heritage Day Trip Overview Map" xmlns="http://www.w3.org/2000/svg">
+          <title>Map A | Full-Day Transit &amp; Heritage Corridor Overview</title>
+          <defs>
+            <marker id="arr-mrt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#263d30"/>
+            </marker>
+            <marker id="arr-bus" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#c2621b"/>
+            </marker>
+            <marker id="arr-walk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#6b4a7d"/>
+            </marker>
+            <marker id="arr-lrt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#0f7c8a"/>
+            </marker>
+          </defs>
+
+          <!-- Background -->
+          <rect width="1000" height="660" fill="#fdfbf7" rx="10"/>
+
+          <!-- Perdana Botanical Gardens / Lake Gardens Green Zone -->
+          <path d="M430,240 C490,225 565,245 585,310 C605,375 560,445 495,445 C435,445 395,385 405,315 C410,275 415,250 430,240 Z" fill="#e7f0df"/>
+          <text x="485" y="348" fill="#5e7c4c" font-size="13" font-style="italic" text-anchor="middle">Perdana Botanical Gardens</text>
+          <text x="485" y="365" fill="#5e7c4c" font-size="12" font-style="italic" text-anchor="middle">(Lake Gardens)</text>
+
+          <!-- Klang River & Gombak River -->
+          <path d="M775,20 C768,90 755,155 745,205 C735,255 725,315 708,385 C690,455 660,555 635,640" fill="none" stroke="#c3d6dd" stroke-width="16" stroke-linecap="round"/>
+          <path d="M845,20 C820,85 785,150 745,205" fill="none" stroke="#c3d6dd" stroke-width="11" stroke-linecap="round"/>
+          <text x="678" y="495" fill="#5d8a97" font-size="13" font-style="italic" text-anchor="middle" transform="rotate(-72, 678, 495)">Klang River (巴生河)</text>
+
+          <!-- Heritage Core Zoom Box -->
+          <rect x="530" y="155" width="275" height="275" rx="14" fill="#c2621b" fill-opacity="0.06" stroke="#c2621b" stroke-width="1.6" stroke-dasharray="6 4"/>
+          <text x="815" y="175" fill="#c2621b" font-size="13.5" font-weight="700">Heritage Core · Zoomed in Map B</text>
+
+          <!-- TRANSIT & WALKING ROUTES -->
+          <!-- 1. Outbound MRT Kajang Line: Pusat Bandar Damansara -> Semantan -> Muzium Negara -->
+          <path d="M110,275 L295,335 L500,455" fill="none" stroke="#263d30" stroke-width="4" stroke-dasharray="10 7" stroke-linecap="round" marker-end="url(#arr-mrt)"/>
+          <text x="275" y="302" fill="#263d30" font-size="13.5" font-weight="700" text-anchor="middle">MRT Kajang Line (2 stops · ~7 min)</text>
+
+          <!-- 2. GoKL Red Line: Muzium Negara / KL Sentral -> National Mosque -->
+          <path d="M518,455 C565,435 595,395 612,358" fill="none" stroke="#c2621b" stroke-width="3.5" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#arr-bus)"/>
+
+          <!-- 3. Walk: National Mosque -> Islamic Arts Museum -> KL Railway Station -->
+          <path d="M615,342 L568,312 L630,382" fill="none" stroke="#6b4a7d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-walk)"/>
+
+          <!-- 4. GoKL Red Line / Walk: KL Railway Station -> Merdeka Square -->
+          <path d="M635,382 C655,320 672,265 688,215" fill="none" stroke="#c2621b" stroke-width="3.5" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#arr-bus)"/>
+
+          <!-- 5. Walk: Merdeka Square -> Central Market -> Pasar Seni MRT -->
+          <path d="M694,205 L725,295 L725,332" fill="none" stroke="#6b4a7d" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-walk)"/>
+
+          <!-- 6. Optional LRT detour reference: Merdeka Sq -> Masjid Jamek -> Pasar Seni -->
+          <path d="M700,202 L755,212 L732,332" fill="none" stroke="#0f7c8a" stroke-width="2.4" stroke-dasharray="4 6" stroke-linecap="round"/>
+
+          <!-- 7. Return MRT Kajang Line: Pasar Seni -> Muzium Negara -> Semantan -> Pusat Bandar Damansara -->
+          <path d="M718,342 C645,410 570,455 512,468 L295,350 L110,290" fill="none" stroke="#263d30" stroke-width="3.2" stroke-dasharray="5 7" stroke-linecap="round" marker-end="url(#arr-mrt)"/>
+          <text x="335" y="428" fill="#263d30" font-size="13" font-weight="600" text-anchor="middle">Return MRT (3 stops: Pasar Seni → Muzium Negara → Semantan → PBD)</text>
+
+          <!-- STATIONS & NODES -->
+          <!-- Start/End: Pusat Bandar Damansara MRT -->
+          <rect x="96" y="268" width="28" height="28" rx="6" fill="#263d30" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="110" y="282" font-size="14">M</text>
+          <text x="110" y="246" fill="#14110f" font-size="15" font-weight="700" text-anchor="middle">Pusat Bandar Damansara MRT</text>
+          <text x="110" y="315" fill="#574f48" font-size="12.5" text-anchor="middle">Start &amp; Finish (Kajang Line)</text>
+
+          <!-- Intermediate MRT: Semantan -->
+          <circle cx="295" cy="342" r="7" fill="#fdfbf7" stroke="#263d30" stroke-width="2.5"/>
+          <text x="295" y="370" fill="#574f48" font-size="12.5" text-anchor="middle">Semantan MRT (Pass-through)</text>
+
+          <!-- Stop 1: National Museum (Muzium Negara) -->
+          <circle cx="506" cy="460" r="13" fill="#263d30" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="506" y="460" font-size="14">1</text>
+          <text x="506" y="490" fill="#263d30" font-size="15" font-weight="700" text-anchor="middle">1. National Museum</text>
+          <text x="506" y="508" fill="#574f48" font-size="12.5" text-anchor="middle">(Muzium Negara MRT Exit)</text>
+
+          <!-- Stop 2: National Mosque -->
+          <circle cx="615" cy="345" r="12.5" fill="#c2621b" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="615" y="345" font-size="13.5">2</text>
+          <text x="600" y="366" fill="#c2621b" font-size="13.5" font-weight="700" text-anchor="end">2. National Mosque</text>
+
+          <!-- Stop 3: Islamic Arts Museum Malaysia -->
+          <circle cx="565" cy="308" r="12.5" fill="#6b4a7d" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="565" y="308" font-size="13.5">3</text>
+          <text x="550" y="295" fill="#6b4a7d" font-size="13.5" font-weight="700" text-anchor="end">3. Islamic Arts Museum</text>
+
+          <!-- Stop 4: KL Railway Station -->
+          <circle cx="633" cy="385" r="12.5" fill="#6b4a7d" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="633" y="385" font-size="13.5">4</text>
+          <text x="648" y="402" fill="#6b4a7d" font-size="13.5" font-weight="700" text-anchor="start">4. KL Railway Station</text>
+
+          <!-- Stop 5: Merdeka Square -->
+          <circle cx="692" cy="202" r="12.5" fill="#c2621b" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="692" y="202" font-size="13.5">5</text>
+          <text x="680" y="183" fill="#c2621b" font-size="14" font-weight="700" text-anchor="end">5. Merdeka Square</text>
+
+          <!-- Stop 6: Central Market -->
+          <circle cx="725" cy="296" r="12.5" fill="#6b4a7d" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="725" y="296" font-size="13.5">6</text>
+          <text x="744" y="292" fill="#6b4a7d" font-size="13.5" font-weight="700" text-anchor="start">6. Central Market</text>
+
+          <!-- Pasar Seni MRT / LRT -->
+          <rect x="713" y="324" width="24" height="24" rx="5" fill="#0f7c8a" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="725" y="336" font-size="12">M</text>
+          <text x="744" y="344" fill="#0f7c8a" font-size="13" font-weight="700" text-anchor="start">Pasar Seni MRT / LRT</text>
+
+          <!-- Merdeka MRT Reference -->
+          <circle cx="845" cy="355" r="8" fill="#fdfbf7" stroke="#574f48" stroke-width="2"/>
+          <text x="858" y="359" fill="#574f48" font-size="12.5" text-anchor="start">Merdeka MRT (Not beside Sq.)</text>
+
+          <!-- North Arrow & Scale -->
+          <g transform="translate(945,565)">
+            <path d="M0,34 L0,4" stroke="#574f48" stroke-width="2"/>
+            <path d="M0,0 L-7,14 L7,14 z" fill="#574f48"/>
+            <text x="0" y="52" font-size="13.5" font-weight="700" fill="#574f48" text-anchor="middle">N</text>
+          </g>
+          <path d="M770,615 h140" stroke="#574f48" stroke-width="3"/>
+          <path d="M770,609 v12 M910,609 v12" stroke="#574f48" stroke-width="2"/>
+          <text x="840" y="604" fill="#574f48" text-anchor="middle" font-size="12.5">Approx. 1 km</text>
+        </svg>
+      </div>
+      <figcaption><strong>Map A | Full-Day Overview:</strong> Ride the MRT Kajang Line 2 stops from Pusat Bandar Damansara to Muzium Negara (Stop 1), connect into the heritage district via GoKL Red Line and short walks (Stops 2–6), and return from Pasar Seni MRT.</figcaption>
+    </figure>
+
+    <!-- MAP B: HERITAGE CORE ZOOM -->
+    <figure class="map-figure">
+      <div class="map-scroll">
+        <svg class="map-svg" viewBox="0 0 1000 720" role="img" aria-label="Kuala Lumpur Heritage Core Walking and Bus Map" xmlns="http://www.w3.org/2000/svg">
+          <title>Map B | Heritage District Detail (Stops 2 to 6)</title>
+          <defs>
+            <marker id="b-bus" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#c2621b"/>
+            </marker>
+            <marker id="b-walk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#6b4a7d"/>
+            </marker>
+            <marker id="b-lrt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,0 L10,5 L0,10 z" fill="#0f7c8a"/>
+            </marker>
+          </defs>
+
+          <!-- Background -->
+          <rect width="1000" height="720" fill="#fdfbf7" rx="10"/>
+
+          <!-- Green Spaces: Lake Gardens & Padang -->
+          <path d="M30,190 C130,175 245,215 270,310 C295,405 245,515 150,535 C75,550 30,490 30,380 Z" fill="#e7f0df"/>
+          <text x="145" y="345" fill="#5e7c4c" font-size="14" font-style="italic" text-anchor="middle">Perdana Botanical Gardens</text>
+          <text x="145" y="365" fill="#5e7c4c" font-size="12.5" font-style="italic" text-anchor="middle">(Lake Gardens Precinct)</text>
+
+          <!-- Merdeka Square Lawn (Padang) -->
+          <rect x="520" y="135" width="66" height="125" rx="8" fill="#e2edd8" stroke="#c5d8b6" stroke-width="1.5" transform="rotate(-10, 553, 197)"/>
+
+          <!-- Rivers: Gombak & Klang Confluence at Masjid Jamek -->
+          <path d="M715,15 C695,85 675,140 655,180" fill="none" stroke="#c3d6dd" stroke-width="14" stroke-linecap="round"/>
+          <path d="M845,15 C785,75 715,130 655,180" fill="none" stroke="#c3d6dd" stroke-width="12" stroke-linecap="round"/>
+          <path d="M655,180 C642,250 632,330 622,425 C612,520 595,620 578,705" fill="none" stroke="#c3d6dd" stroke-width="20" stroke-linecap="round"/>
+          <text x="595" y="585" fill="#5d8a97" font-size="13.5" font-style="italic" text-anchor="middle" transform="rotate(-82, 595, 585)">Klang River (巴生河)</text>
+
+          <!-- Schematic Street Network -->
+          <g stroke="#e8e0d1" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M598,90 L578,210 L565,310 L548,430"/>
+            <path d="M548,430 L495,520 L425,625 L350,695"/>
+            <path d="M445,455 L345,410 L265,375 L235,310"/>
+            <path d="M625,380 L765,390 L940,395"/>
+            <path d="M710,200 L705,390 L700,520"/>
+          </g>
+          <text x="546" y="295" fill="#9c9282" font-size="12" font-style="italic" transform="rotate(-82, 546, 295)">Jalan Raja</text>
+          <text x="458" y="562" fill="#9c9282" font-size="12" font-style="italic" transform="rotate(-48, 458, 562)">Jalan Sultan Hishamuddin</text>
+          <text x="820" y="378" fill="#9c9282" font-size="12" font-style="italic">Jalan Tun Tan Cheng Lock</text>
+
+          <!-- INCOMING FROM STOP 1 -->
+          <path d="M210,690 C285,635 365,565 432,482" fill="none" stroke="#c2621b" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round" marker-end="url(#b-bus)"/>
+          <text x="225" y="645" fill="#c2621b" font-size="13.5" font-weight="700">From Stop 1: National Museum (GoKL Red Line)</text>
+
+          <!-- LEG 2 -> 3: National Mosque to Islamic Arts Museum (Short Walk) -->
+          <path d="M435,462 L335,412 L272,380" fill="none" stroke="#6b4a7d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b-walk)"/>
+          <text x="342" y="395" fill="#6b4a7d" font-size="13" font-weight="700" text-anchor="middle">Short walk (~5–8 min)</text>
+
+          <!-- LEG 3 -> 4: Islamic Arts Museum to KL Railway Station (Walk 15-20 min) -->
+          <path d="M268,392 C310,465 385,515 478,522" fill="none" stroke="#6b4a7d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b-walk)"/>
+          <text x="345" y="516" fill="#6b4a7d" font-size="13" font-weight="700" text-anchor="middle">Walk (~15–20 min)</text>
+
+          <!-- LEG 4 -> 5: KL Railway Station to Merdeka Square (GoKL Red Line or Walk) -->
+          <path d="M496,512 L552,415 L574,280 L585,212" fill="none" stroke="#c2621b" stroke-width="4" stroke-dasharray="9 6" stroke-linecap="round" marker-end="url(#b-bus)"/>
+          <text x="515" y="345" fill="#c2621b" font-size="13" font-weight="700" text-anchor="end">GoKL Red Line</text>
+          <text x="515" y="362" fill="#c2621b" font-size="12" text-anchor="end">(or ~15 min walk)</text>
+
+          <!-- LEG 5 -> 6: Merdeka Square to Central Market (~10 min walk) -->
+          <path d="M596,204 L658,285 L685,375" fill="none" stroke="#6b4a7d" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b-walk)"/>
+          <text x="688" y="292" fill="#6b4a7d" font-size="13" font-weight="700" text-anchor="start">~10 min walk</text>
+
+          <!-- Optional LRT Alternative: Merdeka Sq -> Masjid Jamek LRT -> Pasar Seni LRT -->
+          <path d="M598,194 L695,185 L702,438" fill="none" stroke="#0f7c8a" stroke-width="2.6" stroke-dasharray="5 6" stroke-linecap="round" marker-end="url(#b-lrt)"/>
+          <text x="720" y="242" fill="#0f7c8a" font-size="12" text-anchor="start">Optional LRT (1 stop)</text>
+
+          <!-- Walk to Pasar Seni MRT/LRT -->
+          <path d="M690,396 L695,442" fill="none" stroke="#6b4a7d" stroke-width="3.6" stroke-linecap="round" marker-end="url(#b-walk)"/>
+
+          <!-- LANDMARK PINS (2 to 6) -->
+          <!-- Stop 2: National Mosque -->
+          <circle cx="445" cy="468" r="14" fill="#c2621b" stroke="#fff" stroke-width="2.5"/>
+          <text class="num" x="445" y="468" font-size="14.5">2</text>
+          <text x="466" y="464" fill="#c2621b" font-size="15" font-weight="700" text-anchor="start">National Mosque (Masjid Negara)</text>
+          <text x="466" y="482" fill="#574f48" font-size="12.5" text-anchor="start">GoKL Red Line stop · Check prayer hours</text>
+
+          <!-- Stop 3: Islamic Arts Museum Malaysia -->
+          <circle cx="262" cy="378" r="14" fill="#6b4a7d" stroke="#fff" stroke-width="2.5"/>
+          <text class="num" x="262" y="378" font-size="14.5">3</text>
+          <text x="242" y="374" fill="#6b4a7d" font-size="15" font-weight="700" text-anchor="end">Islamic Arts Museum</text>
+          <text x="242" y="392" fill="#574f48" font-size="12.5" text-anchor="end">Adjacent to mosque precinct</text>
+
+          <!-- Stop 4: KL Railway Station -->
+          <circle cx="490" cy="522" r="14" fill="#6b4a7d" stroke="#fff" stroke-width="2.5"/>
+          <text class="num" x="490" y="522" font-size="14.5">4</text>
+          <text x="512" y="520" fill="#6b4a7d" font-size="15" font-weight="700" text-anchor="start">Kuala Lumpur Railway Station</text>
+          <text x="512" y="538" fill="#574f48" font-size="12.5" text-anchor="start">Historic Moorish-style KTM station</text>
+
+          <!-- Stop 5: Merdeka Square -->
+          <circle cx="588" cy="198" r="14" fill="#c2621b" stroke="#fff" stroke-width="2.5"/>
+          <text class="num" x="588" y="198" font-size="14.5">5</text>
+          <text x="570" y="168" fill="#c2621b" font-size="15.5" font-weight="700" text-anchor="end">Merdeka Square (Dataran Merdeka)</text>
+          <text x="570" y="186" fill="#574f48" font-size="12.5" text-anchor="end">&amp; Sultan Abdul Samad Building</text>
+
+          <!-- Stop 6: Central Market -->
+          <circle cx="690" cy="385" r="14" fill="#6b4a7d" stroke="#fff" stroke-width="2.5"/>
+          <text class="num" x="690" y="385" font-size="14.5">6</text>
+          <text x="712" y="382" fill="#6b4a7d" font-size="15.5" font-weight="700" text-anchor="start">Central Market (Pasar Seni)</text>
+          <text x="712" y="400" fill="#574f48" font-size="12.5" text-anchor="start">Arts, crafts &amp; late lunch stop</text>
+
+          <!-- Transit Nodes -->
+          <rect x="688" y="172" width="22" height="22" rx="5" fill="#0f7c8a" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="699" y="183" font-size="11.5">L</text>
+          <text x="718" y="187" fill="#0f7c8a" font-size="13" font-weight="700" text-anchor="start">Masjid Jamek LRT</text>
+
+          <rect x="682" y="446" width="26" height="26" rx="5" fill="#263d30" stroke="#fff" stroke-width="2"/>
+          <text class="num" x="695" y="459" font-size="13">M</text>
+          <text x="716" y="456" fill="#263d30" font-size="14" font-weight="700" text-anchor="start">Pasar Seni MRT / LRT</text>
+          <text x="716" y="474" fill="#574f48" font-size="12.5" text-anchor="start">Board MRT Kajang Line (toward Kwasa Damansara) to return</text>
+
+          <!-- North Arrow & Scale -->
+          <g transform="translate(945,55)">
+            <path d="M0,34 L0,4" stroke="#574f48" stroke-width="2"/>
+            <path d="M0,0 L-7,14 L7,14 z" fill="#574f48"/>
+            <text x="0" y="52" font-size="13.5" font-weight="700" fill="#574f48" text-anchor="middle">N</text>
+          </g>
+          <path d="M770,675 h150" stroke="#574f48" stroke-width="3"/>
+          <path d="M770,669 v12 M920,669 v12" stroke="#574f48" stroke-width="2"/>
+          <text x="845" y="664" fill="#574f48" text-anchor="middle" font-size="12.5">Approx. 300 m</text>
+        </svg>
+      </div>
+      <figcaption><strong>Map B | Heritage District Detail:</strong> Shows the exact spatial relationship between National Mosque (2), Islamic Arts Museum (3), KL Railway Station (4), Merdeka Square (5), and Central Market / Pasar Seni MRT (6) along the Klang River corridor.</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 2: TIME-OF-DAY SCHEDULE -->
+  <section id="day-schedule" class="panel">
+    <h2>Suggested Time-of-Day Schedule</h2>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Paced around museum opening hours, morning non-Muslim visiting hours at the National Mosque, and a relaxed late lunch near Central Market.</p>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:18%">Time</th>
+          <th style="width:28%">Stop / Segment</th>
+          <th style="width:54%">Activity &amp; Pacing Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="phase-header">
+          <td colspan="3">Morning · Museums &amp; Mosque Window</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">08:45–09:00</span></td>
+          <td><strong>Pusat Bandar Damansara → Muzium Negara</strong></td>
+          <td>Board the MRT Kajang Line (towards Kajang) for 2 stops via Semantan to Muzium Negara, then follow the museum exit.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">09:00–10:30</span></td>
+          <td><strong>1. National Museum (Muzium Negara)</strong></td>
+          <td>Arrive around opening (9:00 AM; open 9:00 AM–5:00 PM daily) for a quiet, unhurried look at Malaysian history and culture.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">10:30–11:00</span></td>
+          <td><strong>Connect to National Mosque</strong></td>
+          <td>Take the GoKL Red Line from the Muzium Negara / KL Sentral area toward Masjid Negara, confirming the stop pole and live direction before boarding.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">11:00–12:00</span></td>
+          <td><strong>2. National Mosque (Masjid Negara)</strong></td>
+          <td>Visit during the morning non-Muslim visitor window (9:30 AM–12:30 PM on Mon–Thu &amp; Sat–Sun; note Friday morning visitor hours are closed until 3:00 PM) before midday prayer closures.</td>
+        </tr>
+        <tr class="phase-header">
+          <td colspan="3">Midday · Islamic Arts Museum &amp; Historic Station Walk</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">12:00–13:45</span></td>
+          <td><strong>3. Islamic Arts Museum Malaysia</strong></td>
+          <td>Walk over (~5–8 minutes) into the adjacent Lake Gardens precinct (open 9:30 AM–6:00 PM daily) and take your time through the galleries and courtyard architecture.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">13:45–14:15</span></td>
+          <td><strong>4. Kuala Lumpur Railway Station</strong></td>
+          <td>Walk south-east (~15–20 minutes) down to the historic Moorish-style railway station to admire its grand Asian and European facade.</td>
+        </tr>
+        <tr class="phase-header">
+          <td colspan="3">Afternoon · Merdeka Square, Late Lunch &amp; Return</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">14:15–15:00</span></td>
+          <td><strong>5. Merdeka Square (Dataran Merdeka)</strong></td>
+          <td>Take the GoKL Red Line north (or walk ~15 minutes) to Dataran Merdeka to see the open padang, 95m flagpole, and Sultan Abdul Samad Building.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">15:00–16:15</span></td>
+          <td><strong>6. Central Market &amp; Late Lunch</strong></td>
+          <td>Walk ~10 minutes south to Central Market (or take the LRT Kelana Jaya Line 1 stop from Masjid Jamek to Pasar Seni) and enjoy an unhurried meal nearby after the peak lunch rush.</td>
+        </tr>
+        <tr>
+          <td><span class="time-badge">16:15–17:00</span></td>
+          <td><strong>Browse &amp; Ride MRT Home</strong></td>
+          <td>Stroll through Central Market (open 10:00 AM–10:00 PM), then board the MRT Kajang Line at Pasar Seni (towards Kwasa Damansara) for 3 stops via Muzium Negara and Semantan back to Pusat Bandar Damansara.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 3: HOW TO CONNECT THE SIX ATTRACTIONS -->
+  <section id="step-by-step" class="panel">
+    <h2>Suggested Order &amp; How to Connect Each Stop</h2>
+    <div class="stops-grid">
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#263d30">1</div>
+          <h3>National Museum (Muzium Negara)</h3>
+        </div>
+        <span class="mode-pill mode-rail">MRT Kajang Line · 09:00–10:30</span>
+        <p>From <strong>Pusat Bandar Damansara</strong>, take the MRT Kajang Line (towards Kajang) for 2 stops: <strong>Semantan → Muzium Negara</strong>. Follow the signed museum exit directly to the entrance.</p>
+        <p><a class="ext-link" href="https://www.muziumnegara.gov.my/en/getting-here" target="_blank" rel="noopener">Official getting-here info ↗</a></p>
+      </article>
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#c2621b">2</div>
+          <h3>National Mosque (Masjid Negara)</h3>
+        </div>
+        <span class="mode-pill mode-bus">GoKL Red Line · 11:00–12:00</span>
+        <p>From the Muzium Negara / KL Sentral area, board the <strong>GoKL Red Line</strong> to the Masjid Negara stop. Confirm the route direction on the stop pole and bus display before boarding.</p>
+      </article>
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#6b4a7d">3</div>
+          <h3>Islamic Arts Museum Malaysia</h3>
+        </div>
+        <span class="mode-pill mode-walk">Short Walk (~5–8 min) · 12:00–13:45</span>
+        <p>Walk directly from the National Mosque into the adjacent Lake Gardens / Perdana Botanical Gardens precinct. Allow unhurried time for the galleries and architecture.</p>
+        <p><a class="ext-link" href="https://www.iamm.org.my/" target="_blank" rel="noopener">Museum website ↗</a></p>
+      </article>
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#6b4a7d">4</div>
+          <h3>Kuala Lumpur Railway Station</h3>
+        </div>
+        <span class="mode-pill mode-walk">Walk (~15–20 min) · 13:45–14:15</span>
+        <p>Walk south-east down from the museum precinct to the historic Moorish-style railway station. This is the longest walking segment in the middle cluster—take your time and stay hydrated.</p>
+      </article>
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#c2621b">5</div>
+          <h3>Merdeka Square (Dataran Merdeka)</h3>
+        </div>
+        <span class="mode-pill mode-bus">GoKL Red Line / Walk · 14:15–15:00</span>
+        <p>From the KTM Kuala Lumpur stop, take the <strong>GoKL Red Line</strong> north towards Dataran Merdeka (verify direction on circular segments), or walk ~15 minutes along Jalan Sultan Hishamuddin / Jalan Raja to the square and Sultan Abdul Samad Building.</p>
+      </article>
+
+      <article class="stop-card">
+        <div class="stop-head">
+          <div class="stop-badge" style="background:#6b4a7d">6</div>
+          <h3>Central Market (Pasar Seni)</h3>
+        </div>
+        <span class="mode-pill mode-walk">~10-Min Walk + MRT Return · 15:00–17:00</span>
+        <p>Walk about 10 minutes south from Merdeka Square to <strong>Central Market</strong> (or walk to Masjid Jamek LRT and ride the Kelana Jaya Line 1 stop to Pasar Seni). Afterward, board at <strong>Pasar Seni MRT</strong> (Kajang Line towards Kwasa Damansara) for 3 stops back to <strong>Pusat Bandar Damansara</strong>.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SECTION 4: LUNCH OPTIONS NEAR CENTRAL MARKET -->
+  <section id="lunch-options" class="panel">
+    <h2>Lunch Options Near Central Market (Pasar Seni)</h2>
+    <p style="font-size:0.95rem;color:var(--ink-sub);margin-bottom:0.75rem;">Pay close attention to closing times—traditional daytime kopitiams often close around 3:00–3:30 PM, while all-day cafes stay open into the evening if your afternoon walk runs late.</p>
+
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:24%">Restaurant / Cafe</th>
+          <th style="width:22%">Hours</th>
+          <th style="width:26%">Location</th>
+          <th style="width:28%">Style &amp; Best Fit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Hock Kee Heritage 福气安康 (Medan Pasar)</strong></td>
+          <td>Daily: 8:00 AM – 10:00 PM</td>
+          <td>Ground Floor, 13 &amp; 15, Medan Pasar (steps from Merdeka Square &amp; Central Market)</td>
+          <td>Classic Malaysian kopitiam and heritage dining; ideal for a relaxed sit-down late lunch if finishing Merdeka Square around 3:00 PM.</td>
+        </tr>
+        <tr>
+          <td><strong>Raw (formerly Raw Kitchen Hall)</strong></td>
+          <td>Daily: 7:00 AM – 10:00 PM</td>
+          <td>Ground Floor, 145, Jalan Tun H S Lee (near Pasar Seni)</td>
+          <td>Casual all-day dining space with broad menu options; reliable choice if your afternoon walk runs past 3:30 PM.</td>
+        </tr>
+        <tr>
+          <td><strong>Din Sun Kopitiam 鼎盛茶室@茨厂街</strong></td>
+          <td>Daily: 8:00 AM – 10:30 PM</td>
+          <td>54, Jalan Hang Kasturi (right beside Central Market)</td>
+          <td>Traditional kopitiam in the Pasar Seni / Petaling Street area with flexible hours for a late afternoon meal before boarding the MRT.</td>
+        </tr>
+        <tr>
+          <td><strong>Tamu Kopitiam</strong></td>
+          <td>Sun–Thu: 8:00 AM – 3:30 PM<br>Fri–Sat: 8:00 AM – 4:30 PM</td>
+          <td>82–84, Lorong Petaling (short walk from Pasar Seni)</td>
+          <td>Traditional Malaysian kopitiam fare and drinks; best if you reach the Pasar Seni area by early afternoon.</td>
+        </tr>
+        <tr>
+          <td><strong>Malaya Cafe on Rodger Street</strong></td>
+          <td>Daily: 8:00 AM – 3:00 PM</td>
+          <td>Lot G, Pacific Express Hotel Central Market, 23 Jalan Hang Kasturi</td>
+          <td>Cozy local cafe right beside Central Market; great option only if you arrive before its 3:00 PM closing time.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- SECTION 5: RAIL JOURNEY SUMMARY -->
+  <section id="rail-summary" class="panel">
+    <h2>Rail Journey Summary</h2>
+    <table class="ref-table">
+      <thead>
+        <tr>
+          <th style="width:32%">Journey</th>
+          <th style="width:34%">Line &amp; Direction</th>
+          <th style="width:34%">Stops / Transfer Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Pusat Bandar Damansara → Muzium Negara</strong></td>
+          <td>MRT Kajang Line (towards Kajang)</td>
+          <td>2 stops: Semantan → Muzium Negara</td>
+        </tr>
+        <tr>
+          <td><strong>Masjid Jamek → Pasar Seni</strong> (Optional)</td>
+          <td>LRT Kelana Jaya Line (towards Putra Heights)</td>
+          <td>1 stop; no interchange (walking directly from Merdeka Square is often quicker)</td>
+        </tr>
+        <tr>
+          <td><strong>Pasar Seni → Pusat Bandar Damansara</strong></td>
+          <td>MRT Kajang Line (towards Kwasa Damansara)</td>
+          <td>3 stops: Muzium Negara → Semantan → Pusat Bandar Damansara</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:0.92rem;color:var(--ink-muted)"><strong>Station note:</strong> Pasar Seni and Merdeka are adjacent stations on the MRT Kajang Line, but Merdeka MRT station sits east of Dataran Merdeka rather than beside the square itself. Walking or using the GoKL Red Line fits this loop much better.</p>
+  </section>
+
+  <!-- SECTION 6: PRACTICAL NOTES & REFERENCES -->
+  <section id="planning-notes" class="panel">
+    <h2>Useful Planning Notes &amp; Official References</h2>
+
+    <div class="cultural-note">
+      <h4>Day-Trip Checklist</h4>
+      <ul>
+        <li><strong>Pace the museums:</strong> Both the National Museum and Islamic Arts Museum Malaysia reward unhurried visits; plan a full day rather than rushing through.</li>
+        <li><strong>Mosque &amp; bus checks:</strong> Confirm National Mosque non-Muslim visitor hours (9:30 AM–12:30 PM &amp; 3:00 PM–6:00 PM most days; Friday morning is closed to visitors) and check GoKL Red Line stop poles/routes on the day of travel.</li>
+        <li><strong>Weather &amp; comfort:</strong> Wear supportive walking shoes, carry water, and pack a compact umbrella for afternoon tropical showers or sun.</li>
+        <li><strong>Step-free access:</strong> If avoiding stairs, verify station lift locations at Muzium Negara and Pasar Seni as well as bus boarding curbs in advance.</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <strong>Route reality check:</strong> Not all six landmarks have an MRT or LRT station at the entrance. The most practical flow is <strong>MRT</strong> to Muzium Negara, <strong>GoKL Red Line</strong> to the mosque area, <strong>short walks</strong> linking the tight heritage cluster, and <strong>MRT</strong> home from Pasar Seni.
+    </div>
+
+    <div class="cultural-note" style="margin-top:1.2rem">
+      <h4>Official Transit &amp; Attraction Links</h4>
+      <ul>
+        <li><a class="ext-link" href="https://www.mymrt.com.my/projects/kajang-line/stations/" target="_blank" rel="noopener">MRT Corp – Kajang Line stations ↗</a></li>
+        <li><a class="ext-link" href="https://www.klia2.info/buses/bus-operators/go-kl-city-bus/" target="_blank" rel="noopener">GoKL City Bus – routes and service information ↗</a></li>
+        <li><a class="ext-link" href="https://www.klia2.info/buses/bus-operators/kl-hop-on-hop-off-bus/" target="_blank" rel="noopener">KL Hop-On Hop-Off Bus ↗</a></li>
+        <li><a class="ext-link" href="https://www.muziumnegara.gov.my/en/getting-here" target="_blank" rel="noopener">National Museum – getting here and opening hours ↗</a></li>
+        <li><a class="ext-link" href="https://www.iamm.org.my/" target="_blank" rel="noopener">Islamic Arts Museum Malaysia ↗</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Prepared as a practical visitor guide. Transit loops, fares, and opening hours may change; verify with the operator before travel.</footer>
+</main>
+
+<script>
+  document.querySelectorAll('.sticky-nav a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var targetId = this.getAttribute('href').slice(1);
+      var targetEl = document.getElementById(targetId);
+      if (targetEl) {
+        e.preventDefault();
+        targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { history.replaceState(null, '', '#' + targetId); } catch (err) {}
+      }
+    });
+  });
+</script>
+</body>
+</html>
