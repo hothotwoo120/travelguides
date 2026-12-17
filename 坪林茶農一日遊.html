@@ -37,6 +37,12 @@ a{color:#315d46;text-underline-offset:3px}
 ul{padding-left:1.2rem}
 footer{padding:26px 0 50px;color:var(--muted);font-size:.9rem}
 @media(max-width:640px){.grid{grid-template-columns:1fr}.timeline{grid-template-columns:75px 1fr}th,td{padding:9px 8px;font-size:.93rem}.nav-inner{gap:4px 8px}.nav a{font-size:.85rem;padding:4px 6px}}
+
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px;padding:10px 12px;background:white;border:1px solid var(--line);border-radius:12px}
+.subnav a{text-decoration:none;color:var(--green);background:var(--pale);font-weight:600;font-size:.9rem;padding:5px 12px;border-radius:99px;transition:background .15s,color .15s}
+.subnav a:hover{background:var(--green);color:white}
+
+
 </style>
 </head>
 <body>
@@ -44,7 +50,7 @@ footer{padding:26px 0 50px;color:var(--muted);font-size:.9rem}
 <div class="kicker">台北出發・不開車</div>
 <h1>坪林茶農一日遊</h1>
 <p class="lead">平日 vs. 假日</p>
-<p>旅行重點不是逛茶行，而是走進茶園、聽茶農談種茶、認識文山包種茶，並且有時間坐下來品茶聊天。</p>
+<p>旅行重點不是逛茶行，而是走進茶園、聽茶農談種茶、認識茶種 茶葉製作，並且有時間坐下來品茶聊天。</p>
 </div></header>
 
 <nav class="nav" aria-label="頁面導覽">
@@ -54,7 +60,8 @@ footer{padding:26px 0 50px;color:var(--muted);font-size:.9rem}
 <a href="#bus-968">968 直達坪林</a>
 <a href="#xizhigu-tea">茶農拜訪推薦</a>
 <a href="#tea-museum">坪林茶業博物館</a>
-<a href="#tea-comparison">茶葉品種</a>
+<a href="#tea-types-and-processing">茶樹品種、製茶方式</a>
+<a href="#team-color">白茶 抹茶</a>
 </div>
 </nav>
 
@@ -346,193 +353,1008 @@ footer{padding:26px 0 50px;color:var(--muted);font-size:.9rem}
 <p style="margin-top:10px"><small>※ 票價、特展檔期與休館資訊可能變動，出發前請再次查看官方公告。提醒：F722 平日 09:00 由九芎根發車之回程班次不經茶業博物館。</small></p>
 </section>
 
+<!-- 茶樹品種、製茶方式及烘焙程度 -->
+<section id="tea-types-and-processing">
 
+  <!-- 小節快速導覽 -->
+  <nav class="subnav" aria-label="茶樹品種與製茶導覽">
+    <a href="#tea-cultivars">茶樹品種</a>
+    <a href="#tea-processing-methods">製茶方式</a>
+    <a href="#steaming-vs-fixation">蒸青與殺青</a>
+    <a href="#roasting-levels">烘焙程度</a>
+    <a href="#matcha-making">抹茶製作</a>
+  </nav>
 
-<!-- 茶葉品種比較 -->
-<section id="tea-comparison">
-  <h2>茶葉品種比較｜青心烏龍、金萱、白毛猴</h2>
+  </nav>
+  <h2 id="tea-cultivars">茶樹品種、製茶方式與烘焙程度</h2>
 
   <p>
-    台灣茶的風味不只取決於茶樹品種，也與產地、海拔、
-    採摘季節、發酵程度及焙火方式有關。
-    這次拜訪坪林曦之谷茶軒，可以特別認識茶農種植的
-    <strong>白毛猴</strong>，並比較不同茶樹品種的風味特色。
+    認識台灣茶，首先要分清楚三個不同概念：
+    <strong>茶樹品種（Tea Cultivar）</strong>、
+    <strong>製茶方式（Tea Processing Methods）</strong>
+    及 <strong>烘焙程度（Roasting Levels）</strong>。
+    同一種茶樹品種，可以透過不同的製茶方式，
+    製作出不同種類、不同風味的茶。
+  </p>
+
+  <div class="callout">
+    <strong>重要觀念：品種 ≠ 茶類 ≠ 烘焙程度</strong>
+    <p style="margin-bottom:0">
+      例如：白毛猴（Bai Mao Hou）是一種茶樹品種；
+      東方美人茶（Oriental Beauty Tea）是一種製茶類型；
+      輕焙火（Light Roast）則是製茶後的烘焙程度。
+      三者屬於不同層次，不能混為一談。
+    </p>
+  </div>
+
+  <!-- 一、茶樹品種 -->
+  <h3 style="margin-top:24px">
+    一、台灣常見茶樹品種
+    <small>Tea Cultivars</small>
+  </h3>
+
+  <p>
+    茶樹品種會影響茶葉的葉片外觀、芽葉特性、
+    香氣潛力及適合的製茶方式。
+    以下列出幾種值得認識的台灣茶樹品種。
   </p>
 
   <div class="grid">
 
     <div class="card">
-      <h3>① 青心烏龍</h3>
-      <span class="tag">傳統台灣烏龍代表品種</span>
-      <p><strong>品種特色</strong></p>
+      <h3>① 青心烏龍（Qing Xin Oolong）</h3>
+      <span class="tag">傳統台灣茶樹品種</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
       <ul>
-        <li>台灣傳統茶樹品種之一。</li>
-        <li>常用於文山包種茶及高山烏龍茶。</li>
-        <li>茶葉製作方式不同，香氣與口感也會有所差異。</li>
+        <li>台灣傳統且重要的茶樹品種。</li>
+        <li>常用於文山包種茶及各類烏龍茶。</li>
+        <li>適合製作清香型及不同程度焙火的烏龍茶。</li>
       </ul>
-      <p><strong>常見風味</strong></p>
+      <p><strong>常見風味（Typical Flavours）</strong></p>
       <ul>
-        <li>蘭花、清雅花香。</li>
-        <li>口感細緻，茶韻較有層次。</li>
-        <li>通常具有清爽回甘的特色。</li>
+        <li>蘭花香（Orchid Aroma）</li>
+        <li>清雅花香（Floral Notes）</li>
+        <li>清爽、細緻、回甘。</li>
       </ul>
-      <p class="muted">品飲重點：感受花香、茶湯細緻度及回甘。</p>
     </div>
 
     <div class="card">
-      <h3>② 金萱茶（台茶12號）</h3>
-      <span class="tag">柔和甜潤型</span>
-      <p><strong>品種特色</strong></p>
+      <h3>② 青心大冇（Qing Xin Da Mao）</h3>
+      <span class="tag">東方美人常見品種</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
       <ul>
-        <li>台灣茶業改良場育成的茶樹品種。</li>
-        <li>正式品種名稱為台茶12號。</li>
+        <li>台灣傳統茶樹品種之一。</li>
+        <li>常用於製作東方美人茶。</li>
+        <li>芽葉容易呈現白毫特徵。</li>
+      </ul>
+      <p><strong>常見風味（Typical Flavours）</strong></p>
+      <ul>
+        <li>蜂蜜香（Honey Aroma）</li>
+        <li>熟果香（Ripe Fruit Notes）</li>
+        <li>甜潤、柔和。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>③ 金萱（Jin Xuan / TTES No. 12）</h3>
+      <span class="tag">台茶12號</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
+      <ul>
+        <li>由台灣茶業改良場育成。</li>
+        <li>正式名稱為台茶12號（TTES No. 12）。</li>
         <li>常用於製作烏龍茶。</li>
       </ul>
-      <p><strong>常見風味</strong></p>
+      <p><strong>常見風味（Typical Flavours）</strong></p>
       <ul>
-        <li>淡雅花香及部分茶款特有的奶香。</li>
-        <li>口感通常柔順、甜潤。</li>
-        <li>適合喜歡溫和茶味的人。</li>
+        <li>淡雅花香（Floral Notes）</li>
+        <li>部分茶款具有自然奶香（Milky Aroma）。</li>
+        <li>柔順、甜潤。</li>
       </ul>
-      <p class="muted">品飲重點：感受自然甜香、柔順度及奶香是否明顯。</p>
+    </div>
+
+    <div class="card">
+      <h3>④ 翠玉（Cui Yu / TTES No. 13）</h3>
+      <span class="tag">台茶13號</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
+      <ul>
+        <li>由台灣茶業改良場育成。</li>
+        <li>常用於製作包種茶及烏龍茶。</li>
+      </ul>
+      <p><strong>常見風味（Typical Flavours）</strong></p>
+      <ul>
+        <li>清新花香（Fresh Floral Aroma）</li>
+        <li>部分茶款帶有梔子花或茉莉花般的香氣。</li>
+        <li>口感清爽。</li>
+      </ul>
     </div>
 
     <div class="card best">
-      <h3>③ 白毛猴</h3>
-      <span class="tag">曦之谷茶軒特色茶種</span>
-      <p><strong>品種特色</strong></p>
+      <h3>⑤ 白毛猴（Bai Mao Hou / White-Haired Monkey）</h3>
+      <span class="tag">坪林特色茶樹品種</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
       <ul>
-        <li>曦之谷茶軒種植的特色茶樹品種。</li>
-        <li>可製作白毛猴東方美人茶及紅茶。</li>
-        <li>不同製茶工藝會呈現不同的香氣與口感。</li>
+        <li>台灣地方茶樹品種，坪林及北部茶區值得認識。</li>
+        <li>茶芽肥大，表面具有明顯白色茸毛（White Hairs）。</li>
+        <li>可依不同製茶工藝製成不同茶品。</li>
+        <li>曦之谷茶軒以白毛猴作為特色茶樹品種。</li>
       </ul>
-      <p><strong>品飲方向</strong></p>
+      <p><strong>常見製成茶品（Tea Styles）</strong></p>
       <ul>
-        <li>白毛猴東方美人茶：可留意蜜香、熟果香及甜潤感。</li>
-        <li>白毛猴紅茶：比較發酵後的香氣、茶湯及口感。</li>
-        <li>觀察同一茶樹品種經不同製法後的風味變化。</li>
+        <li>白毛猴東方美人茶（Bai Mao Hou Oriental Beauty Tea）</li>
+        <li>白毛猴紅茶（Bai Mao Hou Black Tea）</li>
       </ul>
-      <p class="muted">品飲重點：比較同一品種製成東方美人茶與紅茶的差異。</p>
+      <p><strong>品飲重點（Tasting Notes）</strong></p>
+      <ul>
+        <li>東方美人製法：留意蜜香（Honey Aroma）及熟果香（Ripe Fruit Notes）。</li>
+        <li>紅茶製法：比較茶湯顏色、甜香及口感。</li>
+      </ul>
+      <p class="muted">
+        特別值得請茶農說明：同一種白毛猴茶菁，
+        如何透過不同製茶工序，呈現不同風味。
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>⑥ 紅玉（Hong Yu / TTES No. 18）</h3>
+      <span class="tag">台茶18號</span>
+      <p><strong>品種特色（Cultivar Characteristics）</strong></p>
+      <ul>
+        <li>台灣茶業改良場育成的茶樹品種。</li>
+        <li>常用於製作台灣紅茶。</li>
+      </ul>
+      <p><strong>常見風味（Typical Flavours）</strong></p>
+      <ul>
+        <li>薄荷香（Minty Notes）</li>
+        <li>肉桂香（Cinnamon Notes）</li>
+        <li>醇厚、帶有特殊香氣。</li>
+      </ul>
     </div>
 
   </div>
 
-  <h3 style="margin-top:24px">三種茶的特色比較</h3>
+  <!-- 二、製茶方式 -->
+  <h3 id="tea-processing-methods" style="margin-top:28px">
+    二、製茶方式與茶葉種類
+    <small>Tea Processing Methods and Tea Types</small>
+  </h3>
+
+  <p>
+    茶葉採摘後，會經過不同的萎凋、殺菁、揉捻、
+    氧化及乾燥等工序。工序的差異，決定了茶葉的分類
+    與主要風味。
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>① 綠茶（Green Tea）</h3>
+      <span class="tag">不發酵茶 / Unoxidized Tea</span>
+      <ul>
+        <li>採摘後通常儘快殺菁（Fixation）。</li>
+        <li>抑制茶葉氧化酵素作用。</li>
+        <li>保留較鮮明的植物香氣。</li>
+      </ul>
+      <p><strong>常見風味：</strong>青草香、嫩葉香、清爽。</p>
+    </div>
+
+    <div class="card">
+      <h3>② 文山包種茶（Wenshan Baozhong Tea）</h3>
+      <span class="tag">輕度氧化烏龍茶</span>
+      <ul>
+        <li>屬於部分氧化茶（Partially Oxidized Tea）。</li>
+        <li>製程包含萎凋（Withering）、攪拌（Tossing）、殺菁（Fixation）及乾燥（Drying）等工序。</li>
+        <li>通常不經明顯焙火，強調清香。</li>
+      </ul>
+      <p><strong>常見風味：</strong>蘭花香、清雅花香、清新茶韻。</p>
+    </div>
+
+    <div class="card">
+      <h3>③ 烏龍茶（Oolong Tea）</h3>
+      <span class="tag">部分氧化茶 / Partially Oxidized Tea</span>
+      <ul>
+        <li>經過萎凋（Withering）、做青（Tossing / Bruising）、殺菁（Fixation）、揉捻（Rolling）及乾燥（Drying）。</li>
+        <li>氧化程度及焙火方式可以有很大差異。</li>
+        <li>可製成清香型、熟香型及焙火型烏龍茶。</li>
+      </ul>
+      <p><strong>常見風味：</strong>花香、果香、熟香、焙火香。</p>
+    </div>
+
+    <div class="card">
+      <h3>④ 東方美人茶（Oriental Beauty Tea）</h3>
+      <span class="tag">較高程度氧化的烏龍茶</span>
+      <ul>
+        <li>常見原料包括青心大冇等品種。</li>
+        <li>茶菁常受到小綠葉蟬（Tea Green Leafhopper）吸食。</li>
+        <li>採摘後經萎凋、攪拌、氧化、揉捻及乾燥等工序。</li>
+        <li>通常不以重焙火作為主要特色。</li>
+      </ul>
+      <p><strong>常見風味：</strong>蜂蜜香、熟果香、甜潤感。</p>
+    </div>
+
+    <div class="card">
+      <h3>⑤ 紅茶（Black Tea）</h3>
+      <span class="tag">全氧化茶 / Fully Oxidized Tea</span>
+      <ul>
+        <li>經萎凋（Withering）、揉捻（Rolling）、氧化（Oxidation）及乾燥（Drying）。</li>
+        <li>氧化程度通常較高。</li>
+        <li>一般不以烏龍茶式的焙火程度分類。</li>
+      </ul>
+      <p><strong>常見風味：</strong>麥芽香、果香、蜂蜜香、醇厚茶湯。</p>
+    </div>
+
+    <div class="card">
+      <h3>⑥ 白茶（White Tea）</h3>
+      <span class="tag">輕加工茶 / Minimally Processed Tea</span>
+      <ul>
+        <li>主要經過萎凋（Withering）及乾燥（Drying）。</li>
+        <li>通常不經殺菁及揉捻等複雜工序。</li>
+        <li>保留茶芽及茶葉自然外觀。</li>
+        <li>依採摘部位及製法，可分為白毫銀針、白牡丹、壽眉等。</li>
+      </ul>
+      <p><strong>常見風味：</strong>花香、乾草香、淡雅甜香。</p>
+      <p><strong>代表茶品：</strong>白毫銀針（Silver Needle）、白牡丹（White Peony）。</p>
+    </div>
+
+    <div class="card">
+      <h3>⑦ 抹茶（Matcha）</h3>
+      <span class="tag">遮陰栽培與研磨茶 / Shade-Grown Powdered Tea</span>
+        <ul>
+          <li>採摘前一段時間進行遮陰栽培（Shading）。</li>
+          <li>採摘後以蒸氣殺菁（Steaming）停止氧化。</li>
+          <li>乾燥後去除葉脈及葉梗，製成碾茶（Tencha）。</li>
+          <li>再以石磨或其他研磨設備，將碾茶磨成細緻粉末。</li>
+          <li>飲用時直接將茶粉與水攪拌，不是只浸泡茶葉。</li>
+        </ul>
+        <p><strong>常見風味：</strong>鮮明綠茶香、海苔香、鮮味（Umami）、柔和甘甜。</p>
+        <p><strong>製作關鍵：</strong>遮陰栽培、蒸菁及細緻研磨。</p>
+   </div>
+
+  </div>
+  
+
+
+  <!-- 蒸青與殺青比較 -->
+<div id="steaming-vs-fixation" style="margin-top:30px">
+  <div class="callout">
+    <h3>蒸青（Steaming）與殺青（Fixation /  Enzyme Inactivation）的區別: </h3>
+    <ul style="margin:0;padding-left:1.2rem">
+      <li><strong>殺青是目的（目的性工序）：</strong>利用熱能使茶葉中的氧化酵素失去活性，避免茶葉繼續氧化。</li>
+      <li><strong>蒸青是方法（加熱方式）：</strong>利用水蒸氣加熱茶葉，達到殺青的目的。</li>
+    </ul>
+    <p style="margin:8px 0 0">換句話說，<strong>蒸青是殺青的方法之一。</strong></p>
+  </div>
+
+  <div class="grid" style="margin-top:18px">
+    <div class="card">
+      <h3>一、殺青（Fixation）是什麼？</h3>
+      <span class="tag">工序目的</span>
+      <p>
+        茶葉採摘後，葉片內仍有活躍的酵素。如果不及時處理，茶葉中的多酚類物質會在酵素作用下氧化，改變茶葉的顏色、香氣與滋味。殺青就是透過加熱，使相關酵素失去活性。
+      </p>
+      <p><strong>主要目的：</strong></p>
+      <ol>
+        <li><strong>抑制酵素性氧化（Enzymatic Oxidation）：</strong>保持茶葉的綠色，避免進一步氧化。</li>
+        <li><strong>保留茶葉原有風味：</strong>減少茶葉產生不希望的氧化風味。</li>
+        <li><strong>散發部分青草氣：</strong>讓茶葉的青氣減弱。</li>
+        <li><strong>使茶葉軟化：</strong>方便後續揉捻或其他加工程序。</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>二、蒸青（Steaming）是什麼？</h3>
+      <span class="tag">加熱方法</span>
+      <p>
+        蒸青是利用高溫水蒸氣接觸茶葉，使茶葉迅速受熱，達到殺青效果。
+      </p>
+      <p><strong>主要目的：</strong></p>
+      <ul>
+        <li>使茶葉中的氧化酵素失去活性。</li>
+        <li>保留較鮮明的綠色。</li>
+        <li>減少茶葉氧化。</li>
+        <li>形成蒸青茶特有的清新、鮮爽風味。</li>
+      </ul>
+      <p class="muted" style="margin-bottom:0">
+        日本綠茶，例如煎茶（Sencha）及製作抹茶用的碾茶（Tencha），都會使用蒸青工序。
+      </p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:24px">三、蒸青與其他殺青方法比較</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>比較項目</th>
+        <th>蒸青 Steaming</th>
+        <th>炒青 Pan-firing</th>
+        <th>烘青 Baking</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>加熱方式</strong></td>
+        <td>水蒸氣</td>
+        <td>熱鍋或滾筒</td>
+        <td>熱空氣</td>
+      </tr>
+      <tr>
+        <td><strong>傳熱方式</strong></td>
+        <td>蒸氣凝結傳熱</td>
+        <td>接觸傳熱</td>
+        <td>熱空氣傳熱</td>
+      </tr>
+      <tr>
+        <td><strong>主要作用</strong></td>
+        <td>殺青</td>
+        <td>殺青</td>
+        <td>依工序設計，可用於殺青或乾燥</td>
+      </tr>
+      <tr>
+        <td><strong>常見風味</strong></td>
+        <td>清新、鮮爽、較有蒸青氣息</td>
+        <td>炒豆香、熟香</td>
+        <td>香氣較溫和</td>
+      </tr>
+      <tr>
+        <td><strong>例子</strong></td>
+        <td>日本煎茶、碾茶</td>
+        <td>中國龍井等</td>
+        <td>部分烘青綠茶</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="muted" style="margin-top:8px">
+    ※ 這裡要特別注意：<strong>烘青（Baking）不一定等於殺青</strong>。有些製茶流程會先殺青，再以烘乾方式降低水分；兩者是不同工序。
+  </p>
+
+  <h3 style="margin-top:24px">四、放在抹茶製作流程中看</h3>
+  <div class="callout">
+    <p style="margin:0">
+      <strong>遮蔭栽培（Shade Growing）</strong> →
+      <strong>採摘（Harvesting）</strong> →
+      <strong>蒸青（Steaming）</strong><small>（殺青方法之一：使氧化酵素失活）</small> →
+      <strong>乾燥（Drying）</strong><small>（製成碾茶 Tencha）</small> →
+      <strong>整理、去梗及葉脈（Sorting）</strong> →
+      <strong>研磨（Grinding）</strong> →
+      <strong>Matcha（抹茶）</strong>
+    </p>
+  </div>
+
+  <h3 style="margin-top:24px">五、最值得記住的觀念</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>名稱</th>
+        <th>它代表什麼？</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>殺青 Fixation</strong></td>
+        <td>工序目的：使氧化酵素失活</td>
+      </tr>
+      <tr>
+        <td><strong>蒸青 Steaming</strong></td>
+        <td>利用蒸氣加熱的殺青方法</td>
+      </tr>
+      <tr>
+        <td><strong>炒青 Pan-firing</strong></td>
+        <td>利用鍋或滾筒加熱的殺青方法</td>
+      </tr>
+      <tr>
+        <td><strong>烘乾 Drying</strong></td>
+        <td>降低茶葉水分，通常是後續乾燥工序</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="card best" style="margin-top:16px">
+    <h3>小結與坪林提問建議</h3>
+    <p>
+      你可以把它想成：<strong>殺青是「要達到什麼目的」，蒸青和炒青則是「用什麼方法達到這個目的」。</strong>
+    </p>
+    <p style="margin-bottom:0">
+      如果你到坪林拜訪茶農，可以問這個很有意思的問題：<br>
+      「台灣的包種茶與日本的碾茶，為什麼採用不同的殺青方式？如果把台灣茶改用蒸青，會不會改變它原本的香氣與口感？」
+    </p>
+  </div>
+
+</div>
+<!-- 蒸青與殺青比較結束 -->
+
+
+  <div class="callout" style="margin-top:16px">
+    <strong>什麼是發酵？（Oxidation vs. Fermentation）</strong>
+    <p style="margin-bottom:0">
+      茶葉製作時常說的「發酵」，在烏龍茶及紅茶的主要製程中，
+      多數是指茶葉內部成分與氧氣接觸後產生的
+      <strong>氧化（Oxidation）</strong>，
+      並非一般食品中由微生物進行的發酵
+      （Microbial Fermentation）。
+    </p>
+  </div>
+
+  <!-- 三、烘焙程度 -->
+  <h3 id="roasting-levels" style="margin-top:28px">
+    三、烘焙程度
+    <small>Roasting Levels</small>
+  </h3>
+
+  <p>
+    烘焙（Roasting）是利用熱能進一步改變茶葉的香氣、
+    口感及風味。烏龍茶最常以烘焙程度作為風味區分。
+    烘焙程度並沒有完全統一的標準，各茶農及製茶師
+    可能採用不同的判斷方式。
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>① 無焙火／不焙火</h3>
+      <span class="tag">Unroasted</span>
+      <ul>
+        <li>製茶乾燥後不再進行明顯焙火。</li>
+        <li>著重茶葉原有的清新香氣。</li>
+        <li>常見於清香型包種茶及烏龍茶。</li>
+      </ul>
+      <p><strong>風味：</strong>清新、花香、鮮爽。</p>
+    </div>
+
+    <div class="card">
+      <h3>② 輕焙火</h3>
+      <span class="tag">Light Roast</span>
+      <ul>
+        <li>以較溫和的焙火方式處理。</li>
+        <li>保留較多花香及清新感。</li>
+        <li>增加些許溫暖、熟成的香氣。</li>
+      </ul>
+      <p><strong>風味：</strong>花香、淡雅熟香、柔和。</p>
+    </div>
+
+    <div class="card">
+      <h3>③ 中焙火</h3>
+      <span class="tag">Medium Roast</span>
+      <ul>
+        <li>焙火香氣較明顯。</li>
+        <li>花香可能逐漸轉為熟果香及堅果香。</li>
+        <li>茶湯通常呈現較成熟的風味。</li>
+      </ul>
+      <p><strong>風味：</strong>堅果香、熟果香、烘焙香。</p>
+    </div>
+
+    <div class="card">
+      <h3>④ 重焙火</h3>
+      <span class="tag">Heavy Roast</span>
+      <ul>
+        <li>使用較高的熱量或較長的焙火時間。</li>
+        <li>焙火香氣更加突出。</li>
+        <li>原有的清新花香可能減弱。</li>
+      </ul>
+      <p><strong>風味：</strong>焦糖香、烤堅果香、深沉熟香。</p>
+    </div>
+
+  </div>
+
+  <h3 style="margin-top:24px">
+    常見焙火方式
+    <small>Roasting Techniques</small>
+  </h3>
+
+  <div class="grid">
+    <div class="card">
+      <h3>炭焙（Charcoal Roasting）</h3>
+      <ul>
+        <li>利用木炭燃燒所產生的熱能焙茶。</li>
+        <li>需要控制溫度、時間及茶葉受熱狀況。</li>
+        <li>製茶師可以透過多次焙火調整茶葉風味。</li>
+      </ul>
+      <p><strong>風味特色：</strong>可能呈現較深層的焙火香、熟果香及溫暖感。</p>
+    </div>
+
+    <div class="card">
+      <h3>電焙（Electric Roasting）</h3>
+      <ul>
+        <li>使用電熱設備提供熱能。</li>
+        <li>較容易控制溫度及焙火時間。</li>
+        <li>可依茶葉特性調整焙火程序。</li>
+      </ul>
+      <p><strong>風味特色：</strong>取決於設備、溫度、時間及製茶師的設定。</p>
+    </div>
+  </div>
+
+  <!-- 四、品種與製法的關係 -->
+  <h3 style="margin-top:28px">
+    四、同一茶樹品種，可以製成不同茶類
+    <small>One Cultivar, Different Tea Styles</small>
+  </h3>
+
+  <p>
+    以下以幾種台灣茶樹品種為例，說明品種與製茶方式的關係。
+    實際可製作的茶類仍取決於茶菁品質、季節及製茶師的技術。
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>茶樹品種（Cultivar）</th>
+        <th>常見製成茶品（Tea Styles）</th>
+        <th>主要風味方向（Flavour Profile）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>青心烏龍<br>Qing Xin Oolong</td>
+        <td>文山包種茶、烏龍茶</td>
+        <td>花香、清雅、焙火香</td>
+      </tr>
+      <tr>
+        <td>青心大冇<br>Qing Xin Da Mao</td>
+        <td>東方美人茶</td>
+        <td>蜜香、熟果香</td>
+      </tr>
+      <tr>
+        <td>金萱<br>Jin Xuan / TTES No. 12</td>
+        <td>金萱烏龍茶</td>
+        <td>花香、甜潤、部分帶奶香</td>
+      </tr>
+      <tr>
+        <td>翠玉<br>Cui Yu / TTES No. 13</td>
+        <td>翠玉包種茶、烏龍茶</td>
+        <td>清新花香</td>
+      </tr>
+      <tr>
+        <td>白毛猴<br>Bai Mao Hou</td>
+        <td>白毛猴東方美人茶、白毛猴紅茶</td>
+        <td>依製法而異，可比較蜜香及紅茶風味</td>
+      </tr>
+      <tr>
+        <td>紅玉<br>Hong Yu / TTES No. 18</td>
+        <td>紅玉紅茶</td>
+        <td>薄荷香、肉桂香</td>
+      </tr>
+    <tr>
+      <td>適製抹茶的茶樹品種<br>Matcha Cultivars</td>
+      <td>抹茶（Matcha）</td>
+      <td>鮮味、海苔香、甘甜</td>
+    </tr>
+    </tbody>
+  </table>
+
+
+  <!-- 抹茶 -->
+   <h3 id="team-color" style="margin-top:28px">
+  白茶與抹茶：兩種截然不同的製茶方式
+  <small>White Tea vs. Matcha</small>
+</h3>
+
+<div class="grid">
+
+  <div class="card">
+    <h3>白茶（White Tea）</h3>
+    <p><strong>製作方式（Processing）</strong></p>
+    <ol>
+      <li>採摘（Picking）</li>
+      <li>萎凋（Withering）</li>
+      <li>乾燥（Drying）</li>
+      <li>分級與保存（Sorting and Storage）</li>
+    </ol>
+    <p><strong>主要特色</strong></p>
+    <ul>
+      <li>製程相對簡單。</li>
+      <li>通常不經殺菁及揉捻。</li>
+      <li>茶葉保留原有形態。</li>
+      <li>沖泡時以熱水浸泡茶葉。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>抹茶（Matcha）</h3>
+    <p><strong>製作方式（Processing）</strong></p>
+    <ol>
+      <li>遮陰栽培（Shading）</li>
+      <li>採摘（Picking）</li>
+      <li>蒸菁（Steaming）</li>
+      <li>乾燥製成碾茶（Tencha Production）</li>
+      <li>去除葉脈與葉梗（Stemming and Deveining）</li>
+      <li>研磨成粉（Grinding）</li>
+    </ol>
+    <p><strong>主要特色</strong></p>
+    <ul>
+      <li>茶樹採摘前需要遮陰。</li>
+      <li>以蒸氣殺菁，避免茶葉氧化。</li>
+      <li>碾茶經研磨成細粉。</li>
+      <li>飲用時將茶粉直接攪拌於水中。</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="callout" style="margin-top:16px">
+  <strong>特別注意：Matcha ≠ Green Tea Powder</strong>
+  <p style="margin-bottom:0">
+    抹茶（Matcha）是以碾茶（Tencha）為原料製成的粉末茶。
+    一般綠茶粉（Green Tea Powder）可能直接將普通綠茶研磨成粉，
+    未必經過遮陰栽培、蒸菁及碾茶製作等抹茶工序。
+    因此，兩者不能完全視為相同產品。
+  </p>
+</div>
+
+
+
+
+
+
+<!-- Matcha 抹茶製作 -->
+<div id="matcha-making" style="margin-top:30px">
+
+ <h3 style="margin-top:28px">
+    五、抹茶製作｜從茶園到 Matcha
+  </h3>
+  <p>
+    抹茶（Matcha）並不是將一般綠茶直接磨成粉。
+    它有特定的茶園管理及製茶流程：
+    茶樹先經過遮蔭栽培（Shade Growing），
+    採摘後製成碾茶（Tencha），
+    最後再研磨成細緻的抹茶粉。
+  </p>
+
+  <div class="callout">
+    <strong>先認識三個不同概念</strong>
+    <ul style="margin:6px 0 0;padding-left:1.2rem">
+      <li><strong>茶樹品種（Tea Cultivar）：</strong>
+        例如 Asahi、Samidori、Okumidori。</li>
+      <li><strong>碾茶（Tencha）：</strong>
+        遮蔭栽培的茶葉經蒸菁、乾燥等程序製成的原料茶。</li>
+      <li><strong>抹茶（Matcha）：</strong>
+        將碾茶研磨成非常細緻的粉末。</li>
+    </ul>
+  </div>
+
+  <h3 style="margin-top:22px">抹茶的完整製作流程</h3>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>① 遮蔭栽培</h3>
+      <span class="tag">Shade Growing</span>
+      <p>
+        採摘前一段時間，以覆蓋材料遮蔽茶樹，
+        減少陽光直接照射。
+      </p>
+      <ul>
+        <li>降低茶葉接受的光照量。</li>
+        <li>有助於保留較多茶胺酸（Theanine）。</li>
+        <li>有助於形成抹茶特有的鮮味（Umami）。</li>
+        <li>遮蔭時間及程度會影響茶葉品質與風味。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：茶園是否搭設遮蔭棚，以及遮蔭多久。
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>② 採摘茶葉</h3>
+      <span class="tag">Tea Harvesting</span>
+      <p>
+        遮蔭栽培完成後，採摘適合製作碾茶的嫩葉。
+      </p>
+      <ul>
+        <li>採摘時間會影響茶葉的嫩度與風味。</li>
+        <li>通常重視嫩葉的品質與均勻度。</li>
+        <li>採摘季節及採摘標準依產區與產品定位而異。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：採摘哪些部位？一心二葉或其他標準？
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>③ 蒸菁</h3>
+      <span class="tag">Steaming</span>
+      <p>
+        新鮮茶葉採摘後，以蒸氣加熱，
+        使茶葉中的氧化酵素失去活性，
+        保持綠茶的色澤與風味。
+      </p>
+      <ul>
+        <li>利用蒸氣快速加熱茶葉。</li>
+        <li>抑制酵素性氧化。</li>
+        <li>這是日本碾茶製作的重要工序。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：蒸菁時間及溫度如何控制？
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>④ 乾燥製成碾茶</h3>
+      <span class="tag">Tencha Processing</span>
+      <p>
+        蒸菁後的茶葉經冷卻、乾燥等程序，
+        製成碾茶（Tencha）。
+      </p>
+      <ul>
+        <li>碾茶通常採用專門的乾燥設備。</li>
+        <li>與一般揉捻製成的煎茶不同，碾茶不經一般揉捻程序。</li>
+        <li>乾燥後保留茶葉原有的片狀形態。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：碾茶的外觀與一般綠茶有什麼不同？
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>⑤ 去梗、去葉脈及整理</h3>
+      <span class="tag">Sorting & Refining</span>
+      <p>
+        碾茶進一步整理，去除較粗的葉梗及葉脈，
+        並篩選、分級，以準備研磨。
+      </p>
+      <ul>
+        <li>改善原料的均勻度。</li>
+        <li>去除不需要的粗硬部分。</li>
+        <li>依品質及用途進行分級。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：高級抹茶與一般抹茶的原料整理有何差異？
+      </p>
+    </div>
+
+    <div class="card best">
+      <h3>⑥ 研磨成抹茶</h3>
+      <span class="tag">Grinding Matcha</span>
+      <p>
+        將整理好的碾茶，以石磨或專用研磨設備，
+        研磨成細緻的綠色粉末。
+      </p>
+      <ul>
+        <li>傳統方式使用石磨（Stone Mill）。</li>
+        <li>研磨過程需控制熱量，避免影響香氣與色澤。</li>
+        <li>成品粉末細緻，適合直接沖調飲用。</li>
+      </ul>
+      <p class="muted">
+        觀察重點：石磨轉速、研磨時間及粉末細度。
+      </p>
+    </div>
+
+  </div>
+
+  <div class="callout" style="margin-top:18px">
+    <strong>完整流程一覽</strong>
+    <p style="margin:6px 0 0">
+      遮蔭栽培（Shade Growing）
+      → 採摘（Harvesting）
+      → 蒸菁（Steaming）
+      → 乾燥製成碾茶（Tencha）
+      → 去梗及整理（Sorting）
+      → 研磨（Grinding）
+      → 抹茶（Matcha）
+    </p>
+  </div>
+
+  <h3 style="margin-top:24px">哪些茶樹品種適合製作抹茶？</h3>
+
+  <p>
+    日本有多種茶樹品種用於製作碾茶及抹茶。
+    不同品種的鮮味、甜味、香氣及色澤各有特色。
+  </p>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>茶樹品種（Cultivar）</th>
+          <th>主要特色</th>
+          <th>常見用途</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Asahi</strong></td>
+          <td>鮮味豐富、色澤佳</td>
+          <td>高級碾茶、抹茶</td>
+        </tr>
+        <tr>
+          <td><strong>Samidori</strong></td>
+          <td>味道細緻、甜味突出</td>
+          <td>宇治抹茶</td>
+        </tr>
+        <tr>
+          <td><strong>Gokou</strong></td>
+          <td>香氣鮮明、鮮味豐富</td>
+          <td>碾茶、抹茶、玉露</td>
+        </tr>
+        <tr>
+          <td><strong>Ujihikari</strong></td>
+          <td>色澤明亮、茶葉細緻</td>
+          <td>碾茶、抹茶</td>
+        </tr>
+        <tr>
+          <td><strong>Okumidori</strong></td>
+          <td>綠色鮮明、口感溫和</td>
+          <td>抹茶、玉露</td>
+        </tr>
+        <tr>
+          <td><strong>Saemidori</strong></td>
+          <td>甜味突出、苦澀感較低</td>
+          <td>抹茶、綠茶</td>
+        </tr>
+        <tr>
+          <td><strong>Yabukita</strong></td>
+          <td>風味均衡、清新</td>
+          <td>綠茶、部分抹茶產品</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="muted" style="margin:10px 0 0">
+      ※ 以上為日本常見或可用於碾茶、抹茶的品種例子，
+      並不代表所有品種都專門為抹茶育成。
+    </p>
+  </div>
+
+  <h3 style="margin-top:24px">Matcha vs. 一般綠茶粉</h3>
 
   <table>
     <thead>
       <tr>
         <th>比較項目</th>
-        <th>青心烏龍</th>
-        <th>金萱</th>
-        <th>白毛猴</th>
+        <th>抹茶 Matcha</th>
+        <th>一般綠茶粉 Green Tea Powder</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <th>品種來源</th>
-        <td>台灣傳統品種</td>
-        <td>台茶12號</td>
-        <td>台灣地方茶樹品種</td>
+        <th>原料</th>
+        <td>碾茶（Tencha）</td>
+        <td>一般綠茶葉</td>
       </tr>
       <tr>
-        <th>常見香氣</th>
-        <td>蘭花、清雅花香</td>
-        <td>花香、部分有奶香</td>
-        <td>依製法而異，東方美人常見蜜香、熟果香</td>
+        <th>栽培方式</th>
+        <td>通常採用遮蔭栽培</td>
+        <td>不一定遮蔭</td>
       </tr>
       <tr>
-        <th>口感</th>
-        <td>細緻、有茶韻</td>
-        <td>柔順、甜潤</td>
-        <td>依發酵與製法而異</td>
+        <th>製茶方式</th>
+        <td>蒸菁、乾燥製成碾茶</td>
+        <td>依一般綠茶製法加工後研磨</td>
       </tr>
       <tr>
-        <th>常見製法</th>
-        <td>包種茶、烏龍茶</td>
-        <td>烏龍茶</td>
-        <td>東方美人茶、紅茶</td>
+        <th>研磨</th>
+        <td>傳統可使用石磨</td>
+        <td>通常使用機械研磨</td>
       </tr>
       <tr>
-        <th>品飲重點</th>
-        <td>花香與回甘</td>
-        <td>甜香與柔順度</td>
-        <td>不同製法的風味變化</td>
+        <th>風味</th>
+        <td>鮮味、甜味及細緻口感</td>
+        <td>依原料及加工方式而異</td>
+      </tr>
+      <tr>
+        <th>飲用方式</th>
+        <td>茶粉與水混合，整體飲用</td>
+        <td>常用於食品、烘焙或飲料</td>
       </tr>
     </tbody>
   </table>
 
   <div class="callout" style="margin-top:18px">
-    <strong>重要觀念：茶樹品種 ≠ 茶葉種類 ≠ 製茶方式</strong>
+    <strong>重要觀念</strong>
     <p style="margin-bottom:0">
-      青心烏龍、金萱、白毛猴是茶樹品種；
-      包種茶、東方美人茶、紅茶則涉及不同的製茶類型與工藝。
-      同一品種的茶葉，可以透過不同製法呈現不同風味。
-      因此，不能只憑品種名稱判斷茶的香氣或品質。
+      抹茶不是任何綠茶磨成粉就能稱為 Matcha。
+      原料是否為碾茶（Tencha），以及遮蔭栽培和加工程序，
+      是理解抹茶與一般綠茶粉差異的關鍵。
     </p>
   </div>
 
-  <h3 style="margin-top:24px">拜訪曦之谷茶軒：建議向茶農請教的問題</h3>
+  <h3 style="margin-top:24px">拜訪坪林茶農時，可以請教的問題</h3>
 
   <div class="card">
     <ol>
-      <li>白毛猴茶樹與青心烏龍、金萱在葉片外觀上有什麼差異？</li>
-      <li>為什麼選擇白毛猴作為茶園的特色品種？</li>
-      <li>白毛猴製成東方美人茶，需要怎樣的採摘及製茶條件？</li>
-      <li>同樣的白毛猴茶葉，製成東方美人茶和紅茶，工序有什麼不同？</li>
-      <li>白毛猴茶樹是否也會受到小綠葉蟬叮咬？對香氣有什麼影響？</li>
-      <li>青心烏龍與金萱是否也種植在茶園中？可以比較品飲嗎？</li>
-      <li>茶農如何透過有機栽培及生態管理維持茶園品質？</li>
+      <li>台灣茶園是否有採用遮蔭栽培（Shade Growing）？</li>
+      <li>哪些台灣茶樹品種適合用來製作碾茶（Tencha）？</li>
+      <li>白毛猴、青心烏龍或金萱是否曾嘗試遮蔭栽培？</li>
+      <li>台灣茶農是否有製作碾茶的設備與技術？</li>
+      <li>如果要製作抹茶，是否需要改變現有的蒸菁、乾燥及研磨設備？</li>
+      <li>茶園是否能從種植、採摘、製作碾茶到研磨抹茶，全程自行完成？</li>
     </ol>
   </div>
 
-  <h3 style="margin-top:24px">建議現場品飲比較</h3>
+  <p class="muted" style="margin-top:12px">
+    ※ 白毛猴、青心烏龍及金萱是否適合製成高品質抹茶，
+    不能單憑品種名稱判斷；需實際測試遮蔭栽培、
+    原料品質及碾茶加工結果。
+  </p>
+
+</div>
+<!-- Matcha 抹茶製作結束 -->
+
+  <!-- 五、建議品飲比較 -->
+  <h3 style="margin-top:28px">
+    五、建議茶農現場品飲比較
+    <small>Suggested Tea Tasting Comparison</small>
+  </h3>
 
   <p>
-    如果茶農願意安排試飲，可以依照以下順序品嚐，
-    並比較香氣、茶湯、口感與回甘。
+    拜訪坪林曦之谷茶軒時，可以請茶農安排以下茶款。
+    特別值得比較白毛猴的不同製法，
+    了解同一品種如何呈現不同風味。
   </p>
 
   <table>
     <thead>
       <tr>
         <th>品飲順序</th>
-        <th>茶款</th>
-        <th>觀察重點</th>
+        <th>茶款（Tea）</th>
+        <th>觀察重點（What to Taste）</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td>1</td>
-        <td>青心烏龍</td>
-        <td>花香、茶韻、回甘</td>
+        <td>文山包種茶<br>Wenshan Baozhong</td>
+        <td>清雅花香、清爽度、回甘</td>
       </tr>
       <tr>
         <td>2</td>
-        <td>金萱茶</td>
-        <td>甜香、奶香、柔順度</td>
+        <td>清香型烏龍茶<br>Light-style Oolong</td>
+        <td>花香、茶湯細緻度</td>
       </tr>
       <tr>
         <td>3</td>
-        <td>白毛猴東方美人茶</td>
-        <td>蜜香、熟果香、甜潤度</td>
+        <td>焙火烏龍茶<br>Roasted Oolong</td>
+        <td>焙火香、熟果香、茶湯厚度</td>
       </tr>
       <tr>
         <td>4</td>
-        <td>白毛猴紅茶</td>
-        <td>發酵香氣、茶湯及口感</td>
+        <td>白毛猴東方美人茶<br>Bai Mao Hou Oriental Beauty</td>
+        <td>蜜香、熟果香、甜潤感</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>白毛猴紅茶<br>Bai Mao Hou Black Tea</td>
+        <td>氧化程度、紅茶香氣、茶湯口感</td>
       </tr>
     </tbody>
   </table>
 
-  <p class="muted" style="margin-top:12px">
-    ※ 以上是建議的品飲比較方式，實際茶款是否提供，
-    請以曦之谷茶軒當日安排為準。
+  <div class="callout" style="margin-top:18px">
+    <strong>最有學習價值的比較方式</strong>
+    <p style="margin-bottom:0">
+      如果茶農能提供同一批白毛猴茶菁製成的不同茶款，
+      例如東方美人茶與紅茶，這會是很好的比較。
+      可以觀察原料相同時，萎凋、氧化、揉捻及乾燥方式
+      如何改變茶葉的香氣、茶湯及口感。
+    </p>
+  </div>
+
+  <!-- 六、向茶農請教 -->
+  <h3 style="margin-top:28px">
+    六、拜訪茶農時可以請教的問題
+    <small>Questions to Ask the Tea Farmer</small>
+  </h3>
+
+  <div class="card">
+    <ol>
+      <li>茶園目前種植哪些茶樹品種（Tea Cultivars）？白毛猴的種植面積有多少？</li>
+      <li>白毛猴與青心烏龍、青心大冇在茶樹及嫩芽外觀上有什麼差異？</li>
+      <li>同一種白毛猴茶菁，可以製成哪些茶類（Tea Types）？</li>
+      <li>製作東方美人茶與紅茶時，主要工序（Processing Steps）有什麼不同？</li>
+      <li>小綠葉蟬（Tea Green Leafhopper）對白毛猴茶葉的香氣有什麼影響？</li>
+      <li>茶農如何判斷茶葉的氧化程度（Oxidation Level）？</li>
+      <li>茶園是否有製作清香型、輕焙火、中焙火及重焙火的烏龍茶？</li>
+      <li>炭焙（Charcoal Roasting）與電焙（Electric Roasting）對茶葉風味有什麼影響？</li>
+      <li>能否比較同一品種、不同焙火程度的茶葉？</li>
+      <li>茶葉是否全部來自自家茶園？哪些製茶工序由茶農自行完成？</li>
+    </ol>
+  </div>
+
+  <p class="muted" style="margin-top:14px">
+    ※ 各茶樹品種的實際適製性及風味，會受到產地、季節、
+    茶菁品質、氧化程度、製茶技術及焙火方式影響。
+    表列為常見例子，不代表每個品種都只能製作指定茶類。
+    實際品飲茶款請以茶農當日提供的品項為準。
   </p>
 
 </section>
-<!-- 茶葉品種比較結束 -->
-
+<!-- 茶樹品種、製茶方式及烘焙程度結束 -->
 
 <section>
 <h2>出發前檢查清單</h2>
