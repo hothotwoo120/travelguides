@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="約旦小記：以色列義工之後的 Wadi Rum、Petra 與 Amman 之旅（2011年9月）。">
+<title>約旦小記 － Wadi Rum・Petra・Amman</title>
+<style>
+:root{
+  --ink:#1b2620;
+  --muted:#4f5d55;
+  --leaf:#1b3a28;
+  --leaf-hover:#0f2418;
+  --pale:#eef3ed;
+  --line:#cfd9cf;
+  --paper:#fff
+}
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:110px
+}
+h2[id],.card[id]{
+  scroll-margin-top:110px
+}
+body{
+  margin:0;
+  background:#f3f5f1;
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  line-height:1.9
+}
+a{color:#1f4860}
+header{
+  background:linear-gradient(135deg,#193627,#3f6347);
+  color:#fff;
+  padding:46px 16px 36px
+}
+.hero{max-width:1200px;margin:auto}
+.kicker{font-size:.86rem;letter-spacing:.12em;opacity:.92}
+h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.25;margin:.45em 0;color:#fff}
+.subtitle{font-size:1.05rem;opacity:.96}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:20px;font-size:.92rem;opacity:.95}
+nav{
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:rgba(255,255,255,.98);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)
+}
+nav .inner{
+  max-width:1200px;
+  margin:auto;
+  padding:12px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:8px
+}
+nav .nav-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:6px 14px;
+  overflow-x:visible;
+  white-space:normal
+}
+nav a{
+  text-decoration:none;
+  font-size:.92rem;
+  font-weight:500;
+  color:var(--leaf);
+  line-height:1.5;
+  padding:2px 0
+}
+nav a:hover{
+  color:var(--leaf-hover);
+  text-decoration:underline
+}
+main{
+  max-width:1200px;
+  margin:22px auto;
+  padding:0 12px 60px
+}
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:clamp(18px,3vw,30px);
+  box-shadow:0 8px 24px rgba(25,45,30,.05)
+}
+.card + .card{margin-top:28px}
+.intro{
+  background:var(--pale);
+  border-left:4px solid var(--leaf);
+  padding:14px 18px;
+  border-radius:8px;
+  margin-bottom:24px;
+  font-size:.95rem;
+  color:var(--ink)
+}
+.part-banner{
+  display:inline-block;
+  background:var(--leaf);
+  color:#fff;
+  font-size:.85rem;
+  letter-spacing:.08em;
+  padding:4px 14px;
+  border-radius:999px;
+  margin-bottom:10px
+}
+.part-title{
+  font-size:1.8rem;
+  font-weight:700;
+  color:var(--leaf);
+  margin:.2em 0 .6em;
+  line-height:1.3
+}
+h2{
+  font-size:1.45rem;
+  color:var(--leaf);
+  margin:2em 0 .65em;
+  padding-bottom:.35em;
+  border-bottom:1px solid var(--line)
+}
+h2:first-child{margin-top:0}
+h3{
+  font-size:1.15rem;
+  color:var(--leaf);
+  margin:1.5em 0 .4em
+}
+p{margin:.7em 0}
+figure{
+  margin:20px 0;
+  padding:15px;
+  border:1px dashed #9eb3a0;
+  border-radius:10px;
+  background:#fafcf9;
+  color:var(--muted);
+  font-size:.92rem
+}
+figure strong{color:var(--leaf)}
+figcaption{margin-top:5px}
+.day{
+  display:inline-block;
+  background:#e1eae1;
+  color:var(--leaf);
+  font-weight:600;
+  border-radius:999px;
+  padding:2px 12px;
+  font-size:.84rem;
+  margin-bottom:4px
+}
+.cost{font-weight:600;color:#66491c}
+.note{font-size:.9rem;color:var(--muted)}
+footer{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 16px 40px;
+  color:var(--muted);
+  font-size:.9rem
+}
+.toplink{float:right;font-size:.85rem}
+
+/* Compact thumbnail figures */
+figure.photo-box {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fafcf9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.thumb-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.thumb-btn {
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e9efe9;
+  cursor: zoom-in;
+  line-height: 0;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.thumb-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(25,45,30,.15);
+}
+.thumb-btn img {
+  height: 110px;
+  width: auto;
+  max-width: 180px;
+  object-fit: cover;
+  display: block;
+}
+figure.photo-box figcaption {
+  margin: 0;
+  font-size: .88rem;
+  color: var(--muted);
+}
+.expand-hint {
+  font-size: .8rem;
+  color: var(--leaf);
+  margin-left: 6px;
+}
+
+/* Lightbox overlay */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(15, 24, 19, .88);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  flex-direction: column;
+  gap: 12px;
+}
+.lightbox.open {
+  display: flex;
+}
+.lightbox img {
+  max-width: min(92vw, 1000px);
+  max-height: 82vh;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.45);
+}
+.lightbox-caption {
+  color: #eef3ed;
+  font-size: .95rem;
+  text-align: center;
+  max-width: 800px;
+}
+.lightbox-close {
+  position: fixed;
+  top: 16px;
+  right: 22px;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close:hover {
+  background: rgba(255,255,255,.28);
+}
+
+@media print{
+  nav{display:none}
+  body{background:white}
+  .card{box-shadow:none;border:0}
+  header{background:#1b3a28!important;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="hero">
+    <div class="kicker">旅行紀錄 · JORDAN</div>
+    <h1>約旦小記</h1>
+    <div class="subtitle">以色列做完 2 周義工後，進入約旦犒賞一下（Wadi Rum・Petra・Amman）</div>
+    <div class="meta"><span>作者：pharoah2000</span><span>原文日期：2011 年 10 月 15 日</span><span>AI 轉換：2026 年 12 月 21 日</span></div>
+  </div>
+</header>
+<nav><div class="inner">
+  <div class="nav-row">
+    <a href="#intro"><strong>約旦小記</strong></a>
+    <a href="#intro">前言</a>
+    <a href="#wadi-rum">第一站 Wadi Rum</a>
+    <a href="#petra">第二站 Petra</a>
+    <a href="#amman">第三站 Amman 與歸途</a>
+    <a href="#source">原文出處</a>
+  </div>
+</div></nav>
+<main>
+<div class="card">
+<span class="part-banner">JORDAN · 約旦小記</span>
+<div class="part-title">約旦小記 － Wadi Rum・Petra・Amman</div>
+
+<h2 id="intro">前言：以色列義工之後，進入約旦</h2>
+<p>以色列做完 2 周義工後，進入約旦犒賞一下。 (<a href=../israel/Israel_Negev_Eco_Lodge.html>以色列 內蓋夫大漠塵沙生態客棧 － 義工記</a>)</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="border.jpeg" data-caption="邊界">
+      <img src="border.jpeg" alt="邊界">
+    </button>
+  </div>
+  <figcaption>邊界<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<h2 id="wadi-rum">第一站：Wadi Rum（瓦地倫）</h2>
+<p>第一次世界大戰，英國英軍 T. E. Lawrence 在 Wadi Rum 和阿拉伯部落並肩作戰趕走土耳其人，贏得「阿拉伯的勞倫斯」（Lawrence of Arabia）的稱號。</p>
+
+<h3>過邊界：Aqaba 邊界到 Wadi Rum</h3>
+<p>從約旦 Aqaba 邊界到 Aqaba 市區、Aqaba 市區到 Wadi Rum 的交通對遊客非常不方便，因此交通全部交由負責 Wadi Rum Jeep tour 和 overnight 的 Bedouin camp 安排 Taxi 直接邊界接人前往 Wadi Rum，<span class="cost">30 JD</span> 價錢不算便宜，在合理範圍之內！</p>
+<p>以色列海關出了名的難搞，網上討論都說過邊界要 1 到 1.5 小時。今天沒什麼人過邊界，換錢加過海關 20 分鐘搞定，急電 Bedouin camp 請 Taxi 提早接人。兩國海關中間隔一段走 5 分鐘的 no man’s land。</p>
+<p>預計 2 小時的過邊界，40 分鐘不到搞定。Bedouin camp 負責人 Saleem 說 Ahaman 會在約旦 Aqaba 邊界接人，但是約旦的邊界 Taxi 排班收費負責人說 Aqaba 市區 Taxi 不准進邊界接客。再電 Saleem 請他直接跟邊界 Taxi 負責人溝通，結果邊界 Taxi 送我進 Aqaba 市區 → 換 Ahaman 的 Taxi → 銀行換錢 → Wadi Rum visitor center 付「入區費」<span class="cost">5 JD</span> → Wadi Rum Village。</p>
+
+<h3>Bedouin 與 Village</h3>
+<p>Bedouin 是中東地區的遊牧民族，現在很多不遊牧、不住帳篷，有職業、住房子。</p>
+<p>約旦政府將 Bedouin 安頓在 Village，讓小孩上學接受教育，慢慢將他們移出 Wadi Rum 保護區。尚有牲口的 Bedouin 家庭，小孩還是會幫忙放牧，牲口會做記號避免糾紛。</p>
+
+<h3>Bedouin camp 的一夜</h3>
+<p>今晚 Bedouin camp 有四組人馬：比利時的 Timothy 和 Emily（不到 30 歲），法國 28 歲男生 Sebastian 在 Disneyland Paris 做人事行政，法國 25 歲男生 Julien 在知名化妝品公司 L’Oreal 做行銷，三個住加拿大的年輕伊拉克穆斯林女孩，和我。</p>
+<p>帳篷很簡單，公用廁所兩間、淋浴一間，衛浴沿山壁而建，少蓋一面牆。營區設在紅沙上，穿鞋走路有點困難，乾脆赤腳，經過一天曝曬紅沙溫熱溫熱的很舒服。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="bedouincamp.jpeg" data-caption="Bedouin camp">
+      <img src="bedouincamp.jpeg" alt="Bedouin camp">
+    </button>
+  </div>
+  <figcaption>Bedouin camp<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>先跑到廚房看做菜，該燉的大鍋蔬菜燉上，該醃的雞腿醃好，廚房工作告一段落，回營地和法國男孩聊天，挖挖化妝品公司內幕。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="chef.jpeg" data-caption="Bedouin camp">
+      <img src="chef.jpeg" alt="Bedouin camp">
+    </button>
+  </div>
+  <figcaption>廚師<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>台灣著名保養達人牛爾曾經說全世界的保養化妝品有九大集團，每個集團旗下都有很多品牌，L’Oreal Group 擁有 Helena Rubinstein、Lancome、Biotherm、Garnier、Maybelline、LA ROCHE POSAY、The Body Shop 等等。Estee Lauder Group 擁有 La Mer、Estee Lauder、Clinique、Origins、Stila、Aveda、Bobbi Brown、M.A.C. 等等。</p>
+<p>Julien 說 L’Oreal 集團所有品牌用的原料都一樣，不同的是最先進的科技用在頂級品牌，一段時間後相同科技用在二線品牌，然後開架品牌。問他會不會花錢買頂級產品？答案是「他有免費試用產品，從不花錢」，如果他媽媽諮詢他，答案是開架式即可。頂級產品收費高因為包裝貴、百貨公司專櫃場地支出、專櫃小姐支出、廣告明星成本支出等等。跟牛爾說的一模一樣。</p>
+<p>淋浴間燈壞了，到廁所用馬桶旁的沖水管子洗澡，這樣不知道是否違反回教教規？不好了，廁所地面沒有排水口……快溜。</p>
+
+<h3>Jeep Tour：爬岩、沙丘與紅沙</h3>
+<p>第二天早餐時間結束後，三個穆斯林女孩才來吃早飯，讓營區為她們重新擺早餐。天啊！！！！我被安排跟她們一部 Jeep，顧不了許多，指著比利時和法國跟司機兼導遊 Mohammad 說我要跟他們一車，比利時和法國也覺得 OK，出發啦！！！</p>
+<p>Wadi Rum 保護區地形很特殊，陡峭的砂岩和花崗岩拔地而起，最高可達 1700 公尺。山岩間會有很狹窄的峽谷形成。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="wadirum1.jpeg" data-caption="峽谷">
+      <img src="wadirum1.jpeg" alt="峽谷">
+    </button>
+  </div>
+  <figcaption>峽谷<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>以為 Jeep Tour 就坐車遊覽看風景，結果爬了五處山岩。每到一景點，Mohammad 只說從這開始，爬到那裡，然後大家自己找路，景點都沒修路，沒扶手階梯設備。曾碰上兩個中年婦女，因為找不到路而擱淺。哪有路啦，就朝 Mohammad 手指的目的地前進就是了。個人很喜歡這種未被人工污染的「景點」。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="destination.jpeg" data-caption="自行爬山">
+      <img src="destination.jpeg" alt="自行爬山">
+    </button>
+  </div>
+  <figcaption>Mohammad 指著唯一的樹，爬到那就可看到泉水，我們就自行找路。Mohammad 在山腳帳篷等我們<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>下山後在帳篷休息，Bedouin 會請我們喝糖水茶。他們都兼賣紀念品，但不會 push 我們，很好！</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="sweettea.jpeg" data-caption="Bedouin 喝甜茶">
+      <img src="sweettea.jpeg" alt="Bedouin 喝甜茶">
+    </button>
+  </div>
+  <figcaption>Bedouin 喝甜茶<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>上沙丘（Sand Dunes）最累，上一步，退半步，爬完鞋裡全是沙。還好沒跟穆斯林女孩一車，除了不守時，一半以上的地方她們上不去乾脆不爬。我們這車，想偷懶都被制止，友好的鼓勵，完成了全部行程。</p>
+<p>拔地而起的岩壁上常常有雕刻，Bedouin 導遊對歷史不怎麼樣，搞不清楚壁雕的原由始末。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="redsand.jpeg" data-caption="Wadi Rum 的沙是紅色的，很美，很特別">
+      <img src="redsand.jpeg" alt="Wadi Rum 的沙是紅色的，很美，很特別">
+    </button>
+    <button type="button" class="thumb-btn" data-full="wadirum2.jpeg" data-caption="Wadi Rum 壁雕">
+      <img src="wadirum2.jpeg" alt="Wadi Rum 壁雕">
+    </button>
+  </div>
+  <figcaption>Wadi Rum 的沙是紅色的，很美，很特別。Wadi Rum 壁雕<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>午餐時間，我們輪流問 Mohammad 各式各樣的問題：約旦只有男性可以當國王，沒有女王，Bedouin 都很愛戴現任國王（怪不得滿街都是國王玉照或是全家福），他爸爸娶幾個老婆（2 個，每個老婆都必須有自己的房子，他是第二個老婆的兒子），約旦沒有石油（慘），他可以在沒任何路標的 Wadi Rum 開車因為從小放牧。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="nosigh.jpeg" data-caption="無路標">
+      <img src="nosign.jpeg" alt="無路標">
+    </button>
+  </div>
+  <figcaption>無路標<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>他姐姐現在還幫老爸放牧。Timothy 說 Mohammad 簡直在被 Job Interview。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="lunchbox.jpeg" data-caption="午餐包">
+      <img src="lunchbox.jpeg" alt="午餐包">
+    </button>
+  </div>
+  <figcaption>午餐包<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>Burdah and Um Frouth rock bridge 最驚險，幾乎是 75 度角垂直攀岩。一個穆斯林女孩下不來，坐著慢慢滑下來。這裡是唯一 Mohammad 帶我們爬的地方，岩石沒有落腳處，Mohammad 三下兩下上去再回頭拉我。</p>
+<p>同車同伴相處非常愉快，讓這部份行程加分不少。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="wadirum3.jpeg" data-caption="應該是爬這個 75 度角傷了大腿肌肉">
+      <img src="wadirum3.jpeg" alt="應該是爬這個 75 度角傷了大腿肌肉">
+    </button>
+    <button type="button" class="thumb-btn" data-full="carmates.jpeg" data-caption="好同伴們">
+      <img src="carmates.jpeg" alt="好同伴們">
+    </button>
+  </div>
+  <figcaption>應該是爬這個 75 度角傷了大腿肌肉 。 好同伴們<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+
+<p>看完日落，往 Petra 的 Taxi 已在 Village 等我。回營區拿行李，互換電郵匆匆告別。Saleem 的雙包胎兄弟吩咐司機我的 Hotel 後出發。還沒開出 Village，司機說，你是不是住 XX Hotel？XX 不是我的 Hotel，來這套，讓司機開回辦公室搞清楚，司機才改口他知道。去 XX Hotel，司機可拿回扣，網上早就有人告知。</p>
+
+<h2 id="petra">第二站：Petra（佩特拉）</h2>
+
+<h3>Wadi Musa 的旅社老闆</h3>
+<p>Petra 的旅社、商店集中在 Wadi Musa 這個地方，櫃台 check-in 時老闆一直問，付多少錢搭 Taxi（<span class="cost">40 JD</span>），付多少錢給 Wadi Rum Bedouin camp（<span class="cost">70 JD</span>）。每次回答，老闆就說「太貴了，找我就不必那麼貴啦」。最後沒好氣的跟他說「付都付了，你要怎樣？」。我做了功課才決定由 JordanTrack Bedouin camp 負責全部交通住宿及 Jeep tour，價錢合理即可。這個老闆不了解客人心態，更不了解網路的厲害了。</p>
+<p>然後問我要不要訂第二天的午餐，警告在 Petra 吃飯很貴，我說明天早上再決定。他不給鑰匙，要我坐在大廳喝茶，只好板著臉說「在 Wadi Rum 一天，很累，不喝茶，要進房」。</p>
+<p>起了個大早，不妙，大腿肌肉疼痛，上樓 OK，下樓很不 OK。想早早入 Petra 避開人潮，避開大太陽，7:00 出發。臨行，老闆非要我付 <span class="cost">7 JD</span> 買午餐包，很重且大多是現成食品，背不動這樣重的午餐。很確定的說「不要」。接著他又問要不要 Taxi，賭氣的說「走路」。走了 30 分鐘大下坡才到售票處！預計停留 Petra 2 天，一來有點被將近 50 個在以色列被蟲咬的包包打敗，二來爬 Wadi Rum 傷了大腿，停留一天吧。</p>
+<p>驗票後有人迎上來問要不要騎馬（<span class="cost">2 JD</span>），從票亭騎到 The Sig 入口 0.8 公里。文化差異的最佳實例在此出現，聽了不知該生氣還是該暈倒，馬夫的銷售詞是「妳死之前，上我的馬」。十幾分鐘的路，大腿帶傷，也不至於累死吧。</p>
+
+<h3>Petra 的歷史</h3>
+<p>Petra 的建造年代尚無法確認，知道 Petra 在西元前一世紀曾繁華一時，因控制香料商路致富的 Nabataean 王朝利用天然地形打造的首都城市，西元四世紀被地震所毀，加上香料商路的改變，Petra 最終被遺棄，淪為 Bedouin 遊牧的地方。目前在 Petra 還能看到的都是鑿入紅玫瑰色美麗山壁、精雕的砂岩建築。約旦政府積極輔導搬遷 Bedouin，重新整治保存 Petra。</p>
+
+<h3>The Sig 與 The Treasury</h3>
+<p>Petra Valley 入口 The Sig 是個 1.2 公里長的天然峽谷，谷口有近期考古發現的蓄水作用水利工程。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="petraentrance.jpeg" data-caption="Petra 入口">
+      <img src="petraentrance.jpeg" alt="Petra 入口">
+    </button>
+    <button type="button" class="thumb-btn" data-full="thesig.jpeg" data-caption="The Sig 被玫瑰紅岩石所夾，岩壁上還有殘存的引水系統">
+      <img src="thesig.jpeg" alt="The Sig 被玫瑰紅岩石所夾，岩壁上還有殘存的引水系統">
+    </button>
+    <button type="button" class="thumb-btn" data-full="pavement.jpeg" data-caption="有段石頭鋪蓋的路還保存著">
+      <img src="pavement.jpeg" alt="有段石頭鋪蓋的路還保存著">
+    </button>
+    <button type="button" class="thumb-btn" data-full="petr1.jpeg" data-caption="迂迴轉彎每每有意想不到的景色，時寬">
+      <img src="petra1.jpeg" alt="迂迴轉彎每每有意想不到的景色，時寬">
+    </button>
+    <button type="button" class="thumb-btn" data-full="petra2.jpeg" data-caption="迂迴轉彎每每有意想不到的景色，時窄">
+      <img src="petra2.jpeg" alt="迂迴轉彎每每有意想不到的景色，時窄">
+    </button>
+    <button type="button" class="thumb-btn" data-full="heartbeating.jpeg" data-caption="20 分鐘後 The Treasury 隱約出現在盡頭 , 我最心跳的時刻">
+      <img src="heartbeating.jpeg" alt="20 分鐘後 The Treasury 隱約出現在盡頭 , 我最心跳的時刻">
+    </button>
+  </div>
+  <figcaption>Petra Entrance <br>The Sig 被玫瑰紅岩石所夾，岩壁上還有殘存的引水系統 <br>有段石頭鋪蓋的路還保存著 <br>迂迴轉彎每每有意想不到的景色，時寬時窄<br><strong>20 分鐘後 The Treasury 隱約出現在盡頭 , 我最心跳的時刻</strong><span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>The Treasury 是 Petra 的招牌，看過千百次照片影片，親臨仍覺如夢似幻，建築高 40 公尺，站在旁邊馬上被雄偉氣勢折服。沒有歷史文字流傳，考古學家根據建築外觀、風格、技術，發展出不同理論。最後發掘出底層棺木而確定 Petra 是墓葬。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="thepetra.jpeg" data-caption="Petra  本尊">
+      <img src="thepetra.jpeg" alt="Petra  本尊">
+    </button>
+  </div>
+  <figcaption>Petra  本尊<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>Petra 是由上而下挖鑿的，不用鷹架，facade 左右兩旁的小方型凹槽，是樓梯。工人爬到頂端往下先開鑿一立體凹槽後站在凹槽往岩石內部雕刻 facade。然後以同樣的方法，一段一段的往下進行。需非常精準的工程計算技術。一整塊岩石山壁雕鑿出的建築物，跟現代蓋房子概念不同。</p>
+
+<h3>High Place Trail 與 High Place of Sacrifice</h3>
+<p>出了 Outer Sig 轉上 High Place Trail。Petra 官網將 High Place Trail 訂為「難」，建議雇用導覽人員。這個 Trail 路陡不好走，沒路標是最大的挑戰。官方地圖僅標示一條虛線，事實卻不然。山路迂迴岔路很多，花相當多時間更正路線，後尋零星的紀念品攤做為路標才到達 The High Place of Sacrifice。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="sacrifice.jpeg" data-caption="High Place of Sacrifice 可眺望整個 Petra valley，最重要的宗教儀式慶點都在此舉行。巨大岩石結構在此一覽無遺，彷彿置身遠古遠離塵囂。">
+      <img src="sacrifice.jpeg" alt="High Place of Sacrifice 可眺望整個 Petra valley，最重要的宗教儀式慶點都在此舉行。巨大岩石結構在此一覽無遺，彷彿置身遠古遠離塵囂。">
+    </button>
+  </div>
+  <figcaption>High Place of Sacrifice 可眺望整個 Petra valley，最重要的宗教儀式慶點都在此舉行。巨大岩石結構在此一覽無遺，彷彿置身遠古遠離塵囂。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+
+<p>遇到了英國男孩 Patrick 和女友，他們 Lonely Planet 上的地圖稍微詳細點。好心的帶我一起下山。途中，造訪 Lion Fountain、Garden Triclinium、Roman Soldier Tomb、Renaissance Tomb and Az Zantur excavation。Garden Temple Complex，Roman Soldier’s Tomb</p>
+
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="lionfountain.jpeg" data-caption="Lion Fountain 已經沒水了，這是旁邊人工開鑿的引水道">
+      <img src="lionfountain.jpeg" alt="Lion Fountain 已經沒水了，這是旁邊人工開鑿的引水道">
+    </button>
+    <button type="button" class="thumb-btn" data-full="tomb.jpeg" data-caption="墓葬">
+      <img src="tomb.jpeg" alt="墓葬">
+    </button>
+    <button type="button" class="thumb-btn" data-full="tombcave.jpeg" data-caption="棺木穴">
+      <img src="tombcave.jpeg" alt="棺木穴">
+    </button>
+    <button type="button" class="thumb-btn" data-full="tombsquare.jpeg" data-caption="墓葬內部都有人工挖鑿的方形空間">
+      <img src="tombsquare.jpeg" alt="墓葬內部都有人工挖鑿的方形空間">
+    </button>
+    <button type="button" class="thumb-btn" data-full="unknown.jpeg" data-caption="不列在官方導覽的古蹟">
+      <img src="unknown.jpeg" alt="不列在官方導覽的古蹟">
+    </button>
+    <button type="button" class="thumb-btn" data-full="residences.jpeg" data-caption="許多大大小小深鑿入岩壁的洞，這些工整的洞是百姓住家, 洞內天然五彩岩石天花，佈置費用可省了">
+      <img src="residences.jpeg" alt="許多大大小小深鑿入岩壁的洞，這些工整的洞是百姓住家, 洞內天然五彩岩石天花，佈置費用可省了">
+    </button>
+  </div>
+  <figcaption>
+    Lion Fountain 已經沒水了，照片上有人工開鑿的引水道 <br>
+    墓葬 <br>
+    棺木穴<br>
+    葬內部都有人工挖鑿的方形空間<br>
+    不列在官方導覽的古蹟<br>
+    許多大大小小深鑿入岩壁的洞，這些工整的洞是百姓住家, 洞內天然五彩岩石天花，佈置費用可省了
+    <span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+
+<p>人非常少，通常只有我們三個人，連小販都沒，極為舒服。</p>
+
+<h3>Al-Khubtha Trail：秘密通道</h3>
+<p>Wadi Rum 的法國同伴說，墓葬區後面有條秘密通道，人少清幽可俯瞰 The Treasury，高度推薦。於是跟大量觀光客看完 Urn Tomb、Silk Tomb、Corinthian Tomb、Palace Tomb 後尋找通道。通道沒那麼秘密啦，雖有標示但指示不清，無法確定哪條是 Al-Khubtha Trail。Patrick 的書說這條 Trail 來回需時 3 小時，只有我決定一試，跟好心的英國同伴告別。早上三個多小時的山路後，雖然這條 Trail 新蓋了階梯，帶傷的大腿開始抗議。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="secrettrail.jpeg" data-caption="不秘密 的 秘密通道。">
+      <img src="secrettrail.jpeg" alt="不秘密 的 秘密通道。">
+    </button>
+  </div>
+  <figcaption>不秘密 的 秘密通道。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>40 分鐘後，在正午大太陽下宣告放棄，必須保留實力完成通往 The Monastery 的 Ad Deir Trail，官網又將這條 Trail 訂為「難」，建議雇用導覽人員。</p>
+<p>Patrick 和網上都建議下午三點後太陽不正對眼睛時爬最為恰當，來回約 2–3 小時，並確定天黑前能離開 Petra。因傷行動緩慢，在 Al-Khubtha Trail 來回折騰了 2 小時，必須馬上往起點邁進。</p>
+
+<h3>Ad Deir Trail：騎馬上 The Monastery</h3>
+<p>進 Petra 後，很多人盯著遊客問「要不要騎馬、驢、駱駝」。往 The Monastery 起點的路上，問一個小男孩，騎驢上 The Monastery 多少錢，<span class="cost">7 JD</span>，帶傷酸痛的大腿很心動，對話一開始，小男孩纏很緊，雙腿立即投降，上驢。沒走幾分鐘，小男孩讓我換乘馬。小男孩繼續銷售其它路段的服務、Taxi 服務，甚至說他騎的驢今天上 The Monastery 3 次很累，要來跟我一起騎馬。我騎的馬也不是什麼名駒，馱 2 個人上山，很虐待動物，所以拒絕了這個離譜的要求。騎馬比走路快，但不見得輕鬆，Trail 上遊客很多，遊客要讓路，有點不好意思。後來小男孩放開繮繩不領馬，讓我自己騎，胯下馬很懶散，要持續的夾馬，這份活可不是今天的腿喜歡的工作。下馬的地方離 The Monastery 還有一大段距離，大腿有點不聽使喚。騎馬是在 Petra 做的最好決定。</p>
+<p>The Monastery 和 The Treasury 的建築風格非常相近，但更大更壯觀。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="horseriding.jpeg" data-caption="小男孩騎馬下山。">
+      <img src="horseriding.jpeg" alt="小男孩騎馬下山。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="monastery.jpeg" data-caption="The Monastery facade 前面的遊客只有一個字形容 － 小。">
+      <img src="monastery.jpeg" alt="The Monastery facade 前面的遊客只有一個字形容 － 小。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="monastery2.jpeg" data-caption="The Monastery。">
+      <img src="monastery2.jpeg" alt="The Monastery。">
+    </button>
+  </div>
+  <figcaption>小男孩騎馬下山。<br>
+   The Monastery facade 前面的遊客只有一個字形容 － 小 <br> The Monastery<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>The Treasury 在 The Sig 盡頭出現的那一刻，確實充滿戲劇性，引人注目，怪不得電影 Indiana Jones 選 The Treasury 拍攝尋寶片段。從 The Monastery 再走 10 分鐘到懸崖可 270 度鳥瞰岩石地形和 Wadi Araba。</p>
+<p>下山後，走 1 小時才回得到驗票口。回程稍微看了破壞比較嚴重的 The City of Petra 和 The Theatre。90％的遊客都開始往回走，在 The Treasury 打尖休息，再次仔細品味 The Treasury。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="offwork.jpeg" data-caption="工作人員 下班。">
+      <img src="offwork.jpeg" alt="工作人員 下班。">
+    </button>
+  </div>
+  <figcaption>工作人員 下班。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>下午 6 點出 Petra，Taxi 司機開價 <span class="cost">6 JD</span>，裝酷搖搖頭繼續走，司機要我開價，沒搭理。另位司機追上來說 <span class="cost">3 JD</span>，二話不說，上車，累到一步都走不動。本地價應該是 <span class="cost">1 JD</span>。司機想開我到安曼 Amman，一陣討價還價，<span class="cost">50 JD</span> 搞定。Hotel 和開我到 Petra 的司機都開價 <span class="cost">65 JD</span>。感謝世界各地網友在網上提供價錢做為參考，沒行情是無法殺價的。</p>
+<p>太累不想找餐廳，在小型食品店買辣味 Hummus 和阿拉伯餅（Arab bread）。這個阿拉伯餅沒放在櫃台，問老闆有沒有 Peta Bread 時老闆才拿出來。很薄很大，買兩個沒吃完。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="dinner.jpeg" data-caption="晚餐。">
+      <img src="dinner.jpeg" alt="晚餐。">
+    </button>
+  </div>
+  <figcaption>晚餐。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<h2 id="amman">第三站：Amman（安曼）與歸途</h2>
+<p>一覺醒來，完全無法起身，無法行走，如同癱瘓。大腿惡化，小腿全面僵硬酸痛。來接的司機不是昨天的司機，車子是昨天的車，有昨天司機的照片。新司機是昨天司機的哥哥，他要我坐前座視野好，沒多想就答應了。司機很愛問私人問題，找了個適當時機告訴他「老公在安曼旅館等人，不要再好奇我的單人旅行身分」。對我的答案不以為然還兼抬槓，只好使出殺手鐧，裝睡，沒力氣聊私人家庭狀況。一路飆車，沒機會換到後座。</p>
+<p>進安曼前，另位男士上車，說是他家小弟弟。新司機接我時說知道飯店在哪，沒問題，進安曼後，馬腳露出來了。在大馬路上當街開窗問路人，問 Taxi 司機，繞來繞去，打電話去旅館問還找不到。繞來繞去中間，細心觀察路標、街道，是我指點該怎麼走才到的。直覺告訴我，他不是有執照 Taxi 司機，根本不看路標開車。</p>
+<p>以為就此可跟司機拜拜，他一路跟進飯店，在櫃台嘰哩呱啦一陣，飯店櫃台居然問我「老公在哪」，天啊，你們真的問太多了吧。</p>
+<p>這個飯店很棒，很舒服，免費無線上網。一來對於造訪安曼沒有興緻（法國同伴對安曼評價 so so），加之根本走不動，賴在旅館啦。夜班櫃台問我要不要搭 Taxi 去機場，我說 Bus 就好啦，他說我們的客人都是搭 Taxi，大約 <span class="cost">25–35 JD</span>。</p>
+<p>班機是隔天凌晨 2:55，早班櫃台比較好，讓我下午 2:30 check out 和免費使用大廳電腦，當然我得馬上進 TripAdvisor 給予最好的評價。昨晚想要幫我訂 Taxi 的夜班櫃台說中午 12:00 一定要 check out，還好我又問了一次。</p>
+<p>機場很小，登機前 3 小時才准進入 Check-in 區，在外面又等了 6 小時才 check-in。</p>
+<p>在 Amman 北邊的 Tabarbour Bus Station 搭 Airport Express，<span class="cost">3 JD</span> 吧。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="airportexpress.jpeg" data-caption="搭 Airport Express 去機場。">
+      <img src="airportexpress.jpeg" alt="搭 Airport Express 去機場。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="prayer.jpeg" data-caption="等待的6小時啥都沒發生，祈禱時間到了。">
+      <img src="prayer.jpeg" alt="等待的6小時啥都沒發生，祈禱時間到了。">
+    </button>
+  </div>
+  <figcaption>搭 Airport Express 去機場<br>等待的6小時啥都沒發生，祈禱時間到了。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p><strong>起飛的那一刻，好想家呦！</strong></p>
+
+<h2 id="source">原文出處</h2>
+<p>原文載於：背包客棧自助旅行論壇。</p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=548726#post3353118" target="_blank" rel="noopener">開啟原始文章：約旦 小記</a></p>
+
+<p><a href="#top">回到頁首 ↑</a></p>
+</div>
+</main>
+
+<footer>© 本頁為個人閱讀整理版；AI 輔助轉換 2026 Dec 22。主要障礙：照片連結必須手動。</footer>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="放大檢視照片">
+  <button type="button" class="lightbox-close" id="lbClose" aria-label="關閉">&times;</button>
+  <img id="lbImg" src="" alt="">
+  <div id="lbCaption" class="lightbox-caption"></div>
+</div>
+
+<script>
+  function updateScrollOffset() {
+    const nav = document.querySelector('nav');
+    if (!nav) return;
+    const offset = nav.offsetHeight + 16 + 'px';
+    document.documentElement.style.scrollPaddingTop = offset;
+    document.querySelectorAll('h2[id], .card[id]').forEach(el => {
+      el.style.scrollMarginTop = offset;
+    });
+  }
+  window.addEventListener('load', updateScrollOffset);
+  window.addEventListener('resize', updateScrollOffset);
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbClose = document.getElementById('lbClose');
+
+  document.querySelectorAll('.thumb-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = btn.dataset.caption || '';
+      lbCaption.textContent = btn.dataset.caption || '';
+      lb.classList.add('open');
+    });
+  });
+
+  function closeLightbox() {
+    lb.classList.remove('open');
+    lbImg.src = '';
+  }
+
+  lbClose.addEventListener('click', closeLightbox);
+  lb.addEventListener('click', e => {
+    if (e.target === lb) closeLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && lb.classList.contains('open')) closeLightbox();
+  });
+</script>
+</body>
+</html>
