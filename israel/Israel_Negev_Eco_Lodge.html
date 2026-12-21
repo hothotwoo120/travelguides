@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="以色列 內蓋夫大漠塵沙生態客棧（Negev Eco Lodge）志工旅行紀錄 － 義工記 1/臺拉維夫（2011年9月）。">
+<title>以色列 內蓋夫大漠塵沙生態客棧 － 義工記</title>
+<style>
+:root{
+  --ink:#1b2620;
+  --muted:#4f5d55;
+  --leaf:#1b3a28;
+  --leaf-hover:#0f2418;
+  --pale:#eef3ed;
+  --line:#cfd9cf;
+  --paper:#fff
+}
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:110px
+}
+h2[id],.card[id]{
+  scroll-margin-top:110px
+}
+body{
+  margin:0;
+  background:#f3f5f1;
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  line-height:1.9
+}
+a{color:#1f4860}
+header{
+  background:linear-gradient(135deg,#193627,#3f6347);
+  color:#fff;
+  padding:46px 16px 36px
+}
+.hero{max-width:1200px;margin:auto}
+.kicker{font-size:.86rem;letter-spacing:.12em;opacity:.92}
+h1{font-size:clamp(2rem,4.5vw,3rem);line-height:1.25;margin:.45em 0;color:#fff}
+.subtitle{font-size:1.05rem;opacity:.96}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:20px;font-size:.92rem;opacity:.95}
+nav{
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:rgba(255,255,255,.98);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)
+}
+nav .inner{
+  max-width:1200px;
+  margin:auto;
+  padding:12px 16px;
+  display:flex;
+  flex-direction:column;
+  gap:8px
+}
+nav .nav-row{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:6px 14px;
+  overflow-x:visible;
+  white-space:normal
+}
+nav a{
+  text-decoration:none;
+  font-size:.92rem;
+  font-weight:500;
+  color:var(--leaf);
+  line-height:1.5;
+  padding:2px 0
+}
+nav a:hover{
+  color:var(--leaf-hover);
+  text-decoration:underline
+}
+main{
+  max-width:1200px;
+  margin:22px auto;
+  padding:0 12px 60px
+}
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:clamp(18px,3vw,30px);
+  box-shadow:0 8px 24px rgba(25,45,30,.05)
+}
+.card + .card{margin-top:28px}
+.intro{
+  background:var(--pale);
+  border-left:4px solid var(--leaf);
+  padding:14px 18px;
+  border-radius:8px;
+  margin-bottom:24px;
+  font-size:.95rem;
+  color:var(--ink)
+}
+.part-banner{
+  display:inline-block;
+  background:var(--leaf);
+  color:#fff;
+  font-size:.85rem;
+  letter-spacing:.08em;
+  padding:4px 14px;
+  border-radius:999px;
+  margin-bottom:10px
+}
+.part-title{
+  font-size:1.8rem;
+  font-weight:700;
+  color:var(--leaf);
+  margin:.2em 0 .6em;
+  line-height:1.3
+}
+h2{
+  font-size:1.45rem;
+  color:var(--leaf);
+  margin:2em 0 .65em;
+  padding-bottom:.35em;
+  border-bottom:1px solid var(--line)
+}
+h2:first-child{margin-top:0}
+h3{
+  font-size:1.15rem;
+  color:var(--leaf);
+  margin:1.5em 0 .4em
+}
+p{margin:.7em 0}
+figure{
+  margin:20px 0;
+  padding:15px;
+  border:1px dashed #9eb3a0;
+  border-radius:10px;
+  background:#fafcf9;
+  color:var(--muted);
+  font-size:.92rem
+}
+figure strong{color:var(--leaf)}
+figcaption{margin-top:5px}
+.day{
+  display:inline-block;
+  background:#e1eae1;
+  color:var(--leaf);
+  font-weight:600;
+  border-radius:999px;
+  padding:2px 12px;
+  font-size:.84rem;
+  margin-bottom:4px
+}
+.cost{font-weight:600;color:#66491c}
+.note{font-size:.9rem;color:var(--muted)}
+footer{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 16px 40px;
+  color:var(--muted);
+  font-size:.9rem
+}
+.toplink{float:right;font-size:.85rem}
+
+/* Compact thumbnail figures */
+figure.photo-box {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fafcf9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.thumb-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.thumb-btn {
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e9efe9;
+  cursor: zoom-in;
+  line-height: 0;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.thumb-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(25,45,30,.15);
+}
+.thumb-btn img {
+  height: 110px;
+  width: auto;
+  max-width: 180px;
+  object-fit: cover;
+  display: block;
+}
+figure.photo-box figcaption {
+  margin: 0;
+  font-size: .88rem;
+  color: var(--muted);
+}
+.expand-hint {
+  font-size: .8rem;
+  color: var(--leaf);
+  margin-left: 6px;
+}
+
+/* Lightbox overlay */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(15, 24, 19, .88);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  flex-direction: column;
+  gap: 12px;
+}
+.lightbox.open {
+  display: flex;
+}
+.lightbox img {
+  max-width: min(92vw, 1000px);
+  max-height: 82vh;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.45);
+}
+.lightbox-caption {
+  color: #eef3ed;
+  font-size: .95rem;
+  text-align: center;
+  max-width: 800px;
+}
+.lightbox-close {
+  position: fixed;
+  top: 16px;
+  right: 22px;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 999px;
+  width: 38px;
+  height: 38px;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.lightbox-close:hover {
+  background: rgba(255,255,255,.28);
+}
+
+@media print{
+  nav{display:none}
+  body{background:white}
+  .card{box-shadow:none;border:0}
+  header{background:#1b3a28!important;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="hero">
+    <div class="kicker">旅行紀錄 · ISRAEL &amp; NEGEV ECO LODGE</div>
+    <h1>以色列 內蓋夫大漠塵沙生態客棧 － 義工記</h1>
+    <div class="subtitle">結合志工、學習、休假、旅行的以色列大漠生態客棧之旅（臺拉維夫・耶路撒冷・內蓋夫・伯利恆・Tsukim・死海）</div>
+    <div class="meta"><span>作者：pharoah2000</span><span>原文日期：2011 年 9 月 26 日</span><span>紀錄起點：2011 年 9 月 1 日</span><span>AI 轉換平台：2026 年 12 月 20-21 日</span></div>
+  </div>
+</header>
+<nav><div class="inner">
+  <div class="nav-row">
+    <a href="#before"><strong>義工記 1/臺拉維夫</strong></a>
+    <a href="#before">行前準備</a>
+    <a href="#sep01">9/1/2011</a>
+    <a href="#sep02">9/2/2011</a>
+    <a href="#sep03">9/3/2011</a>
+    <a href="#sep04">9/4/2011</a>
+  </div>
+  <div class="nav-row">
+    <a href="#part2"><strong>義工記 2/耶路撒冷</strong></a>
+    <a href="#jer-sep04">9/4 抵達耶路撒冷</a>
+    <a href="#jer-sep05">9/5 耶路撒冷舊城區</a>
+  </div>
+  <div class="nav-row">
+    <a href="#part3"><strong>義工記 3/到達目的地 開工</strong></a>
+    <a href="#neg-sep06">9/6/2011</a>
+    <a href="#neg-sep07">9/7/2011</a>
+    <a href="#neg-sep08">9/8/2011</a>
+  </div>
+  <div class="nav-row">
+    <a href="#part4"><strong>義工記 4/放假，伯利恆</strong></a>
+    <a href="#bet-sep09">9/9/2011</a>
+    <a href="#bet-sep10">9/10/2011</a>
+  </div>
+  <div class="nav-row">
+    <a href="#part5"><strong>義工記 5/Tsukim</strong></a>
+    <a href="#tsu-sep11">9/11</a>
+    <a href="#tsu-sep12">9/12</a>
+    <a href="#tsu-sep13">9/13</a>
+    <a href="#tsu-sep14">9/14</a>
+    <a href="#tsu-sep15">9/15</a>
+  </div>
+  <div class="nav-row">
+    <a href="#part6"><strong>義工記 6/Shabbat・死海・再會</strong></a>
+    <a href="#ds-sep16">9/16</a>
+    <a href="#ds-sep17">9/17</a>
+    <a href="#ds-sep18">9/18</a>
+    <a href="#source">原文出處</a>
+  </div>
+</div></nav>
+<main>
+<div class="card">
+<span class="part-banner">PART I · 義工記</span>
+<div class="part-title">以色列 內蓋夫大漠塵沙生態客棧 － 義工記 1/臺拉維夫</div>
+
+<div class="intro">
+  <strong>整理說明：</strong>本檔依 <code>EcuadorGP-v1</code> 版型製作，已收錄 9/1–9/4 完整遊記內容與照片（點擊縮圖可放大檢視），並統一轉為<strong>正體中文</strong>。
+</div>
+
+<h2 id="before">行前準備</h2>
+<p>我選擇結合志工、學習、休假、旅行，多功能的渡假。以色列的大漠塵沙生態客棧（Negev Eco Lodge）是今年的目的地。</p>
+<p>行前，根據志工須知製辦必備用品，我是蚊子的最愛，於是 email Project Manager 需不需要帶蚊帳，回覆是沒有蚊子，只有一些昆蟲。沙漠沒水，孑孓大概活不了。於是疏忽了防蟲液與止癢藥的準備。</p>
+
+<h2 id="sep01"><span class="day">2011 年 9 月 1 日</span><br>出發前往臺拉維夫（Tel Aviv）</h2>
+<p>超級颶風 Irene 於 8/28 登陸美國東岸，密切注意轉機機場 Newark Liberty 的動向，希望因颶風而中斷的空中交通不會影響前往臺拉維夫（Tel Aviv）的班機。雖然 New Jersey 有風災，8/30 許多班機取消，9/1 班機則準時。</p>
+<p>飛以色列的登機門有特別安檢，所有行李皆要打開檢驗。同行的以色列家庭太太說，所有飛以色列的登機門，永遠設在機場最末端的特別安檢封閉空間。在 Newark Liberty 轉機換登機門，以色列家庭用跑的，我快步走也花了 20–30 分鐘。</p>
+
+<h2 id="sep02"><span class="day">2011 年 9 月 2 日</span><br>抵達臺拉維夫與訂房波折</h2>
+<p>週五日落後，以色列 Shabbat 開始，趕不上進臺拉維夫最後一班下午 2:35 的火車，必須搭最昂貴的計程車（taxi）。後面等 taxi 的老先生是美裔以色列人，說希伯來語，我們作伴進城，費用一人一半。老先生幫我跟司機溝通，順利找到旅館。</p>
+<p>無法確認到格蘭高地（Golan Heights）的一日遊行程，決定縮短在臺拉維夫的行程，事先通知旅館（hotel）更改住宿時間，三天變兩天，hotel 先說沒問題，後又改口刁難。因經由 booking.com 訂房，出發前一天晚上 booking.com 確認更改沒問題。心裡感到怪怪的，就在 TripAdvisor 找了一個口碑好的旅館（Port Hotel）以備不時之需。</p>
+<p>Check-in 的時候，hotel 硬是要我付三天錢，當場拒絕並走出大門打電話給 booking.com 協調；沒等 booking.com 交涉完畢即取消信用卡，確定不會被濫用。有位住客在門口聽到我的問題，幫我查到 Port Hotel 的地址電話，聯繫後確定有房間，就上 taxi。司機不說英文，也看不懂英文，只好打電話請 hotel 直接跟司機溝通，安全抵達，只是被司機敲了竹槓。全世界 taxi drivers 對還搞不清狀況的旅客有各種搞把戲，這是我旅行很少使用 taxi 的原因。</p>
+
+<h2 id="sep03"><span class="day">2011 年 9 月 3 日</span><br>White City Tour、雅法舊城與城市串聯抗議</h2>
+<p>星期六早上，Shabbat 還沒結束，公司不上班、商店不營業，是臺拉維夫的海灘日。我參加市府為旅遊辦的唯一活動 “White City” tour。Port Hotel 提供免費腳踏車，於是騎車 50 分鐘到集合地點。抵達後有點傻眼，Rothschild Blvd 一條相當於美國華爾街＋臺灣中山北路＋臺北仁愛路的主道路，怎麼會都是帳篷呢？</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="rothschildtent.jpeg" data-caption="Rothschild Blvd 主道路上的抗議帳篷">
+      <img src="rothschildtent.jpeg" alt="Rothschild Blvd 帳篷">
+    </button>
+  </div>
+  <figcaption>Rothschild Blvd 主道路上的抗議帳篷<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>經由 “White City” tour 解說員解釋，想起幾個禮拜前，以色列的城市串聯抗議活動，抗議高物價、高房價、財政無正義——有錢的更有錢，窮的更窮。主道路搭帳篷是抗議的一部份。今晚要舉行最大一場全國城市串聯抗議活動，口號是 “we are not millions, we have millions”。</p>
+<p>“White City” tour 解說自 1900 年開始，臺拉維夫建城的始末，及 Bauhaus 建築風格對臺拉維夫的影響，非常精彩的內容。全程大約 2 小時，很多人參加。解說員揶揄「反正 Shabbat，全市停擺無事可做，只好參加 tour」。</p>
+<p>隨後騎車 20 分鐘前往舊海港城 Jaffa（雅法）午餐。因 Shabbat 的關係，只有幾家 street food 開門。大太陽下騎了一早上的車，得找個舒服的餐廳，唯一開門的幾家都是專做觀光客生意，價格貴 3–5 倍。一杯小得不能再小的檸檬汁收費 6 美元。問女侍有沒有菜單，她說「我就是菜單」，加上還沒上桌的燒烤魚，這樣就收費 35 美金。觀光客真是被宰的羔羊。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="jaffalunch.jpeg" data-caption="Jaffa 午餐（價格貴 3–5 倍的觀光客餐廳）">
+      <img src="jaffalunch.jpeg" alt="Jaffa 午餐">
+    </button>
+    <button type="button" class="thumb-btn" data-full="oldtown.jpeg" data-caption="Jaffa 舊城安靜的古老石板巷弄">
+      <img src="oldtown.jpeg" alt="Jaffa 舊城巷弄">
+    </button>
+  </div>
+  <figcaption>Jaffa 午餐與舊城古老巷弄<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>Jaffa 舊城因 Shabbat 無商業活動很安靜，在安靜的古老巷弄搬自行車上臺階下臺階——有點累呢。當地朋友 Michel 邀請我參加今晚的城市串聯抗議活動，於是得沿地中海沙灘頂著大大的太陽慢慢騎回旅館還自行車做準備，背包裡的蘋果都曬得熱乎乎的。40 分鐘的回程，沙灘上密密麻麻都是人，無一處不人滿。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="beach.jpeg" data-caption="臺拉維夫地中海沙灘，Shabbat 人滿為患">
+      <img src="beach.jpeg" alt="臺拉維夫地中海沙灘">
+    </button>
+    <button type="button" class="thumb-btn" data-full="freebike.jpeg" data-caption="Port Hotel 提供的免費腳踏車">
+      <img src="freebike.jpeg" alt="Port Hotel 免費腳踏車">
+    </button>
+  </div>
+  <figcaption>地中海沙灘人潮與騎乘的腳踏車<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>晚上 8 點多，跟著 Michel 和他的朋友，一路步行 2 小時到最後的集結地 HaMedina Square——臺拉維夫的高級住宅及精品商業區。人很多，電視臺攝影機架在竹竿上拍攝現場直播。Michel 簡單地告訴我城市串聯抗議的始末。</p>
+
+<h2 id="sep04"><span class="day">2011 年 9 月 4 日</span><br>Hacarmael Market 與前往耶路撒冷</h2>
+<p>起了個大早探訪傳統市場 Hacarmael Market（卡梅爾市場）。市場還在進貨準備中，無購物人潮，輕鬆悠哉地東看看西逛逛。香料鋪的各色香料，很多都沒見過。後來的行程裡，吃到很多 Hyssop，回家後才發現居然拍下了 Hyssop 的照片。Hyssop 有很多吃法，普遍用於阿拉伯食物。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="hacarmaelspices.jpeg" data-caption="Hacarmael Market 香料鋪的 Hyssop (Za'atar)">
+      <img src="hacarmaelspices.jpeg" alt="Hacarmael Market Hyssop 香料">
+    </button>
+  </div>
+  <figcaption>Hacarmael Market 香料鋪的 Hyssop (Za'atar)<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>中午 check-out 之後搭 sherut 到車站坐巴士前往耶路撒冷（Jerusalem）。在以色列主要大城市，進出人潮聚集的室內公共場所都要安檢，車站、百貨公司每個門都有武裝警衛。</p>
+<p>原計畫的格蘭高地一日遊無法成行有點遺憾，且直奔耶路撒冷準備第二天的義工行前說明會。</p>
+
+</div>
+
+<div class="card" id="part2">
+<span class="part-banner">PART II · 義工記 2</span>
+<div class="part-title">以色列 內蓋夫大漠塵沙生態客棧 － 義工記 2/耶路撒冷</div>
+<p class="note">原文發表時間：2011-09-26, 01:13</p>
+
+<h2 id="jer-sep04"><span class="day">2011 年 9 月 4 日</span><br>抵達耶路撒冷與 Mahane Yehuda Market</h2>
+<p>以色列面積和美國 New Jersey 州差不多，臺拉維夫到耶路撒冷 61 公里，票價 <span class="cost">20NIS</span>，大約 50 分鐘。</p>
+<p>下車後旅客進站要安檢，習慣就好。出車站的挑戰是好幾個入口，不知道出來是哪個口，分不清東西南北。找了個穿車站背心的黑人，拿出地圖詢問到舊城區該往左還是往右，他說往右。越走越不對，20 分鐘後終於找到說英文的在地人指點，那個穿車站背心的黑人給的是完全相反的方向。這個玩笑也開得太大了吧。</p>
+<p>20 分鐘的步行，最後因為被亂指路，地圖標示不明顯，路標不清楚（臺拉維夫的路標相當清楚），頂著大太陽，拖著行李上上下下，繞來繞去走了 90 分鐘，上衣全汗溼。</p>
+<p>今天屬個人行程，入住義工會議集合地點 Abraham Hostel 的單人房，明天開始義工行程要換到義工集體房。住 hostel 是頭一遭，房間極簡單還算乾淨。Hostel 的 front desk 建議到 Mahane Yehuda Market／傳統市場午餐。</p>
+<p>上來的 shakshuka 好像沒放鹽，據說 shakshuka 會放很多香料。因有很多番茄，配上啤酒味道還 OK。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="shakshuka.jpg" data-caption="Mahane Yehuda Market 午餐：Shakshuka 配啤酒">
+      <img src="shakshuka.jpg" alt="Shakshuka 配啤酒">
+    </button>
+  </div>
+  <figcaption>Shakshuka 配啤酒<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>我的房間在三條主要道路、免費的全新 Light Rail 交會上方。更要命的是路旁施工天黑後開工直到午夜，持續不斷的機械鑽地工程，入夜後吵到一個不行。門窗全關加蓋毛毯還是幫助不大。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="windowcover.jpg" data-caption="門窗全關加蓋毛毯，仍擋不住施工噪音">
+      <img src="windowcover.jpg" alt="藍布遮窗隔音">
+    </button>
+  </div>
+  <figcaption>門窗全關加蓋毛毯<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>無法入睡，只好研讀《The History of the Holy Land》。對以色列復國、巴勒斯坦自治區（Palestine National Authority）、加薩走廊（Gaza Strip）、以色列屯墾區、約旦河西岸（West Bank）等中東和平進程的歷史背景完全是零，經由這次旅行而有了初步的瞭解。耳熟能詳的大衛王、所羅門王、舊約／新約、羅馬統治、Diaspora、拜占庭統治、三次十字軍東征、土耳其奧圖曼統治等等，也有了時代歷史背景的認識。</p>
+
+<h2 id="jer-sep05"><span class="day">2011 年 9 月 5 日</span><br>行前會議與耶路撒冷舊城區 Free Tour</h2>
+<p>Abraham Hostel 的老闆主持行前會議，內容包括如何在以色列旅行、如何申訴 Taxi 的不實（太晚了，我已被敲）、文化差異、食物。上半場結束後，依據不同的工作內容地點，給予個別指導。</p>
+<p>下午的義工行程為「耶路撒冷舊城區 Free Tour」。耶路撒冷舊城區被城牆圍住，分為四部分：回教區（The Muslim Quarter）、猶太教區（The Jewish Quarter）、基督教區（The Christian Quarter），及亞美尼亞區（Armenian Quarter），這是個有趣的現象。</p>
+<p>解說員帶著我們穿梭於各城區的狹小巷弄，我這個方向感極佳的人都完全失去方向。</p>
+
+<h3>1. The Christian Quarter / 聖墓教堂（Holy Sepulchre）</h3>
+<p>是第一個開始信奉基督教的拜占庭皇帝康士坦丁（Constantine）的媽媽確認的，耶穌被釘死於十字架、埋藏、升天的地方。</p>
+<p>朝聖香客背著十字架，親身感受當年耶穌背十字架受死的路線 Via Dolorosa。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="cross.jpg" data-caption="朝聖香客背著十字架走苦路 Via Dolorosa">
+      <img src="cross.jpg" alt="背十字架走 Via Dolorosa">
+    </button>
+  </div>
+  <figcaption>朝聖香客背十字架走 Via Dolorosa<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<h3>2. The Muslim Quarter（回教區）</h3>
+<p>大部份是紀念品商店小街，我們在此休息。中東的熱飲料，不外乎加大量糖的土耳其咖啡（阿拉伯咖啡）及茶，不像喝咖啡或茶，像喝加味糖水。大熱天喝熱飲聽起來怪怪的，但是卻很消乏解渴，因為喝熱飲，身體不需耗能量處理溫度；冰水入肚，人體需耗能量提高冰水溫度至體溫。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="turkiatea.jpg" data-caption="土耳其咖啡（左）／薄荷茶（右）">
+      <img src="turkiatea.jpg" alt="土耳其咖啡與薄荷茶">
+    </button>
+  </div>
+  <figcaption>土耳其咖啡（左）／薄荷茶（右）<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<h3>3. The Jewish Quarter / 哭牆（The Western Wall）</h3>
+<p>被猶太教視為最神聖的地標。猶太教區因戰爭被嚴重轟炸，建築物大部份是新的。</p>
+
+<p>公元前 6 世紀，猶太人修建第二神殿，但是神殿於公元 66 年被羅馬人所毀，只剩一片牆。</p>
+<p>進入哭牆範圍必須經過安檢，男女衣裝要適當，肩膀大腿必須覆蓋。有位辣姐穿著短褲背心，雖然上半身用透明圍巾覆蓋，還是被女管理員追，女管理員遞給她一條專門圍大腿的圍裙要她好好整理儀容。</p>
+
+<p>2 小時精彩的 Free Tour 結束後，步行到位於 Ben Yehuda Street 的 downtown 湊熱鬧，進了一家有公定價格、有英文菜單、門口很多人的 Falafel 專賣店解決民生問題。我最不習慣的一點是商家不標明價格（現代 supermarket 除外），在餐館糕餅店明知買貴了，也只能付錢。討價還價在中東是必備的本領，我缺乏這項能力也無購物行情，還好沒有買紀念品的習慣。</p>
+<p>在以色列，最大的驚訝不是文化差異（這部份早有心裡準備），是看見男女士兵放假外出還背把實彈卡賓槍來哭牆旅遊，怪怪！</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="coverup.jpg" data-caption="女管理員(左邊無頭者)，辣姐(正在圍大腿)">
+      <img src="coverup.jpg" alt="女管理員(左邊無頭者)，辣姐(正在圍大腿)">
+    </button>
+    <button type="button" class="thumb-btn" data-full="westernwall.jpg" data-caption="哭牆（The Western Wall）——左邊是男生部／右邊是女生部">
+      <img src="westernwall.jpg" alt="哭牆 The Western Wall">
+    </button>
+    <button type="button" class="thumb-btn" data-full="gunsolder.jpeg" data-caption="來哭牆的士兵旅遊團，人背一把實彈卡賓槍">
+      <img src="gunsolder.jpeg" alt="哭牆廣場背槍的士兵">
+    </button>
+  </div>
+  <figcaption>管理大媽(左邊無頭者)，辣姐(正在圍大腿)。左邊是哭牆男生部／右邊是哭牆女生部。後面著草綠軍裝的士兵旅遊團，人背一把槍 (不好意思大剌剌的對著拍，閃拍)<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+</div>
+
+<div class="card" id="part3">
+<span class="part-banner">PART III · 義工記 3</span>
+<div class="part-title">以色列 內蓋夫大漠塵沙生態客棧 － 義工記 3/到達目的地 開工</div>
+<p class="note">原文發表時間：2011-09-27, 04:49</p>
+
+<h2 id="neg-sep06"><span class="day">2011 年 9 月 6 日</span><br>前往內蓋夫大漠塵沙生態客棧（Negev Eco Lodge）</h2>
+<p>今天義工分別自行搭巴士前往各自的目的地。到內蓋夫大漠塵沙生態客棧（Negev Eco Lodge）有 20 歲德國女大學生 Lionie 和我。依照昨天發下來的交通指示（Transportation Instruction），9:30 AM 到大廳集合準備搭 11:00 AM 往 Eilat 方向的車。3 位動物保育的義工也搭同班車一起南下，9:45 AM 動物保育的義工忽然發現他們的文件上巴士出發時間是 10:00 AM。經 Abraham Hostel 確認，我們的巴士出發時間都是上午 10:00，大家提了行李就走，希望能趕上巴士，當然是——錯過。</p>
+<p>Abraham Hostel 派來送我們上車的人和一位德國義工進車站換票，希望 2:00 PM 的車還有座位，我們在車站外守行李。等了 30 分鐘，德國義工回報——換票有麻煩，因為車票 reservation number 有問題；又等了 20 分鐘，德國義工回報——換票有進展，要我們回 Hostel 等。</p>
+<p>12:00 折回 Abraham Hostel 後，Lionie 跟我去吃午飯。Lionie 的旅遊指南 Lonely Planet 建議去一家專賣在地人的 Hummus 店。順著地圖一下就找到了。店裡有英文大字報菜單高掛牆上，我指著菜單說英文，旁邊的客人也幫忙溝通，但是店家就是不知道我點啥。胡亂一陣因為怕耽誤後面排隊的人，就糊裡糊塗地拿了一份 Hummus、三個 Falafel 和一個 Pita Bread。根據大字報菜單上的價錢，怎麼看都算不出店家如何收取我的餐費。東西很好吃倒是真的，難怪客人絡繹不絕。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="hummus.jpeg" data-caption="一份 Hummus、三個 Falafel 和一個 Pita Bread">
+      <img src="hummus.jpeg" alt="一份 Hummus、三個 Falafel 和一個 Pita Bread">
+    </button>
+  </div>
+  <figcaption>一份 Hummus、三個 Falafel 和一個 Pita Bread<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>2:00 PM 我們順利上車，並交待司機我們要下車的車站名 Rotem Junction，請司機務必到站停車。昨天發下來的交通指示說，過第二個休息區就要打電話給 Project Manager, Rinat。從耶路撒冷到目的地大約需時 2 個半小時。抵達第一個休息站已經是下午 4 點，有股不安在我身上蔓延，於是致電 Rinat，報告我們位置，並再確認下車站點。Rinat 說下車站點不是 Rotem Junction，是 Tsukim。從第一休息區出發 20 分鐘就到了 Tsukim。真是驚險，還好我撥了通電話親自和 Rinat 確認。對了，交通指示上 Rinat 的電話也是錯的，但在行前會議時就發現了。交通指示內容幾乎全錯，這個譜離很大呦！！</p>
+
+<p>Tsukim 車站就是個涼亭，舉目四望一片荒煙黃沙，這裡有屯墾區嗎？不一會兒，有部白車出現，Rinat 來接我們了。這裡地名翻譯很混亂， Tsukim 是 Zuqim 的發音。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="tsukim.jpeg" data-caption="צוקים  تسوكيم Zuqim">
+      <img src="tsukim.jpeg" alt="צוקים تسوكيمZuqim">
+    </button>
+  </div>
+  <figcaption>"צוקים تسوكيم Zuqim<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>現在是客棧的淡季，2 個禮拜以後旺季才開始，Rinat 讓我們一人住一間生態小屋。屋內有雙人床、起居活動空間附 2 張床墊式坐椅，咖啡及茶隨意取用；24 小時太陽能熱水淋浴，堆肥生態馬桶。當看到義工居住的鐵皮屋，只有一萬個感謝，鐵皮屋有點可怕，比我家的車庫還不如。</p>
+
+<p>經這番折騰，明天才正式開工。每日工作時間：早上 6:00 到 9:00，下午 4:00 到 7:00。中間休息時間——做白日夢即可。Shabbat 不工作，故禮拜五、六放假兩天。</p>
+
+<p>Rinat 是客棧女主人，負責客棧訂房及一切雜事，包括分派工作給我們；Yair 是男主人，負責所有建造工程及修理作業；他們有兩個男孩，11 歲和 8 歲。</p>
+
+<h2 id="neg-sep07"><span class="day">2011 年 9 月 7 日</span><br>砌屋頂、烤 Pita Bread 與寶特瓶護欄</h2>
+<p>時差的關係，沒睡好。早上五點多就準備好了，但昏昏沈沈地似睡非睡賴在床上。六點鬧鐘沒響，還好看了一下錶，不得了 6:07 AM，Rinat 的車已停在 Khan 的外面。Lionie 則是還沒起床，為此她不好意思到極點。很難形容 Khan 是啥，姑且說它是廚房＋旅館大廳吧。我們的三餐都是在這裡的廚房解決。</p>
+
+<p>今晨蓋大眾休閒屋（recreation center）的屋頂，先搬鷹架就定位，好重，搬得我眼冒金星。然後 Rinat 用水泥攪拌器製作泥巴。泥巴原料為水、黏土及稻草。此地沙漠以黏土為主，無須另行購買；稻草則必須向外地購買，Rinat 說這有點不環保，但是他們別無選擇。屋頂要加高，所以先把稻草塊壘到適當高度，再把泥巴用手砌上抹平。拌好的泥巴先運到鷹架旁，裝桶，人力遞上鷹架，再人力傳上屋頂。一提到搬運，就有點被打敗，泥巴很重，上下傳遞真的很吃力。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="mudwall.jpeg" data-caption="照片左邊的稻草塊尚未砌上泥巴；泥巴砌得歪歪扭扭因為這是第二層，上最後一層泥巴就要砌得平整了。">
+      <img src="mudwall.jpeg" alt="照片左邊的稻草塊尚未砌上泥巴；泥巴砌得歪歪扭扭因為這是第二層，上最後一層泥巴就要砌得平整了。">
+    </button>
+  </div>
+  <figcaption>"照片左邊的稻草塊尚未砌上泥巴；泥巴砌得歪歪扭扭因為這是第二層，上最後一層泥巴就要砌得平整了。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>行前詢問工作手套是否需要，Rinat 說不需要，現在瞭解為啥不需要：一下壘乾稻草，一下抓泥巴砌稻草，乾乾濕濕交互進行，手套無用武之地。我的身形上房比較容易，所以砌屋頂，頂著大太陽幹這樣的粗活，不曉得是來做義工還是來自虐。第一天工作，因為不了解泥巴稻草特性，兩人手都有傷。</p>
+
+<p>以色列大學生做了一個如何推廣展示以色列的計畫，邀請了五、六個國家的記者來以色列採訪，包括蘇俄、義大利、加拿大等國家。訪問生態客棧是他們行程的一部份。採訪團中午到，Rinat 用遊牧民族的轉盤爐做 Pita Bread，我們一邊桿麵團幫忙。Pita Bread 上塗一層加了 Hyssop 的橄欖油。剛出爐的 Rinat 版本 Pita Bread 真香。</p>
+下午，加高兒童遊樂屋的房頂護欄，這次不鋪稻草，改用寶特瓶。
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="stove.jpeg" data-caption="照片左邊地上大盤裡是烤好的 Pita Bread，中間矮桌上是還沒烤的 Pita Bread，中間後面是遊牧民族的轉盤爐（右邊生火，中間轉盤上烤東西，左右旋轉轉盤控制溫度）。">
+      <img src="stove.jpeg" alt="照片左邊地上大盤裡是烤好的 Pita Bread，中間矮桌上是還沒烤的 Pita Bread，中間後面是遊牧民族的轉盤爐（右邊生火，中間轉盤上烤東西，左右旋轉轉盤控制溫度）。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="mudwallbottle.jpeg" data-caption="寶特瓶泥巴牆">
+      <img src="mudwallbottle.jpeg" alt="寶特瓶泥巴牆">
+    </button>
+  </div>
+  <figcaption>"照片左邊地上大盤裡是烤好的 Pita Bread，中間矮桌上是還沒烤的 Pita Bread，中間後面是遊牧民族的轉盤爐（右邊生火，中間轉盤上烤東西，左右旋轉轉盤控制溫度）。<br>寶特瓶泥巴牆。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>曬！曬！曬！水管被曬了一天，剛出來的水很燙，用水時要讓水流一會兒，溫度下降後才能使用，這跟在家裡放冷水等熱水正好相反。</p>
+
+<h2 id="neg-sep08"><span class="day">2011 年 9 月 8 日</span><br>打掃生態小屋與堆肥馬桶</h2>
+<p>今天的工作是打掃小屋。一開始的工作，讓我現在還心有餘悸，就是處理堆肥馬桶。客棧的堆肥馬桶結構是馬桶下面接一個大塑膠桶，滿了，人鑽到屋下面把大塑膠桶拿出來清空。地面的木板是進入屋下取大塑膠桶的門。</p>
+
+<p>Rinat 先到我的小屋查看，還好「東西」不多，不須處理，逃過一劫。但是還有其它小屋，總會輪到我的。還沒離開我的小屋，Rinat 突然叫我到 7 號、8 號小屋打掃，當下轉身就走，深怕她改變主意。這是做義工以來第一個讓我想逃的工作。Lionie 後來告訴我，倒馬桶讓她差點吐，難為她了。</p>
+
+<p>有工程在 7 號、8 號小屋進行過，到處是灰塵及泥塊，打掃需掩鼻。這個掩鼻動作——我願意！打掃衛浴、整理床鋪換床單、整理起居活動區坐墊、掃地拖地，到清洗茶杯，填裝咖啡、糖、茶……很多沒想過的細節都要注意。以後住旅館，打掃女侍的小費絕對增加。大塑膠桶裡的「東西」用來施肥。床罩等等，手上提的是打掃用具，有機肥皂、糖、咖啡等等。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="toiletcover.jpeg" data-caption="地面的木板是進入屋下取 水肥桶 的門。">
+      <img src="toiletcover.jpeg" alt="地面的木板是進入屋下取 水肥桶 的門。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="maid.jpeg" data-caption="打掃清潔婦">
+      <img src="maid.jpeg" alt="打掃清潔婦">
+    </button>
+  </div>
+  <figcaption>"地面的木板是進入屋下取 水肥桶 的門。打掃清潔婦。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>今天是室內活，早餐後繼續，下午收工去 Rinat 家上網查巴士時刻表，明天 Shabbat 放假。</p>
+
+</div>
+
+<div class="card" id="part4">
+<span class="part-banner">PART IV · 義工記 4</span>
+<div class="part-title">大漠塵沙生態客棧 － 義工記 4/放假，伯利恆</div>
+<p class="note">原文發表時間：2011-09-27, 12:31</p>
+
+<h2 id="bet-sep09"><span class="day">2011 年 9 月 9 日</span><br>Shabbat 放假、前往伯利恆（Bethlehem）</h2>
+<p>Shabbat 放假雖可以四處走走，但是交通時刻表要看好，因為 Tsukim 北上耶路撒冷的巴士禮拜五減為 3 班，禮拜六由耶路撒冷南下 Tsukim 只有一班，開車時間午夜／23:58。</p>
+<p>Lionie 興致勃勃想要去一大堆地方，如果禮拜六回客棧，夜裡 3 點才到得了 Tsukim，Rinat 說我們可以週日再回來。</p>
+<p>計劃一改再改，最後定案是週五直奔伯利恆（Bethlehem），因為要進入巴勒斯坦自治區，許多情況網上查不到，電話打不進去，乾脆用一天來完成。週六遊覽伯利恆，下午回耶路撒冷過夜，週日搭第一班車南下回 Tsukim，去死海或是馬薩達（Masada）。</p>
+<p>週五搭往耶路撒冷的第一班巴士，中午到舊城回教區大馬士革門（Damascus Gate）搭 21 號公車，車資 <span class="cost">7NIS</span>。21 號巴士直接開進伯利恆，無須下車，無須安檢。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="bethlenhem.jpeg" data-caption="Lonely Planet 說分隔巴勒斯坦自治區和以色列的牆比柏林圍牆還高。果然不錯。">
+      <img src="bethlenhem.jpeg" alt="Lonely Planet 說分隔巴勒斯坦自治區和以色列的牆比柏林圍牆還高。果然不錯。">
+    </button>
+  </div>
+  <figcaption>"Lonely Planet 說分隔巴勒斯坦自治區和以色列的牆比柏林圍牆還高。果然不錯。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>我沒準備遊歷伯利恆，完全倚靠 Lionie 的德文版 Lonely Planet，這點讓我方向感盡失。到站後，Taxi 司機立馬上來追著問我們要不要車，還說很遠呦，走不到的。書上說從車站到 Manger Square 走路就可以。沒有看過地圖又被 Taxi 司機追，怕怕不敢上 Taxi, 出發第一步就走錯了。Lionie 似乎看不懂 Lonely Planet 上的地圖，因此胡亂跟我走。</p>
+<p>書上網上都說 visitor center 禮拜五不開，Lonely Planet 建議去另一個機構詢問。我們一路問人，繞了個大彎才找到路，但是找不到這個機構。兩位回教女孩看我四處張望就主動上前幫忙。我的國際電話打不進伯利恆，她們用在地手機幫忙打電話，原來這個機構就在前面 2 分鐘走路距離。太感謝了，她們是學護士的 20 歲女大學生。</p>
+<p>這個機構看起來挺高檔的，因為乾淨有冷氣，可住宿，一晚美金 65 元。Lionie 想要住難民營 Hostel，一晚美金 17 元。我們問好搭 taxi 去難民營 Hostel 的價錢大約 15 NIS 就離開了。</p>
+<p>Lionie 根據書上的推薦，又帶我去吃 Hummus。這個餐廳當然沒有菜單，價錢也是隨他說，詢問過程價錢還會變動。我們很餓，於是用德國／美國標準來衡量，價錢就變得可以接受，相信我們付的價錢是原價 3–5 倍。</p>
+<p>在 Manger Square，Taxi 司機又上來問要不要車，去難民營 Hostel，他開的車資是 60 NIS，很宰人呦！</p>
+<p>在路上逛時看到巴勒斯坦 Taxi 特有車牌，拿相機一照，把司機照出來，他願意 15 NIS 帶我們去難民營 Hostel。平安到達後，我給了 20 NIS。（註：巴勒斯坦私家車牌照；巴勒斯坦 Taxi 牌照不可進入以色列；另有可進入以色列的巴勒斯坦牌照。）</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="license1.jpeg" data-caption="巴勒斯坦私家車牌照。">
+      <img src="license1.jpeg" alt="巴勒斯坦私家車牌照。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="license2.jpeg" data-caption="巴勒斯坦Taxi牌照，不可進入以色列">
+      <img src="license2.jpeg" alt="巴勒斯坦Taxi牌照，不可進入以色列">
+    </button>
+    <button type="button" class="thumb-btn" data-full="license3.jpeg" data-caption="可進入以色列的巴勒斯坦牌照">
+      <img src="license3.jpeg" alt="可進入以色列的巴勒斯坦牌照">
+    </button>
+  </div>
+  <figcaption>"巴勒斯坦私家車牌照。巴勒斯坦Taxi牌照 不可進入以色列。 可進入以色列的巴勒斯坦牌照。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>Check-in 的時候，問 Front Desk 有沒有 “伯利恆 one day tour” 可參加，他說一小時後跟我們說。一小時後沒動靜，我們下樓問，他說還沒消息。我們想用旁邊的電腦，他說三部全壞，可以用 front desk 的。鍵盤是阿拉伯文，很不好用，算了，逛大街吧。難民營 Hostel 旁邊是聯合國辦公室，街上灰濛濛的，房間窗口正對聯合國停車場。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="un.jpeg" data-caption="聯合國停車場。">
+      <img src="un.jpeg" alt="聯合國停車場。">
+    </button>
+  </div>
+  <figcaption>"聯合國停車場。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>回 Hostel 後 front desk 換人，再次詢問 “伯利恆 one day tour”，新 front desk 說等一下有人會來 Hostel，他幫我們問。在房間 Lionie 跟我都覺得不會有人來，也不會有資訊給我們，果不其然！</p>
+<p>懶在床上放空的時候，覺得肩膀很癢，一摸，不得了 7、8 個蟲叮咬的包包，「床上有 bed bug 嗎？」當晚合衣而眠，中夜大腿上也冒出好幾個包包，從下鋪換到上鋪睡，自欺欺人一下，Lionie 完全沒事。</p>
+<p>此時 💯不知道 bed bug 的厲害，還繼續躺。</p>
+
+<h2 id="bet-sep10"><span class="day">2011 年 9 月 10 日</span><br>伯利恆聖誕教堂、市場探險與重返沙漠</h2>
+<p>一大早我們搭 sherut 到 Manger Square，一人 <span class="cost">3 NIS</span>。</p>
+<p>往 Manger Square 方向走，沿路菜販、水果販、雜貨小販都出來了，因為很早沒有觀光客，購物人潮也還沒出現，店家仍在進貨擺攤中。東鑽西鑽，誤打誤撞鑽進了市場（souk）。走著走著被位老先生叫住，讓我們上樓喝阿拉伯咖啡。老先生的咖啡不好喝，一杯 <span class="cost">5 NIS</span>，以容量／原料／口味來評比，比喝星巴克（Starbucks）還貴。但坐在陽台和老先生隨意聊聊，看市場的真實人民生活是我喜歡的旅行經驗。老先生八十多歲，伯利恆土生土長。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="soukteahouse.jpeg" data-caption="Tea House with the Owenr。">
+      <img src="soukteahouse.jpeg" alt="Tea House with the Owner。">
+    </button>
+  </div>
+  <figcaption>"Tea House with the Owner。<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>告辭老先生前往位於 Manger Square 的 visitor center 拿地圖，visitor center 說他們昨天開門的。</p>
+<p>Manger Square 的 Church of the Nativity建於 4 世紀，相傳為耶穌誕生之馬槽原址。教堂的規模精美無法和任何歐洲的教堂比美，但教堂地下室耶穌基督誕生之確實位置有 一 14 角銀星（14-pointed silver star），卻是舉世無雙。</p>
+<p>到達時，地下室正舉行儀式不能進入，朝聖香客十幾人已把入口圍住，Lionie 說他們應是來自蘇俄。不能進入地下室，各自散開閒逛。連著 Church of the Nativity 是 St Catherine’s Church，地下室有一團來自義大利的朝聖香客，由神父帶隊做禮拜。</p>
+
+<p>晃回 Church of the Nativity 時，原來的朝聖香客十幾人已增為幾十人。開放後，大家一湧而上，我在人堆被老太太們當作樓梯扶手，左邊搭一個，右邊攙一個，還要讓路給擠散的老太太找丈夫。最前面的蘇俄朝聖香客趴在 14 角銀星不肯走，虔誠得相當過火，後面的要進去進不去，耶穌看到了應該很感動吧。最後教堂的人員出面勸蘇俄朝聖香客離開，給別人朝聖的機會。這個熱鬧湊得很有趣。我也趴到銀星上，但是不知道該做什麼。像虔誠朝聖香客又親又吻，那個那個那個……做不出來耶！</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="church1.jpeg" data-caption="Church of the Nativity 入口被朝聖香客團團圍住，我圍在第三圈左右。">
+      <img src="church1.jpeg" alt="Church of the Nativity 入口被朝聖香客團團圍住，我圍在第三圈左右。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="star.jpeg" data-caption="14 角銀星（14-pointed silver star）。">
+      <img src="star.jpeg" alt="14 角銀星（14-pointed silver star）。">
+    </button>
+  </div>
+  <figcaption>"Church of the Nativity 入口被朝聖香客團團圍住，我圍在第三圈左右。 14 角銀星（14-pointed silver star）<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>離開教堂時，進入地下室的隊伍快排到教堂入口了。後來在約旦 Petra 遇到去過伯利恆的一個英國人 Patrick。Patrick 沒進地下室，他以為看 14 角銀星要付錢，因為有人接近他並說如果他付 20 英鎊就可帶他走秘密通道不用排隊。</p>
+<p>The Milk Grotto，有特殊風格的教堂。進了一家店，基督教老闆娘，只顧著看報，連我進去付錢買明信片都沒注意。後來有人送來甜點，她就跟我分享，完全不推銷、不拉客，跟 aggressive 的男性店家拉客非常不一樣。我們心甘情願在這家買定價過高的紀念品。</p>
+
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="milkgrotto.jpeg" data-caption="The Milk Grotto的牆。">
+      <img src="milkgrotto.jpeg" alt="The Milk Grotto的牆。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="ladyowner.jpeg" data-caption="老闆娘。">
+      <img src="ladyowner.jpeg" alt="老闆娘。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="soukteaman.jpeg" data-caption="行走的 Tea House - 冷飲 “hora” 一杯 1 NIS。">
+      <img src="soukteaman.jpeg" alt="行走的 Tea House - 冷飲 “hora” 一杯 1 NIS。">
+    </button>
+    <button type="button" class="thumb-btn" data-full="pricklypear.jpeg" data-caption="不知名的果子 - 2026 年 AI 說 這是 仙人掌果（Prickly Pear）。">
+      <img src="pricklypear.jpeg" alt="不知名的果子 - 2026 年 AI 說 這是 仙人掌果（Prickly Pear）。">
+    </button>
+  </div>
+  <figcaption>The Milk Grotto 的 一面牆。 老闆娘 。 行走的 Tea House - 冷飲 “hora”，一杯 1 NIS。 不知名的果子 - 2026 年 AI 說 這是 仙人掌果（Prickly Pear）<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>中午回 souk 解決民生問題，我不要去 Lonely Planet 推薦給觀光客的餐廳被痛宰，也不想再吃 Hummus 和 Falafel，於是和 Lionie 分頭覓食。這時 souk 已非常熱鬧。“hora”，我買一杯 1 NIS。 不知名的果子, 當場切當場吃，好像 5 NIS。有一組攝影人員出現，一看就知道是拍攝旅遊節目的。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="tvshow1.jpeg" data-caption="TV Show Crew。">
+      <img src="tvshow1.jpeg" alt="TV Show crew。">
+    </button>
+  </div>
+  <figcaption>TV Show Crew<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>我沒選餐館，選了個攤販，因為他賣的食物其它地方沒看到有人賣，好像是 Pita Bread 包牛肉，排隊時問前面的人一份多少錢，7 NIS。等我買時就變成一份 10 NIS，小宰可以接受，這是觀光客的原罪；老闆天良發現，最後還是算我本地價 7 NIS。原來不是包牛肉，是包牛內臟，旅行無法補充鐵質，有頭暈現象，吃吃內臟也好。</p>
+<p>Lionie 還想去 Beit Sahour 或參加 Political Tour。被蟲咬了十幾個包包，不想再住 Hostel。到伯利恆的一路上 80% 的找路問路講價都是我，那本德文版的 Lonely Planet 沒啥用處，沒準備地到伯利恆讓人很累，今天就回沙漠。</p>
+<p>Lionie 覺得獨自留在伯利恆有點怕怕，跟我回沙漠就必須放棄週日行程。考慮後跟我回沙漠。下午搭 21 號巴士回耶路撒冷。進入以色列的時候，士兵上車檢查證件，旁邊的私人車有的被士兵翻箱倒櫃。</p>
+<p>耶路撒冷的老城，只跟 Free Tour 看了 2 小時，這次再看仔細點。回教區沒有 Shabbat 因此很熱鬧；基督教區／Holy Sepulchre 有儀式，人也很多。Free Tour 沒有帶我們進教堂，這次要進去看看耶穌受死、埋葬、升天的地方。Lionie 則選擇去 Mount of Olives。</p>
+<p>在老城回教區又遇見早上在伯利恆的攝影小組。
+  <figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="tvshow2.jpeg" data-caption="TV Show Crew。">
+      <img src="tvshow2.jpeg" alt="TV Show Crew。">
+    </button>
+  </div>
+  <figcaption>TV Show Crew<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+  從老城去巴士站，走 Jaffa Gate 出去比較順，手上的地圖太簡化，和實際情形對不起來。有店家問我要去哪，我說 Jaffa Gate，他就帶我到一個巷弄，說巷口的老先生知道路，老先生隨後把我帶進他的店裡，擺明了不是要指路。再問一次「我現在地圖的哪裡？」老先生居然很不高興地說「你不信任我？」。在地圖上指路，需要進你的店鋪嗎？扭頭就走。這次找我最信任的人——觀光客——確定他從 Jaffa Gate 進來。哈利路亞，終於走出大迷宮了。</p>
+<p>在 Jaffa Gate 口有公廁，門口有三個男人抽煙聊天，看到我要進廁所問我要錢，才一轉頭，他就說 “free, you can go”。我是轉身拿錢，不是扭頭要走啦。</p>
+<p>由於 Shabbat，light rail 停駛，耶路撒冷街上連車都沒有，只見許多 Ultra-Orthodox 全家老少大搖大擺走在 light rail 的鐵軌上往 Jaffa Gate 的方向而去，盛裝的還頭戴毛皮帽穿長外套。我想當時的氣溫應該還有個攝氏 28 度吧。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="orthodox.jpeg" data-caption="Ultra-Orthodox。">
+      <img src="orthodox.jpeg" alt="Ultra-Orthodox。">
+    </button>
+  </div>
+  <figcaption>Ultra-Orthodox<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>太陽沒下山，車站門不開，有位年輕男孩 Gal 跟我們一起坐在街邊等。聽他的口音，猜不出打哪兒來。Gal 自行招供，以色列人。後來 Gal 幫我們很大的一個忙：進站後找不到 444 號車，他幫我們問服務處（服務處人員不說英文），服務處說有車 23:58 開，可能沒票了，Gal 要我們趕快到窗口買票。結果我們買到最後 2 張票，如果等上車才買，可能就沒票了。</p>
+<p>一個死寂的耶路撒冷在日落後突然再現人氣，車站裡的 Internet Cafe 滿是年輕學生，廁所大嬸都出現 2個小時 收費。</p>
+<p>2:45 AM 下車，步行 20 分鐘回到沙漠小屋——鬆了口氣。</p>
+
+</div>
+
+<div class="card" id="part5">
+<span class="part-banner">PART V · 義工記 5</span>
+<div class="part-title">以色列 內蓋夫大漠塵沙生態客棧 － 義工記 5/Tsukim</div>
+<p class="note">原文發表時間：2011-09-28, 07:43</p>
+
+<h2 id="tsu-sep11"><span class="day">2011 年 9 月 11 日</span><br>加高兒童遊樂屋屋頂護欄、翻譯網頁與認識 Bedouin</h2>
+<p>今早繼續加高兒童遊樂屋的房頂護欄。Rinat 則為遊樂屋上第三道泥巴。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="mudwall2.jpeg" data-caption="Rinat 為遊樂屋上泥巴">
+      <img src="mudwall2.jpeg" alt="Rinat 為遊樂屋上泥巴">
+    </button>
+  </div>
+  <figcaption>Rinat 為遊樂屋上泥巴<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>本來以為會瞌睡連連，沒想到在烈日下越做越勇。早餐後，到 Rinat 家翻譯 Negev Eco Lodge 的網頁，增加中文和德文。</p>
+<p>Rinat 的電腦說希伯來語，平常我可輕鬆啟動中文輸入系統，希伯來語的電腦由右到左的書寫方式，連猜都不知道從何開始。出動 iPad 2 吧！iPad 2 沒安裝文書處理，直接寫 email，儲存就是 email 給自己。為 "Negev Eco Lodge" 取的中文名字就是「內蓋夫大漠塵沙生態客棧」。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="negev1.jpeg" data-caption="客棧的清晨 6:00，月亮還在">
+      <img src="negev1.jpeg" alt="客棧清晨6點的月亮">
+    </button>
+  </div>
+  <figcaption>客棧清晨 6:00 月亮還在<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>週日是 Rinat 最忙碌的一天，以色列的週日等於我們的週一，堆了兩天的文件、email 等等都要處理。Rinat 的家也是同樣的泥巴生態屋，門從不上鎖，屯墾區很小，沒人偷錢財，Bedouin 只偷建材、太陽能板這類東西。平常開天窗開電扇，所以屋內灰沙很大，但是比 Khan 好一點，因為 4 面還有牆。Khan 是開放式天棚，鍋碗瓢盆永遠覆蓋一層沙，用的時候都要沖一下。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="khankitchen.jpeg" data-caption="Khan － 開放式天棚廚房">
+      <img src="khankitchen.jpeg" alt="Khan 廚房">
+    </button>
+  </div>
+  <figcaption>Khan － 廚房<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>Bedouin 是中東地區的遊牧民族，現在大多都不遊牧所以住房子不住帳篷，很多有職業不再放牧。</p>
+<p>身上的包包又紅、又大、又腫、又癢、又不好、又不能抓，最糟糕的是個數持續增加。是不是錯怪難民營 hostel？它們的床沒跳蚤，問題來自沙漠蚊蟲？Lionie 一個包包也沒有，不可能每張我睡的床都有跳蚤她睡的就沒事？？？？？</p>
+
+<h2 id="tsu-sep12"><span class="day">2011 年 9 月 12 日</span><br>大眾休閒屋頂工程與驢糞黏土手工藝</h2>
+<p>今晨繼續加高大眾休閒屋頂工程。現在大太陽下蓋屋頂不像第一天簡直要虛脫，時間也不再老牛拖車。中午白日夢時間，所有衣服泡熱水，床墊、床單、枕頭拿到屋外曝曬，希望能有效打擊咬我的「不明物」。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="recreationroom.jpeg" data-caption="加高大眾休閒屋頂工程">
+      <img src="recreationroom.jpeg" alt="加高大眾休閒屋頂工程">
+    </button>
+  </div>
+  <figcaption>加高大眾休閒屋頂工程<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>下午 Rinat 覺累，就做門牌、做燭台吧。Rinat 介紹材料時，我差點昏倒還要假裝很鎮靜聽講。原料是「驢糞加黏土」。稻草太長太粗，要處理成極細的纖維做手工藝不實際；食物經過驢胃消化後變成細小纖維，剛好可以拿來做手工藝。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="dunkpoop.jpeg" data-caption="泡水軟化的驢糞黏土材料">
+      <img src="dunkpoop.jpeg" alt="驢糞黏土材料">
+    </button>
+  </div>
+  <figcaption>驢糞<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>剛看到驢糞黏土時還真怕怕，一來它沒有肉食動物排泄物的臭味，二來混了黏土，感覺不一樣。一做就做到太陽下山。</p>
+<p>現在睡覺和衣關門，看看是不是有防蟲效果，屋內熱且悶，但不會睡不著。每天精神放空幹體力活，就算環境惡劣也沒失眠這回事，精神放鬆比安眠藥有效健康。</p>
+
+<h2 id="tsu-sep13"><span class="day">2011 年 9 月 13 日</span><br>沙漠瑜珈日與新志工 Justine</h2>
+<p>今早 8:30 收工，因為是瑜珈日，在沙漠還能做瑜珈——太幸福了！</p>
+<p>下午新志工到，我們一起去車站接人，接到了一個以為只有電影裡才會有的人物，沒想到真實生活真的有這樣的人。</p>
+<p>新志工叫 Justine，來自美國德州的墨西哥猶太人，25 歲，未婚，有一個 7 歲的女兒。她來這不是自願的。家裡有一間 Café 和蛋糕店，幫爸爸管 Café 和蛋糕店，爸爸不付薪水但是負責她一切生活開銷。老爸要把店給她，條件是必須到以色列一年，當義工、自費美金 2000 到軍隊當兵……老爸在幕後操控一切，包括選哪個 volunteer project。她喜歡潛水要去紅海珊瑚保育計畫，老爸說這個聽起來很好玩，不准去，讓她選野生動物保育和我們的生態屋。她討厭動物，所以只好來生態屋。剛到還沒做事就抱怨連連，電影裡才看得到的無知、矛盾、淺薄、自大、虛榮、盲目、不快樂，她身上全部有。</p>
+<p>4:30 PM 她睡覺休息，我們上工。晚飯是我這個無手藝的人燒的，Lionie 找她來吃晚餐，她嚐了一口就無法下嚥；Lionie 不挑能吃下滿滿一盤。這不怪 Justine，她是專業廚子，Café 的廚子不上工時，她就親自披掛上陣，Café 草創之初，她要前面點菜後面燒菜。</p>
+<p>整個晚上就聽她抱怨，內容不記得，只記得她閉不了嘴。她跟 Lionie 住，整晚連續至少 3 小時沒停過，聲音大到傳到我這裡，Lionie 只好到屋外睡覺。</p>
+
+<h2 id="tsu-sep14"><span class="day">2011 年 9 月 14 日</span><br>五金水電行、泰勞採購與確認 Sandfly 咬傷</h2>
+<p>早餐後，Rinat 要放我們在 supermarket 廣場閒逛，自己去購買材料。我主動要求跟班。五金水電行的規模雖然無法跟美國 Home Depot 相比，也麻雀雖小五臟俱全。</p>
+<p>以色列人不願意做太粗重的工作，在沙漠種菜、修路、做建築就必須輸入泰勞，他們有自己的小鎮，仍過泰式生活。每個人都包得密密麻麻只露一雙眼睛。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="taiworkers.jpeg" data-caption="泰勞採購（每個人都包得密密麻麻）">
+      <img src="taiworkers.jpeg" alt="泰勞採購">
+    </button>
+  </div>
+  <figcaption>泰勞採購<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>Rinat 知道我被蟲咬，認為是 sandfly 的傑作，買了一瓶當地人用的防蟲液給我。Wiki（<a href="http://en.wikipedia.org/wiki/Sandfly" target="_blank" rel="noopener">http://en.wikipedia.org/wiki/Sandfly</a>）上面那張 Sandfly bite 照片跟身上的包包相似度高達 95%。 (多年以後才知道 這是 bed bug 的傑作)</p>
+<p>下午在 Rinat 家開始翻譯網站搜尋關鍵字，然後查詢週五到死海的 one day package，包括使用旅館專屬海灘及設備、1 小時按摩、免費使用死海泥及午餐。出動 iPad 2 翻譯，還吃到 Rinat 的阿拉伯餐。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="translate.jpeg" data-caption="在 Rinat 家用 iPad 2 寫 email 翻譯網頁">
+      <img src="translate.jpeg" alt="iPad 2 翻譯網頁與餐點">
+    </button>
+  </div>
+  <figcaption>用 iPad 2 進行中文翻譯<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+<p>Rinat 幫我預購週五及週日的車票。Lionie 則是又想去這，又想玩那，她那本 Lonely Planet 害人不淺。我的 Eyewitness Travel 比較著重文化、歷史，吃喝玩樂的資訊給得很簡單，加上沒有來玩樂的心態，沒有非要去的地方、非要吃的食物、非要玩的名勝。死海是大自然的神奇，才能排上我的行程表。</p>
+<p>Justine 做菜有一套，冰箱打開就有主意，晚餐美味指數上升。</p>
+<p>美國的家庭醫師聽完我的蟲咬過程，讓我開始吃抗生素。出門旅行，她都為我開 Biaxin XL 以防萬一。</p>
+
+<h2 id="tsu-sep15"><span class="day">2011 年 9 月 15 日</span><br>整理小屋、夥伴離開與獨享生態客棧</h2>
+<p>一早起床，就只拜託一件事：「不要讓我倒馬桶」，今天週四是清理小屋日。</p>
+<p>中午 Justine 跟 Rinat 說要離開，這有點違反客棧義工的 policy，但 Justine 是錯誤的人，放在錯誤的地方，對雙方都沒好處，她爹的做法我不贊同。</p>
+<p>下午 Lionie 提早離開搭車南下去紅海浮潛，Justine 北上投奔親戚。我接到緊急命令，Lionie 的小屋要讓出來給客人。Lionie 的行李簡單且整齊，馬上空出小屋進行整理，並 SMS Lionie 她被移到我的小屋，回來別跑錯地方。客棧小屋門上都沒鎖，走錯了會很不好意思。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="changeroom.jpeg" data-caption="整理好的客房 雙人房加床">
+      <img src="changeroom.jpeg" alt="整理好的客房 雙人房加床">
+    </button>
+  </div>
+  <figcaption>整理好的客房 雙人房加床<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>晚上 Rinat 帶我回家上網，幫我打電話給渡假旅館問 one day package。昨晚打電話給渡假旅館，居然沒有一個旅館說英語，要不是被轉來轉去永遠轉不到英文部，就是對話被旅館草草結束。聽起來按摩 package 因週末都客滿。深夜回到客棧，今晚這個客棧屬於我一人。</p>
+
+</div>
+
+<div class="card" id="part6">
+<span class="part-banner">PART VI · 義工記 6</span>
+<div class="part-title">以色列 內蓋夫大漠塵沙生態客棧 － 義工記 6/Shabbat，死海，再會</div>
+<p class="note">原文發表時間：2011-09-30, 01:44</p>
+
+<div class="intro">
+  <strong>整理說明：</strong>本篇已依要求轉為<strong>正體中文</strong>（無簡體字），完整收錄 <strong>9/16/2011–9/18/2011</strong> 的全部內容，並將 7 張照片對應嵌入各段落（點擊縮圖可放大檢視）。
+</div>
+
+<h2 id="ds-sep16"><span class="day">2011 年 9 月 16 日</span><br>死海（Dead Sea）、回鍋義工與客棧夜晚音樂表演</h2>
+<p>死海（Dead Sea），地表最低的湖泊，希伯來語意為鹽海，叫「死海」是因為它的高鹽度使生物無法生存於水中。死海地勢太低，水的唯一出處途徑就是蒸發作用。</p>
+<p>北上 Ein Bokek 的死海公共海灘巴士鄰座是位蘇俄大嬸 Galina，蘇俄又冷又雨，來大太陽的以色列。她說跟團來死海一日遊收費一百多美金，自己遊，來回車費大約 20 美金。</p>
+<p>身上包包太多，怕按摩太刺激越按越癢造成惡化，加上網上評鑑都說 Ein Bokek 的渡假旅館不怎麼樣，打消 one day package 的想法，跟大嬸作伴到公共海灘，互相照料吧。以色列境內只有 2 處公共海灘，Ein Gedi 和 Ein Bokek，Ein Bokek 才有大型渡假旅館。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="deadseabeach.jpeg" data-caption="Ein Bokek 死海公共海灘一景">
+      <img src="deadseabeach.jpeg" alt="Ein Bokek 死海公共海灘">
+    </button>
+    <button type="button" class="thumb-btn" data-full="galina.jpeg" data-caption="海灘基地離水邊只有 200cm — 蘇俄大嬸 Galina">
+      <img src="galina.jpeg" alt="蘇俄大嬸 Galina">
+    </button>
+  </div>
+  <figcaption>Ein Bokek 死海公共海灘與蘇俄大嬸 Galina（基地離水邊只有 200cm）<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>我們海灘基地離水邊只有 200cm！很多人到購物中心買所謂的死海泥巴塗滿全身應景。</p>
+<p>曬曬曬曬，曬到最高點就是下海涼快。水溫很高，至少攝氏 25 度，全無涼爽作用。死海浮力果然神奇名不虛傳，一坐下去就浮起來。身上幾處傷疤好了七七八八，一處新傷是被鹽度高達 30％ 的水告知的，痛！</p>
+<p>浮在死海頭要抬起來不能像手腳完全放鬆，個人感覺頭連抬 10 分鐘有點累。沙灘水底上面白色結晶清晰可見。死海水摸起來有種滑膩的感覺，跟清水不一樣。Galina 和我都預購了南下最後一班 3:35 PM 的票，有 sherut 來叫客但睜著眼睛說瞎話「巴士下午六點才來」，不是每個遊客都能被唬弄的啦。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="deadseeme.jpeg" data-caption="體驗死海神奇浮力">
+      <img src="deadseeme.jpeg" alt="死海浮力體驗">
+    </button>
+    <button type="button" class="thumb-btn" data-full="deadseecrystal.jpeg" data-caption="死海水底清晰可見的白色鹽結晶">
+      <img src="deadseecrystal.jpeg" alt="死海水底白色結晶">
+    </button>
+  </div>
+  <figcaption>體驗死海神奇浮力與水底白色鹽結晶<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>回鍋義工葡萄牙籍 Sonia 今天到並住到我的小屋，二月她和法國籍廚師 Oliver 在客棧做了 3 個月。旺季這週末開始，來來去去的義工對客棧幫助有限，Rinat 雇用 Sonia 和 Oliver 回客棧幫忙，他們已瞭解客棧情況可立刻進入狀況。可惜，以色列海關對一年內第二次入境的觀光客非常嚴格，Oliver 預計前天到，海關拒絕入境，他被當場原機遣返。一般來說，海關給觀光遊客 3 個月滯留期。Sonia 這次入境被深度質問，雖未被當場原機遣返，海關只給她 2 個禮拜的滯留期，她的機票回程是三個月後，她想申請義工簽證。海關在她的電腦資料上寫了很多東西，Sonia 很擔心 2 個禮拜來不及。前面提過的英國人 Patrick，他在海關被帶到小房間重複質問了 2 小時才入境。以色列海關雖是出名的難搞，我入境時，只看到一例，其它人 5 分鐘之內都護照蓋印走人。</p>
+
+<p>Lionie 從紅海回來，整個背曬得通紅無力地躺在小屋。跟我一樣的包包出現在她身上！！！兩腿最為嚴重。終於瞭解這些蟲咬是如何的癢，搬出所有醫療用品能抹能擦的都用了。她覺得是因為躲避 Justine 說話不休的嘴，睡在屋外的結果。</p>
+
+<p>今晚有當地樂團及舞蹈表演，客棧的園丁在樂團專司打擊樂器，園丁太太跳肚皮舞。樂團大多演奏自己的創作。
+  <figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="gardener.jpeg" data-caption="樂團 準備中. 左邊白衣人為客棧園丁">
+      <img src="gardener.jpeg" alt="樂團 準備中. 左邊白衣人為客棧園丁">
+    </button>
+  </div>
+  <figcaption>樂團 準備中. 左邊白衣人為客棧園丁<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+  客人和 Tsukim 附近的當地人坐滿 Khan 裡的「表演廳」，興奮玩樂的小孩子們被趕到 Khan 外繼續造反。免費看無商業觀光色彩的以色列樂團表演視為義工紅利（票價：<span class="cost">35NIS</span>。今天沒開工，付錢買飲料是對當地藝術的支持）。</p>
+
+<p>猶太人在 Diaspora 後分散全世界，回歸巴勒斯坦建國帶回世界各國的飲食音樂文化，因此沒有所謂的猶太食物音樂。一些耳熟能詳的猶太食物大多不是當年從巴勒斯坦帶出去的，而是流浪的猶太人根據當地的食材發展出的飲食。個人感覺，現在以色列的飲食音樂和阿拉伯飲食音樂非常接近。有個打擊樂器很像中國的炒菜鍋，有個樂器演奏方式和聲音像極了中國二胡。中國把從西方傳來的東西都冠個「胡」或「番」，像胡蘿蔔、番茄。中國二胡會不會是絲路傳來的樂器，老祖宗是阿拉伯樂器？？</p>
+
+<p>五金行老闆也來了，老闆兒子說得一口純正英語，原來媽媽是英國人。三個義工累得半死也捨不得離開。午夜表演結束，似乎沒有散場的意思，五金行老闆和幾個兄弟拿起吉他、鼓、小喇叭開始第二攤，我也拿了個鼓跟著玩。他們合作無間不像即興音樂。五金行老闆兒子說，老爸跟一幫兄弟平時會定期聚會練習。</p>
+
+<h2 id="ds-sep17"><span class="day">2011 年 9 月 17 日</span><br>準備早餐、9 號小屋上油與探訪 Arava Valley 保護區</h2>
+<p>今天雖是放假日，因客棧週末全滿，我自願開工分擔工作。一早先清理昨晚表演現場，感謝 Yair 已經清理了大半。然後幫 Rinat 準備客人的早餐。以色列早餐跟我們平常吃的差不多，但多了甜點和現榨果汁。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="guestbreakfast.jpeg" data-caption="豐富的以色列早餐（多了甜點與現榨果汁）">
+      <img src="guestbreakfast.jpeg" alt="以色列早餐">
+    </button>
+    <button type="button" class="thumb-btn" data-full="no9.jpeg" data-caption="為施工中的 9 號小屋內部泥牆及屋頂木樑上油">
+      <img src="no9.jpeg" alt="9號小屋上油">
+    </button>
+  </div>
+  <figcaption><strong>照片 #5–#6</strong> — 豐富的以色列早餐與 9 號小屋內部上油<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<p>下午獨自繼續為施工中的 9 號小屋內部完成上油，泥牆及屋頂木樑都要上。近傍晚客棧清閒下來，Rinat 帶我們探訪 Arava Valley 車輛不可進入的保護區，介紹植物地形，太陽下山後才回到 Khan。</p>
+<figure class="photo-box">
+  <div class="thumb-row">
+    <button type="button" class="thumb-btn" data-full="aravavalley.jpeg" data-caption="探訪 Arava Valley 車輛不可進入的保護區">
+      <img src="aravavalley.jpeg" alt="Arava Valley 保護區合照">
+    </button>
+  </div>
+  <figcaption><strong>照片 #7</strong> — 探訪 Arava Valley 保護區<span class="expand-hint">（點擊放大）</span></figcaption>
+</figure>
+
+<h2 id="ds-sep18"><span class="day">2011 年 9 月 18 日</span><br>告別大漠塵沙生態客棧，過邊界前往約旦</h2>
+<p>結束 2 週義工生活，南下過邊界到約旦。再見，大漠塵沙生態客棧；再見，以色列。</p>
+
+<h2 id="source">原文出處</h2>
+<p>原文載於：背包客棧自助旅行論壇。</p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=539360" target="_blank" rel="noopener">開啟原始文章：以色列 內蓋夫大漠塵沙生態客棧 － 義工記 1/臺拉維夫</a></p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=539376" target="_blank" rel="noopener">開啟原始文章：以色列 內蓋夫大漠塵沙生態客棧 － 義工記 2/耶路撒冷</a></p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=539894#post3301652" target="_blank" rel="noopener">開啟原始文章：以色列 內蓋夫大漠塵沙生態客棧 － 義工記 3/到達目的地 開工</a></p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=540009#post3302368" target="_blank" rel="noopener">開啟原始文章：大漠塵沙生態客棧 － 義工記 4/放假，伯利恆</a></p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=540737" target="_blank" rel="noopener">開啟原始文章：以色列 內蓋夫大漠塵沙生態客棧 － 義工記 5/Tsukim</a></p>
+<p><a href="https://www.backpackers.com.tw/forum/showthread.php?t=541678#post3310207" target="_blank" rel="noopener">開啟原始文章：以色列 內蓋夫大漠塵沙生態客棧 － 義工記 6/Shabbat，死海，再會</a></p>
+<p class="note">整理備註：本頁已依要求全數轉為正體中文（無簡體字），並保留與 <code>EcuadorGP-v1</code> 相同的字體、配色（<code>#1b3a28</code>）、寬版版面（<code>1200px</code>）及點擊放大燈箱樣式。</p>
+<p><a href="#top">回到頁首 ↑</a></p>
+</div>
+</main>
+<footer>© 本頁為個人閱讀整理版；本頁為AI輔助重新生成並潤飾 2026 Dec 20 - 21。 主要障礙： 照片連結 必須手動。</footer>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="放大檢視照片">
+  <button type="button" class="lightbox-close" id="lbClose" aria-label="關閉">&times;</button>
+  <img id="lbImg" src="" alt="">
+  <div id="lbCaption" class="lightbox-caption"></div>
+</div>
+
+<script>
+  function updateScrollOffset() {
+    const nav = document.querySelector('nav');
+    if (!nav) return;
+    const offset = nav.offsetHeight + 16 + 'px';
+    document.documentElement.style.scrollPaddingTop = offset;
+    document.querySelectorAll('h2[id], .card[id]').forEach(el => {
+      el.style.scrollMarginTop = offset;
+    });
+  }
+  window.addEventListener('load', updateScrollOffset);
+  window.addEventListener('resize', updateScrollOffset);
+
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  const lbCaption = document.getElementById('lbCaption');
+  const lbClose = document.getElementById('lbClose');
+
+  document.querySelectorAll('.thumb-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = btn.dataset.caption || '';
+      lbCaption.textContent = btn.dataset.caption || '';
+      lb.classList.add('open');
+    });
+  });
+
+  function closeLightbox() {
+    lb.classList.remove('open');
+    lbImg.src = '';
+  }
+
+  lbClose.addEventListener('click', closeLightbox);
+  lb.addEventListener('click', e => {
+    if (e.target === lb) closeLightbox();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && lb.classList.contains('open')) closeLightbox();
+  });
+</script>
+</body>
+</html>
