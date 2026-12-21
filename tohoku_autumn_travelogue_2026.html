@@ -206,9 +206,15 @@
   /* Keyword Pills Grid */
   .lexicon-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1rem;
     margin: 1.35rem 0 2.25rem;
+  }
+
+  @media (max-width: 640px) {
+    .lexicon-grid {
+      grid-template-columns: 1fr;
+    }
   }
 
   .lexicon-item {
@@ -467,6 +473,45 @@
       padding: 3rem 0.75rem 2.5rem;
     }
   }
+  /* Japanese poem with Romaji underneath */
+.poem-romaji-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    column-gap: 0.45em;
+    row-gap: 0.65em;
+    line-height: 1.5;
+}
+
+.poem-romaji-unit {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.poem-romaji-unit .jp {
+    font-size: 1.18rem;
+    color: var(--ink-main);
+}
+
+.poem-romaji-unit .romaji {
+    font-family: Arial, sans-serif;
+    font-size: 0.72rem;
+    color: var(--maple-red);
+    letter-spacing: 0.01em;
+    line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+    .poem-romaji-line {
+        column-gap: 0.35em;
+    }
+
+    .poem-romaji-unit .romaji {
+        font-size: 0.68rem;
+    }
+}
 </style>
 </head>
 <body>
@@ -509,14 +554,89 @@
     <h2>序章：時間的旅人，與一場如錦緞般的紅葉狩</h2>
     <p>日本全國共有 <strong>47 個都道府縣</strong>（1 都：東京都、1 道：北海道、2 府：大阪府與京都府，以及 43 縣）。這趟為期七天的旅程，自關東地方北部的 <strong>茨城縣</strong> 啟程，一路北上縱貫本州東北六縣中的五縣（福島 、宮城、岩手、秋田、青森）。東北因緯度較高、向來是日本秋季紅葉狩的熱門路線。</p>
 
-    <div class="poem-card">
+   <div class="poem-card" style="background:#f4f7f4; border-color:#d5e0d7;">
       <div class="poem-title">跨時空的旅人對話：李白與松尾芭蕉</div>
       <div class="poem-verse">
-        「月日は百代の過客にして、行きかふ年もまた旅人なり。」<br>
-        <span style="font-size:1.02rem; color:var(--ink-sub);">—— 松尾芭蕉（1644–1694）《奧之細道》/ Oku no Hosomichi 開篇名句</span>
+        <div class="poem-romaji-line">
+
+    <span class="poem-romaji-unit">
+        <span class="jp">月日</span>
+        <span class="romaji">Tsukihi</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">は</span>
+        <span class="romaji">wa</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">百代</span>
+        <span class="romaji">hakutai</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">の</span>
+        <span class="romaji">no</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">過客</span>
+        <span class="romaji">kakaku</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">にして、</span>
+        <span class="romaji">ni shite,</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">行きかふ</span>
+        <span class="romaji">yukikau</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">年</span>
+        <span class="romaji">toshi</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">も</span>
+        <span class="romaji">mo</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">また</span>
+        <span class="romaji">mata</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">旅人</span>
+        <span class="romaji">tabibito</span>
+    </span>
+
+    <span class="poem-romaji-unit">
+        <span class="jp">なり。</span>
+        <span class="romaji">nari.</span>
+    </span>
+
+</div>
+        <span style="font-size:1.02rem; color:var(--ink-sub);">—— 松尾芭蕉（江戶時代 1644–1694）《奧之細道》(Oku no Hosomichi) 開篇名句</span>
       </div>
       <p class="poem-note">
         俳聖<strong>松尾芭蕉</strong> （Matsuo Bashō）在元祿時期踏上通往東北深處的幽僻小路，寫下不朽遊記《奧之細道》。這句「日月乃百代過客，往而復返的歲月亦為旅人」，正與唐代詩人李白《春夜宴從弟桃花園序》中「夫天地者，萬物之逆旅也；光陰者，百代之過客也」遙相呼應。我們每個人都是時間旅途中的過客，而秋天的這七天，便是為山林停駐的一首俳句。
+      </p>
+      <br>
+      <p>
+
+        <div class="poem-verse">
+<strong>「夫天地者，萬物之逆旅也；光陰者，百代之過客也</strong>。 <br>
+而浮生若夢，為歡幾何？古人秉燭夜遊，良有以也。況陽春召我以煙景，大塊假我以文章。<br>
+會桃花之芳園，序天倫之樂事。群季俊秀，皆為惠連；吾人詠歌，獨慚康樂。<br>
+幽賞未已，高談轉清。開瓊筵以坐花，飛羽觴而醉月。不有佳作，何伸雅懷？如詩不成，罰依金谷酒數。」<br>
+<span style="font-size:1.02rem; color:var(--ink-sub);">—— 李白（唐 701–762 年）《春夜宴從弟桃花園序》</span>
+</div>
+<br>
+李白把時間比喻成旅人；芭蕉則把日月與歲月都看作旅人，並進一步把自己的人生也視為一場旅行。
       </p>
     </div>
 
@@ -524,7 +644,7 @@
       <div class="poem-title">行程詩眼：王維《山居秋暝》</div>
       <div class="poem-verse">
         空山新雨後，天氣晚來秋。<strong>明月松間照，清泉石上流。</strong><br>
-        竹喧歸浣女，蓮動下漁舟。隨意春芳歇，王孫自可留。
+        竹喧歸浣女，蓮動下漁舟。隨意春芳歇，王孫自可留。 （浣 ㄏㄨㄢˋ）
       </div>
     </div>
 
@@ -533,7 +653,15 @@
         <h3>紅葉狩</h3>
         <span class="ruby-sub">Mo-mi-ji-ga-ri/も・み・じ・が・り</span>
         <p>「山野に紅葉をたずねて観賞すること」，也就是到山野尋訪、欣賞秋季變色的葉子.<br>
-          「狩」本意為狩獵，古代日本貴族將入山尋訪秋葉比喻為「狩獵美景」的雅趣。泛指到山林、庭園或風景名勝，欣賞秋天變色的樹葉，不只限於紅色的楓葉</p>
+          「狩」本意為狩獵，古代日本貴族將入山尋訪秋葉比喻為「狩獵美景」的雅趣。泛指到山林、庭園或風景名勝，欣賞秋天變色的樹葉，不只限於紅色的楓葉 泛指秋季所</p>
+      </div>
+      <div class="lexicon-item">
+        <h3>🍁 旅遊小筆記</h3>
+        <h4>日文「紅葉（こうよう）」vs「紅葉（もみじ）」</h4>
+      <p>「紅葉名所」（紅葉の名所， こうよう の めいしょ / Kōyō no Meisho）: 指「觀賞秋天紅葉的著名景點」或「賞楓勝地」. <br>
+        「紅葉（こうよう） 泛指秋季所有樹葉轉紅、轉黃的景觀（包含楓樹、銀杏、山毛櫸等）</p>
+      <p>
+        若特指掌狀葉片的「楓葉」，日文則讀作 <strong>もみじ（Momiji）</strong>。了解這個小區別，下次在秋日造訪日本名園時，更能體會日本人對四季色彩細膩入微的鑑賞力泛指秋季所</p>
       </div>
       <div class="lexicon-item">
         <h3>錦秋</h3>
@@ -597,9 +725,9 @@
     </div>
 
     <div class="narrative">
-      <p>準時從水戶出發，參觀 <strong>常陸海濱公園</strong>（<a class="ext-link" href="https://www.hitachikaihin.jp/foreign-language/tw/tw.html">Hitachi Seaside Park</a>）。原本每逢 10 月上旬至下旬，見晴之丘/Miharashi no Oka 會有約 4 萬株圓滾滾的<strong>掃帚草（Kochia / 波波草）</strong>由翠綠漸變為金紅與茶金，可惜今年 <strong>11/04 已經全部剪除謝幕</strong>，無緣看到成片波波草的壯闊。我們搭上<strong>遊園火車</strong>繞行園區一圈，車上播放著日文解說，聽不懂說了什麼，就隨意看看。上火車前，大家在玫瑰花園 照像，下火車後，集合離開前 <strong>曹先生夫婦</strong> 買了香味四溢的 烤地瓜請大家品嚐，好甜。午餐在傳統日式料理店<strong>「白仙」</strong>享用，穿拖鞋，脫拖鞋，換拖鞋... 好像回到 豐原婆婆家。</p>
+      <p>準時從水戶出發，參觀 <strong>常陸海濱公園</strong>（<a class="ext-link" href="https://www.hitachikaihin.jp/foreign-language/tw/tw.html">Hitachi Seaside Park</a>）。原本每逢 10 月上旬至下旬，見晴之丘(Miharashi no Oka) 會有約 4 萬株圓滾滾的<strong>掃帚草（Kochia / 波波草）</strong>由翠綠漸變為金紅與茶金，可惜今年 <strong>11/04 已經全部剪除謝幕</strong>，無緣看到成片波波草的壯闊。我們搭上<strong>遊園火車</strong>繞行園區一圈，車上播放著日文解說，聽不懂說了什麼，就隨意看看。上火車前，大家在玫瑰花園 照像，下火車後，集合離開前 <strong>曹先生夫婦</strong> 買了香味四溢的 烤地瓜請大家品嚐，好甜。午餐在傳統日式料理店<strong>「白仙」</strong>享用，穿拖鞋，脫拖鞋，換拖鞋... 好像回到 豐原婆婆家。</p>
       <p>聽不懂遊園火車日文解說，下載 即時翻譯App 以備不時之需。</p>
-      <p>午後進入 <strong>福島縣 磐城市</strong> / Fukushima-ken Iwaki-shi，先造訪建於西元 1160 年（平安時代末期）的<strong>願成寺・白水阿弥陀堂</strong> （白水阿彌陀堂 しらみずあみだどう Shiramizu Amidado）— 福島縣內唯一的<a class="ext-link" href="https://kunishitei.bunka.go.jp/heritage/detail/102/204">國寶建造物</a>。白水阿彌陀堂內部禁止攝影，我跟參訪遊客同跪坐堂內聆聽日文解說並使用iPhone即時翻譯App(s)， App(s) deplay 加上  free-trial 容量限制，效果不理想。<br>
+      <p>午後進入 <strong>福島縣 磐城市</strong> (Fukushima-ken Iwaki-shi)，先造訪建於西元 1160 年（平安時代末期）的<strong>願成寺・白水阿弥陀堂</strong> （白水阿彌陀堂 しらみずあみだどう Shiramizu Amidado）— 福島縣內唯一的<a class="ext-link" href="https://kunishitei.bunka.go.jp/heritage/detail/102/204">國寶建造物</a>。白水阿彌陀堂內部禁止攝影，我跟參訪遊客同跪坐堂內聆聽日文解說並使用iPhone即時翻譯App(s)， App(s) deplay 加上  free-trial 容量限制，效果不理想。<br>
       牆上畫作因堂內光線不好，看不清楚 。</p>
       <p>
      堂內 須彌壇上 中央爲阿彌陀三尊， 前方左右兩側分別安置 持國・多聞 兩尊護法神像:<br>
@@ -610,12 +738,12 @@
       多聞天王立像</p>
       <div class="poem-card" style="background:#f4f7f4; border-color:#d5e0d7;">
       <div class="poem-title">擷取 即時翻譯App 的一段 日文解說 內容挺有趣的</div>
-      <div class="poem-verse">菩薩像前左側的<strong>多聞天王</strong>雙眼大大張開，是一身武人形象，雙腳踩踏天邪鬼，威風凜凜地護持著後面的三尊。
-      </div>
+    菩薩像前左側的<strong>多聞天王</strong>雙眼大大張開，是一身武人形象，雙腳踩踏天邪鬼，威風凜凜地護持著後面的三尊。
+
     </div>
-      <p>黃昏來到福島縣 本宮市(Motomiya-shi) 的<strong>「蛇の鼻」</strong> (Ja no Hana) (花與歷史之鄉 <a class="ext-link" href="https://janohana.com/zh-hant/">蛇之鼻</a> / <a class="ext-link" href="https://www.audiotour.jp/player/basic_blk/01.html?mcode=janohana">AudioTour</a>, the tour only work when open from iPhone）。先到 國家登錄有形文化財，<strong>「蛇の鼻御殿」</strong>  (<a class="ext-link" href="https://janohana.com/goten/">蛇之鼻御殿</a>），沒日幣現金，用美金購買了蛇的護身符。<br>
+      <p>黃昏來到福島縣 本宮市(Motomiya-shi) 的<strong>「蛇の鼻」</strong> (Ja no Hana) (花與歷史之鄉 <a class="ext-link" href="https://janohana.com/zh-hant/">蛇之鼻</a> / <a class="ext-link" href="https://www.audiotour.jp/player/basic_blk/01.html?mcode=janohana">AudioTour</a>, the tour only work when open from iPhone）。先到 國家登錄有形文化財，<strong>「蛇の鼻御殿」</strong> (じゃのはなごてん / Ja no Hana Goten)  (<a class="ext-link" href="https://janohana.com/goten/">蛇之鼻御殿</a>），沒日幣現金，用美金購買了蛇的護身符。<br>
         參觀完御殿，燈光已開啟 (2026.11.7 - 11.23，16:30～19:30 園內紅葉點燈)，燈效下的秋葉，色彩層次變得更加出色；驚喜看見戴上2隻眼睛被修剪成<strong>❤️ 形狀的波波草</strong>。</p>
-      <p>夜宿飯坂的<strong>穴原溫泉 吉川屋</strong>，穿上溫泉旅館提供美麗的綠色<strong>浴衣</strong>與外套享用<strong>会席料理</strong> 總料理長 大右 博幸。當晚和小阿姨一起泡溫泉。</p>
+      <p>夜宿飯坂的<strong>穴原温泉 吉川屋</strong> (Anabara Onsen Yoshikawaya)，穿上溫泉旅館提供美麗的綠色<strong>浴衣</strong>與外套享用<strong>会席料理</strong> 總料理長 大右 博幸。當晚和小阿姨一起泡溫泉。</p>
     </div>
 
     <div class="cultural-note">
@@ -653,27 +781,27 @@
   <article id="day3" class="day-section">
     <div class="day-header">
       <span class="day-tag">DAY 3 · 2026/11/08 (週日)</span>
-      <h2>秋彩風物詩：宮城 瑞嚴寺、円通院枯山水、達谷窟毘沙門堂・岩面大佛 與 佳松園的浴衣海報夜</h2>
-      <div class="day-route">飯坂 ➔ 松島・円通院 ➔ 平泉・達谷窟毘沙門堂 ➔ 岩手花卷溫泉・佳松園</div>
+      <h2>秋彩風物詩：宮城 瑞嚴寺、円通院枯山水、達谷窟毘沙門堂・岩面大佛 與 <font color="#C9A227">佳松園 的浴衣海報夜</font></h2>
+      <div class="day-route">飯坂 ➔ 松島・円通院 ➔ 平泉・達谷窟毘沙門堂 ➔ <font color="#C9A227">岩手花卷溫泉・佳松園</font></div>
     </div>
 
     <div class="narrative">
-      <p>今日一路北行跨越宮城縣與岩手縣 (Miyagi-ken 和 Iwate-ken)。上午先往宮城縣松島 瑞巖寺。311 大地震引發的海嘯襲擊松島灣時，由於灣內兩百多座島嶼起到了天然防波堤的作用，削弱了海浪的威力。海水一路湧入瑞巖寺的表參道，最終在距離本堂不遠的參道中段停了下來。寺方在海水停止處設立了「<strong>3.11津波到達地点</strong>」木牌，作為災難記憶的見證<br>
-        海嘯雖然沒有沖毀國寶級的本堂與庫裏建築，但倒灌的海水帶來的嚴重鹽害，導致表參道兩旁數百年歷史的古杉樹大量枯死。為了安全與重整，寺方最終砍伐了約 300 至 400 棵受損的百年老杉，使原本濃密遮天的參道變得開闊許多，只剩下少數在海嘯到達點後方（較高處）的巨杉依然挺拔。</p>
+      <p>今日一路北行跨越宮城縣與岩手縣 (Miyagi-ken 和 Iwate-ken)。上午先往宮城縣松島 瑞巖寺 (Miyagi-ken Matsushima Zuiganji)。311 大地震引發的海嘯襲擊松島灣時，由於灣內兩百多座島嶼起到了天然防波堤的作用，削弱了海浪的威力。海水一路湧入瑞巖寺的表參道，最終在距離本堂不遠的參道中段停了下來。寺方在海水停止處設立了「<strong>3.11津波到達地点</strong>」木牌，作為災難記憶的見證. (津波: Tsunami)<br>
+        海嘯雖然沒有沖毀國寶級的本堂與庫裏建築，但倒灌的海水帶來的嚴重鹽害，導致表參道 (Omotesandō) 兩旁數百年歷史的古杉樹大量枯死。為了安全與重整，寺方最終砍伐了約 300 至 400 棵受損的百年老杉，使原本濃密遮天的參道變得開闊許多，只剩下少數在海嘯到達點後方（較高處）的巨杉依然挺拔。</p>
      <p>
-      然後參觀 日本三景之一的伊達光宗的菩提寺——<strong>円通院</strong>（<a class="ext-link" href="https://www.entuuin.or.jp">圓通院</a> <a class="ext-link" href="https://www.entuuin.or.jp">Entsuin</a>）。入口處的<strong>枯山水庭園</strong>是熱門拍照打卡點，以白砂與岩石勾勒出沉靜意象；「三慧殿」供奉仙台藩祖伊達政宗的嫡孫伊達光宗。 </p>
+      然後參觀 日本三景之一的伊達光宗的菩提寺——<strong>円通院</strong>（<a class="ext-link" href="https://www.entuuin.or.jp">圓通院</a> <a class="ext-link" href="https://www.entuuin.or.jp">Entsuin</a>）。入口處的<strong>枯山水庭園</strong>是熱門拍照打卡點，以白砂與岩石勾勒出沉靜意象；「三慧殿」供奉仙台藩祖伊達政宗的嫡孫伊達光宗。 (枯山水: Karesansui)</p>
       <p>
       大寶購買了福島縣非常有代表性的傳統玩具 「赤牛」 赤べこ（あかべこ／Akabeko）。
-      我則在海邊閒晃時看見遠處 紅色的 <strong>福浦橋</strong> 跨海連結海岸和海上的島，決定一探究竟快速向前邁進，上橋需要收費+時間不夠=返回遊覽車。  <br>
+      我則在海邊閒晃時看見遠處 紅色的 <strong>福浦橋</strong> (Fukuura-bashi) 跨海連結海岸和海上的島，決定一探究竟快速向前邁進，上橋需要收費+時間不夠=返回遊覽車。  <br>
        <br>
 喜多方拉麵（喜多方ラーメン／きたかたラーメン）是福島縣的代表性美食,喜多方拉麵的湯底通常以豬骨和小魚乾（煮干し）為基礎，也有使用雞骨、昆布等食材的店家。<br>
 宮城縣，尤其是仙台市的代表性美食 為 牛舌料理（牛タン料理／ぎゅうたんりょうり）
   </p>
-      <p>下午進入岩手縣<a class="ext-link" href="https://hiraizumi.or.jp/heritage/">平泉</a>，參看 外有三層「鳥居」- 嵌在峭壁岩窟中的 <strong><a class="ext-link" href="http://www.iwayabetto.com/top.html">達谷窟毘沙門堂</a></strong>, 建築蓋在朱紅色的高大柱子上，是仿效 京都清水寺「舞台式」建築，高懸於岩壁之上；左邊高大石壁上有天然形成的頭像，是著名的 <strong>「岩面大佛」（磨崖仏）</strong> (<a class="ext-link" href="https://aitrec.jp/TagengoPJ/Iwate/VR/takkoku/takkoku.html">岩面大佛</a> 磨崖佛)。一開始 找不到大佛的真容，拍照 > 放大照片 > 指認 鼻子 眼睛 > 搞定。</p>
-      <p>「蝦蟆ヶ池」(蝦蟇池）中心的小島上有座「弁天堂」(辨天堂) 是大家拍照打卡的景點。據說 這裡是 不歡迎情侶的蝦蟇ヶ池 </p>
-      <p>傍晚抵達接待過日本皇室的<strong>花卷溫泉 佳松園</strong>。回東京前沒有太多採購機會，晚餐前佳松園貼心派了小巴士載我們到<strong>鶴羽藥妝（Tsuruha Drug）</strong>補貨。小阿姨的 化妝水失蹤，我需要「小粉紅」(日本的產品名稱是「スルーベール」, Surūbēru)，<a class="ext-link" href="https://cn.mimaki-family.com/item/detail?item_prefix=TF&item_code=160494&item_branch=002">表飛鳴</a> (新ビオフェルミンSプラス錠).... 店內說國語的藥劑師 幫忙挑選 威力強大的小粉紅 和解說用法；因當場開封服用，不能退稅 需另外結帳 (剛開始 不知道有說中文店員，對著年輕女店員說 toilet 指指屁屁 作微蹲狀，她直接把我帶到 廁所去. 這個動作真的像是 找廁所 不是 買藥)。</p>
+      <p>下午進入岩手縣<a class="ext-link" href="https://hiraizumi.or.jp/heritage/">平泉</a>，參看 外有三層「鳥居」(とりい / Torii) - 嵌在峭壁岩窟中的 <strong><a class="ext-link" href="http://www.iwayabetto.com/top.html">達谷窟毘沙門堂</a></strong> (Takkoku no Iwaya Bishamondō), 建築蓋在朱紅色的高大柱子上，是仿效 京都清水寺「舞台式」建築，高懸於岩壁之上；左邊高大石壁上有天然形成的頭像，是著名的 <strong>「岩面大佛」（がんめん だいぶつ / Ganmen Daibutsu）</strong> (<a class="ext-link" href="https://aitrec.jp/TagengoPJ/Iwate/VR/takkoku/takkoku.html">岩面大佛</a>)。一開始 找不到大佛的真容，拍照 > 放大照片 > 指認 鼻子 眼睛 > 搞定。 (清水寺: Kiyomizu-dera)</p>
+      <p>「蝦蟆ヶ池」(蝦蟇池 / がまがいけ / Gamagaike）中心的小島上有座「弁天堂」(辨天堂 Bentendō) 是大家拍照打卡的景點。據說 這裡是 不歡迎情侶的蝦蟇ヶ池 </p>
+      <p>傍晚抵達接待過日本皇室的<strong><font color="#C9A227">花卷溫泉 佳松園</font></strong> (Hanamaki Onsen, かしょうえん/Kashōen)。回東京前沒有太多採購機會，晚餐前佳松園貼心派了小巴士載我們到<strong>鶴羽藥妝（Tsuruha Drug）</strong>補貨。小阿姨的 化妝水失蹤，我需要「小粉紅」(日本的產品名稱是「スルーベール」, Surūbēru)，<a class="ext-link" href="https://cn.mimaki-family.com/item/detail?item_prefix=TF&item_code=160494&item_branch=002">表飛鳴</a> (新ビオフェルミンSプラス錠).... 店內說國語的藥劑師 幫忙挑選 威力強大的小粉紅 和解說用法；因當場開封服用，不能退稅 需另外結帳 (剛開始 不知道有說中文店員，對著年輕女店員說 toilet 指指屁屁 作微蹲狀，她直接把我帶到 廁所去. 這個動作真的像是 找廁所 不是 買藥)。</p>
       <p>
-        房間提供的浴衣太普通，採購完畢 到 佳松園Lobby 各自挑選浴衣；晚間在寬敞氣派的大宴會場享用奢華的<strong>会席料理</strong> (贅沢な会席料理/ぜいたくな かいせきりょうり), 次日早餐同樣也是奢華会席料理，Menu 上都有料理長 <strong>市川 慶</strong> 的蓋章。大宴會場 浴衣合照隊形 按插花原理站位，效果就像<strong>韓劇海報</strong>！,</p>
+        房間提供的浴衣太普通，採購完畢 到 佳松園 Lobby 各自挑選浴衣；晚間在寬敞氣派的大宴會場享用奢華的<strong>会席料理</strong> (贅沢な会席料理/ぜいたくな かいせきりょうり/Zeitaku na kaiseki ryōri), 次日早餐同樣也是奢華会席料理，Menu 上都有料理長 <strong>市川 慶</strong> 的蓋章。大宴會場 浴衣合照隊形 按插花原理站位，效果就像<strong>韓劇海報</strong>！,</p>
         <p>佳松園的湯泉<strong>人很少</strong>，當晚和第二天清晨連泡2次</p>
     </div>
 
@@ -683,7 +811,7 @@
         <li><strong>枯山水</strong> 枯山水（かれせんずい/Karesansui）是日本式寫意園林。由细沙碎石鋪地，加上叠放有致的石组所構成的縮微式園林景觀，偶爾也包含苔藓、草坪或其他自然元素。枯山水并没有水景，其中的“水”通常由砂石表现，而“山”通常用石塊表现。有時在沙子的表面畫上纹路来表现水的流动。</li>
         <li><strong>松島</strong> 並非單一一座島嶼，而是指松島灣及其沿岸地區，因灣內散布著約 260 座長滿黑松與紅松的大小島嶼而得名</li>
         <li><strong>表參道</strong>（日語：表参道／おもてさんどう，Omotesandō）是指前往神道教神社的「正面參拜道路」</li>
-        <li><strong>鳥居與山門：</strong>日本神道教神社的入口標誌稱為<strong>「鳥居」</strong>，象徵區隔神域與人間；而佛教寺院的山門或正門入口建築則稱為<strong>「山門」</strong>（因古寺多建於山林之間）。</li>
+        <li><strong>鳥居與山門：</strong>日本神道教神社的入口標誌稱為<strong>「鳥居」</strong> (とりい / Torii)，象徵區隔神域與人間；而佛教寺院的山門或正門入口建築則稱為<strong>「山門」</strong>（ さんもん / Sanmon 因古寺多建於山林之間）。</li>
         <li><strong>北方守護神毘沙門天：</strong><strong>毘沙門天</strong>（ㄆㄧˊ ㄕㄚ ㄇㄣˊ ㄊㄧㄢ，梵文 Vaiśravaṇa，又稱多聞天）是佛教四大天王之一，負責守護北方（其餘三位為東方持國天、南方增長天、西方廣目天）。寺院中的毘沙門天多身穿盔甲、腳踩邪鬼，一手托<strong>寶塔</strong>象徵守護佛法，一手持<strong>長槍或三叉戟</strong>降伏邪魔；在日本民間更名列「七福神」之一，象徵戰勝厄運與財運福德。</li>
       </ul>
     </div>
@@ -712,28 +840,66 @@
     </div>
 
     <div class="narrative">
-      <p>在佳松園享用附有料理長蓋章的奢華会席料理早餐時，小粉紅發作，因為房間太遠 - 馬上入女湯處理，好險!<br>
-        上午帶點小雨、氣溫有些低，為了 「抱返り渓谷」健行（<a class="ext-link" href="https://akita-fun.jp/spots/14">抱返溪谷</a>）出動 雪衣和馬丁靴！<br>
+      <p>在 <strong><font color="#C9A227">佳松園</font></strong> 享用附有料理長蓋章的奢華会席料理早餐時，小粉紅發作，因為房間太遠 - 馬上入女湯處理，好險!<br>
+        上午帶點小雨、氣溫有些低，為了 「抱返り渓谷」健行（<a class="ext-link" href="https://akita-fun.jp/spots/14">抱返溪谷</a> だきがえりけいこく / da-ki-ga-e-ri　ke-i-ko-ku）出動 雪衣和馬丁靴！<br>
         <br>
-        今天進入秋田縣。上午先前往被譽為「東北小京都」的<strong>角館</strong>，參觀最具代表性的武士宅邸之一 <strong>「<a class="ext-link" href="http://www.samuraiworld.com">青柳家</a>」</strong>。大家都在青柳家買紀念品，我的是 明信片。 </p>
+        今天進入秋田縣 （あきたけん / Akita-ken）。上午先前往被譽為「東北小京都」的<strong>角館</strong> (かくのだて / Kakunodate)，參觀最具代表性的武士 (Bushi) 宅邸之一 <strong>「<a class="ext-link" href="http://www.samuraiworld.com">青柳家</a>」</strong> (Aoyagi-ke)。大家都在青柳家買紀念品，我的是 明信片。 </p>
         
-        <p>花相當多時間在 青柳家 （我和小阿姨應該是最後出來的團員） + 小雨 + 遊客很多 = 未能享受「散策」。去集合地點 角館樺細工傳承館 避雨避寒休息去了。大寶買了 角館必吃的特色冰淇淋 <strong>醬油淇淋</strong>，但不記得滋味了。</p>
-        <p>前往午餐（根據記憶和走去角館郵便局的路線，應該是「料亭 川竹（りょうてい かわたけ）」）途經郵便局，餐後告知阿偉先行離開 買郵票去。郵便局 貨架上居然有 大白菜等蔬果。我前面只有一位 灰髮阿巴桑 動作超級超級慢，把一堆零錢 散放在 counter, 一個一個的慢慢數 不知大嬸要拖多久 好緊張喔。等待時 對郵便局 年輕服務小姊姊 指著明信片說 stamp，  服務小姊姊 客氣的讓我等 ... 買了2張 100日圓郵票(寄一張國際明信片 100日圓)，趕快歸隊。</p>
-      <p>下午轉往素有「東北耶馬溪」美譽的<strong>抱返溪谷</strong> 健行 — 抱返溪谷位於秋田縣 的角館町 溪水是青綠 碧綠的 跟海水很不一樣。當天 沿著溪畔步道前行，飄著小雨仍須打傘，沿途看到熊鈴 會大聲敲打 過過「驚熊癮」。順利、平安地到達 目的地-瀑布 拍個照 打個卡 完成溪谷健後折返出發原點。</p>
+        <p>花相當多時間在 青柳家 （我和小阿姨應該是最後出來的團員） + 小雨 + 遊客很多 = 未能享受「散策」(Sansaku)。去集合地點 角館樺細工傳承館 避雨避寒休息去了。大寶買了 角館必吃的特色冰淇淋 <strong>醬油淇淋</strong>，但不記得滋味了。</p>
+        <p>前往午餐（根據記憶和走去角館郵便局的路線，應該是「料亭 川竹（りょうてい かわたけ）」途經郵便局，餐後告知阿偉先行離開 買郵票去。郵便局 貨架上居然有 大白菜等蔬果。我前面只有一位 灰髮阿巴桑 動作超級超級慢，把一堆零錢 散放在 counter, 一個一個的慢慢數 不知大嬸要拖多久 好緊張喔。等待時 對郵便局 年輕服務小姊姊 指著明信片說 stamp，  服務小姊姊 客氣的讓我等 ... 買了2張 100日圓郵票(寄一張國際明信片 100日圓)，趕快歸隊。</p>
+      <p>下午轉往素有「東北耶馬溪」美譽的<strong>抱返溪谷</strong> （Dakigaeri Keikoku） 健行 — 抱返溪谷位於秋田縣 的角館町 (かくのだてまち / ka-ku-no-da-te-ma-chi) 溪水是青綠 碧綠的 跟海水很不一樣。當天 沿著溪畔步道前行，飄著小雨仍須打傘，沿途看到熊鈴 會大聲敲打 過過「驚熊癮」。順利、平安地到達 目的地-瀑布 拍個照 打個卡 完成溪谷健後折返出發原點。</p>
       <p>一旦健行開始 喜歡勇往直前 不能停，不喜歡 停停 走走 加拍照，總把 姐夫 大寶 小阿姨 拋在腦後。</p>
     </div>
 
     <div class="cultural-note">
-      <h4>📖 日語小詞典：「武家屋敷」（ぶけやしき / Buke-yashiki）的字義趣味</h4>
+      <h4>📖 日語小詞典：</h4>
+<h4>「武家屋敷」（ぶけやしき / Buke-yashiki）的字義趣味</h4>
       <p>中文的「敷」常作「鋪設、塗敷」（如敷床、敷藥），日文動詞「敷く（しく）」亦有鋪墊之意（如布団を敷く＝鋪被褥）；但名詞<strong>「屋敷（やしき）」</strong>則是一個整體詞彙，專指「宅邸、府邸」。因此「角館武家屋敷」指的便是江戶時代武士家族居住的歷史宅邸群。</p>
       <p>
       散策（さんさく / sansaku）＝ 散步、漫步、閒逛、遊覽
       </p>
+      <br>
+      <h4>「武士」（ぶし / Bushi）與 「侍」（さむらい / Samurai）有什麼不同？</h4>
+
+  <p>
+    兩個詞都與日本傳統的武士階級有關，但語意和使用場合略有不同。<p class="dictionary-note">
+    <strong>參觀武家屋敷時：</strong>
+    可以把「武士」理解為較廣泛的歷史階級稱呼，
+    而「侍」則帶有侍奉主君的傳統意涵。
+    兩者在日常使用中有重疊，並非截然不同的兩種人。
+  </p>
+  </p>
+  <table class="ref-table">
+    <thead>
+      <tr>
+        <th>比較</th>
+        <th>武士（ぶし / Bushi）</th>
+        <th>侍（さむらい / Samurai）</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>主要含義</td>
+        <td>武士、戰士</td>
+        <td>侍奉主君的武士</td>
+      </tr>
+      <tr>
+        <td>語感</td>
+        <td>較廣泛、正式的稱呼，強調軍事身分及武士階級</td>
+        <td>較具傳統文化色彩</td>
+      </tr>
+      <tr>
+        <td>歷史用法</td>
+        <td>日本歷史或學術討論，常用來泛指日本歷史上的武士階級</td>
+        <td>與侍奉領主的身分有關，指日本古代武士階級的成員</td>
+      </tr>
+    </tbody>
+  </table>
     </div>
 
     <div class="stay-box">
       <div class="stay-header">
-        <span class="stay-title">♨️ 宿：湯瀨溫泉旅館（沿米代川而建的溪谷美人湯）</span>
+        <span class="stay-title">♨️ 宿：湯瀨 (ゆぜ / Yuze) 溫泉旅館（沿米代川 (よねしろがわ / Yoneshiro-gawa) 而建的溪谷美人湯）</span>
         <span class="stay-tag">秋田県鹿角市八幡平字湯瀬湯端 43</span>
       </div>
       <div class="stay-details">
@@ -755,10 +921,10 @@
 
     <div class="narrative">
       <p>日本文人<strong>大町桂月</strong>曾留下名言：<em>「遊必十和田湖，走必<a class="ext-link" href="https://towadako.or.jp/wp-content/themes/towadako/pdf/map/map_oirase.pdf">奧入瀨溪</a>三里半」</em> <br>
-        今日一早先到<strong>十和田湖</strong>（ <a class="ext-link" href="https://towadaartcenter.com/">Towadako</a>），昨晚山區下雪，湖畔與林間還留著一層<strong>餘雪未消</strong>的銀白 - 美。沿著湖畔走到著名的<strong>乙女の像」</strong> おとめのぞう（otome no zō）後，轉往林間的<strong>十和田神社</strong>與<strong>稻荷神社</strong>；因為一時沒留意是神社非佛寺，在殿前虔誠地默念 <strong>心經</strong>！中午在湖邊的<strong>十和田王子大飯店</strong> （<a class="ext-link" href="https://www.princehotels.co.jp/towada/">Towada Prince Hotel</a>）享用西式洋食午餐+各色美景(淡藍的天空，灰白的山頭，深綠的松樹，紅橘的楓葉，黃綠的垂柳，白色的雪，淺綠的草 和 藍灰的湖水 )。</p>
-      <p>下午進入<strong><a class="ext-link" href="https://www.shirakami-visitor.jp/aomoris-nature-parks/park/towada_hachimantai/">十和田八幡平國立公園</a></strong>，運転手 川木 (Kawamoto) 特別讓我們在 <strong>銚子大滝</strong> 下車 照相。隨後展開<strong>奧入瀨溪流（Oirase Keiryū）</strong> 步道健行，從 雲井の滝（くもいのたき）出發, 石ヶ戸休憩所(石之戶休憩所)結束。溪水在覆滿綠苔的巨岩間奔流，頭頂則是楓紅、山毛櫸金黃與常綠林木交織成「錦秋奧入瀨」的寫照，大家腳程都很棒，提早完成了步行！</p>
+        今日一早先到<strong>十和田湖</strong>（ とわだこ / <a class="ext-link" href="https://towadaartcenter.com/">Towadako</a>），昨晚山區下雪，湖畔與林間還留著一層<strong>餘雪未消</strong>的銀白 - 美。沿著湖畔走到著名的<strong>乙女の像」</strong> おとめのぞう（otome no zō）後，轉往林間的<strong>十和田神社</strong>與<strong>稻荷神社</strong>；因為一時沒留意是神社非佛寺，在殿前虔誠地默念 <strong>心經</strong>！中午在湖邊的<strong>十和田王子大飯店</strong> （<a class="ext-link" href="https://www.princehotels.co.jp/towada/">Towada Prince Hotel</a>）享用西式洋食午餐+各色美景(淡藍的天空，灰白的山頭，深綠的松樹，紅橘的楓葉，黃綠的垂柳，白色的雪，淺綠的草 和 藍灰的湖水 )。</p>
+      <p>下午進入<strong><a class="ext-link" href="https://www.shirakami-visitor.jp/aomoris-nature-parks/park/towada_hachimantai/">十和田八幡平國立公園</a></strong>，運転手 川木 (Kawamoto) 特別讓我們在 <strong>銚子大滝</strong>（ちょうし おおたき / Chōshi Ōtaki / 注音： ㄉㄧㄠˋ ㄗˇ ㄉㄚˋ ㄌㄨㄥˊ） 下車 照相。隨後展開<strong>奧入瀨溪流（おいらせ けいりゅう / Oirase Keiryū）</strong> 步道健行，從 雲井の滝（くもいのたき）出發, 石ヶ戸休憩所(石之戶休憩所)結束。溪水在覆滿綠苔的巨岩間奔流，頭頂則是楓紅、山毛櫸金黃與常綠林木交織成「錦秋奧入瀨」的寫照，大家腳程都很棒，提早完成了步行！</p>
       <p>奧入瀨溪流健行完成後，參觀 <strong>十和田市現代美術館</strong>（<a class="ext-link" href="https://towadaartcenter.com/zh-hant/about/">Towada Art Center</a>）。這座美術館旨在將各種藝術作品融入環境、振興當地景觀設計，許多展品就大搖大擺地放在戶外馬路旁讓大家自由欣賞。展覽的藝術作品 都很有趣，大多可以和人互動，不能互動的有 館內人員駐守。剛開始 搞不清楚 駐守人員 是否是 藝術品的一部分，差點摸了上去。</p>
-      <p>🔴 🔴 🔴 離開前10分鐘 還好大寶找到我，帶我去參觀 <a class="ext-link" href="https://towadaartcenter.com/collection/edificio-buenos-aires/">建物―ブエノスアイレス</a>，不然就錯過這個讓我非常驚艷的作品</p>
+      <p>🔴 🔴 🔴 離開前10分鐘 還好大寶找到我，帶我去參觀 <a class="ext-link" href="https://towadaartcenter.com/collection/edificio-buenos-aires/">建物―ブエノスアイレス</a> ，不然就錯過這個讓我非常驚艷的作品</p>
       <p> 天冷又有可能下雨，私房景點-划獨木舟 取消，因為身上會弄濕。所以有時間 參觀 十和田市現代美術館. 一人退團費 ¥2,500. 後來全部用來買 阿偉 推薦的產品 權充小費 (晴日說無需另付小費，這是我們的心意)</p>
     </div>
 
@@ -770,19 +936,25 @@
           <strong>銚子大滝</strong> （銚子大瀧 / Choshi-otaki， 注音：ㄉㄧㄠˋ ㄗˇ ㄉㄚˋ ㄌㄨㄥˊ。 日文中「滝」為「瀧」的簡化/異體用法，意為瀑布, 大滝/大瀧 是「大瀑布」）寬約 20 公尺、落差 7 公尺，是奧入瀨溪流本流上唯一的瀑布，也是鮭魚溯流終點「魚止之瀧」。</p>
       </div>
       <div class="spot-card">
-        <h4>「苔女」（苔ガール)）</h4>
-        是指喜歡觀察、拍攝並享受苔蘚微觀世界的女性族群。日本青森縣的奧入瀨溪流擁有約 300 種苔蘚（佔日本約 1,800 種的近六分之一），並被選定為「日本的貴重苔蘚之森」，是苔蘚愛好者與「苔女」熱門的朝聖地。
+        <h4>「苔女」（コケ女/ こけじょ / Kokejo ）</h4>
+        是指喜歡觀察、拍攝並享受苔蘚微觀世界的女性族群。日本青森縣的奧入瀨溪流擁有約 300 種苔蘚（佔日本約 1,800 種的近六分之一），並被選定為「日本的貴重苔蘚之森」，是苔蘚愛好者與「苔女」熱門的朝聖地。所以「苔女」是指喜歡、沉迷於青苔的女性,「女」在這裡讀 じょ（jo）
       </div>
       <div class="spot-card">
         <h4>🔴 十和田市現代美術館（Towada Art Center）</h4>
         <p>建築師<strong>西澤立衛</strong>以散落街區的獨立白盒子與玻璃窗打破室內外界線，匯聚 33 位藝術家的 38 件永久收藏。戶外展區矗立著<strong>草間彌生</strong>的大型圓點作品<strong>《愛是永遠，在十和田歌唱》</strong> （Love Forever, Singing in Towada）（草間彌生於 2026 年 8 月 14 日以 97 歲高齡辭世，這些充滿生命力的圓點更顯永恆）。<br>
         <a class="ext-link" href="https://towadaartcenter.com/zh-hant/overview/" target="_blank" rel="noopener">美術館簡介 ↗</a> ｜ <a class="ext-link" href="https://towadaartcenter.com/zh-hant/collection/" target="_blank" rel="noopener">館藏作品一覽 ↗</a></p>
       </div>
+      <div class="spot-card">
+        <h4>🔴 建物―ブエノスアイレス (たてもの―ブエノスアイレス / Tatemono — Buenosu Airesu /Building — Buenos Aires )</h4>
+        <p><a class="ext-link" href="https://towadaartcenter.com/collection/edificio-buenos-aires/">建物―ブエノスアイレス</a> 是阿根廷藝術家 Leandro Erlich（萊安德羅・埃利希） 在十和田市現代美術館的常設互動作品。作品把歐式建築外牆平放在地面上，再用一面斜置的大鏡子反射，讓站在外牆上擺姿勢的人，看起來像在建築外牆上攀爬、懸掛，甚至擺脫地心引力。其中布宜諾斯艾利斯是藝術家的故鄉，作品使用的正是當地建築的外觀。</p>
+      </div>
     </div>
+    </div>
+
 
     <div class="cultural-note">
       <h4>🏮 文化小札：青森睡魔祭的由來與地方特色</h4>
-      <p>青森睡魔祭（ねぶた／ねぷた，1980 年指定為國家重要無形民俗文化財）是東北最具代表性的夏日祭典之一，也是星野集團「青森屋」館內祭典氛圍的核心靈感。它的由來交織了民俗信仰與歷史傳說：</p>
+      <p>青森睡魔祭（青森ねぶた祭／あおもりねぶたまつり/Aomori Nebuta Matsuri，1980 年指定為國家重要無形民俗文化財）是東北最具代表性的夏日祭典之一，也是星野集團「青森屋」館內祭典氛圍的核心靈感。它的由來交織了民俗信仰與歷史傳說：</p>
       <ul>
         <li><strong>「眠流」與七夕燈籠流：</strong>過去酷暑農忙時人易昏沉倦怠、也易招致病氣；人們會在七夕前後舉行「眠流（ねむりながし）」儀式，將睡意與穢氣託付燈籠或紙船隨水漂流而去，祈求無病息災與精神抖擻。七夕習俗與地方燈籠工藝結合後，逐漸發展成華麗的大型燈籠花車，早期燈籠內點燃蠟燭，也因此被稱為「火之祭典」。</li>
         <li><strong>坂上田村麻呂傳說：</strong>民間另流傳平安時代初期征夷大將軍坂上田村麻呂征討蝦夷時，以巨型燈籠與鼓笛聲勢震懾敵軍的說法；現代史學多將其視為後世附會的傳說。</li>
@@ -792,7 +964,7 @@
 
     <div class="stay-box">
       <div class="stay-header">
-        <span class="stay-title">🏮 宿：星野集團 <a class="ext-link" href="https://hoshinoresorts.com/zh_cn/hotels/oirasekeiryu/">青森屋</a>（沉浸式青森睡魔祭溫泉度假村）</span>
+        <span class="stay-title">🏮 宿：星野集團 <a class="ext-link" href="https://hoshinoresorts.com/zh_cn/hotels/oirasekeiryu/">青森屋</a>（あおもりや /Aomoriya, 沉浸式青森睡魔祭溫泉度假村）</span>
         <span class="stay-tag">青森県三沢市字古間木山 56 · 本館 4026 房</span>
       </div>
       <div class="stay-details">
@@ -817,13 +989,13 @@
       <p>清晨出青森屋時，氣溫已降至攝氏 <strong>2 度</strong>（白天高溫僅約 5 度，上午帶著 60% 降雨機率的清冷寒意），東北的深秋! <br>
         剛到弘前 開始下小雨 ，撐著雨傘 從中央高校口 進入 <strong>弘前公園</strong>（<a class="ext-link" href="https://www.hirosakipark.com/zh-tw/">Hirosaki Castle Park</a>). 弘前城 (ひろさきじょう，Hirosaki-jō) 2006 年被列入「日本名城百選」(<a class="ext-link" href="https://jokaku.jp/business/great-castles/">日本城郭協会</a>), 是東北地方唯一保留江戶時代原建天守的城堡，也是日本現存12座天守之一。 </p>
       <p>
-        弘前城本丸 (位於 弘前公園內的中央偏北位置，弘前城天守就坐落在本丸。我們走上本丸 看被移動的 天守) 東側的石垣 (<a class="ext-link" href="https://www.hirosakipark.jp/map.html">地図でみる弘前公園</a>)，過去就已經發現有向外凸起的情況。由於有倒塌的危險，因此決定將石垣拆除後進行修復 (<a class="ext-link" href="https://www.hirosaki-kanko.or.jp/edit.html?id=ishigaki">弘前城本丸石牆修理</a>)。為了施工，2015 年將天守 (てんしゅ，tenshu )整座建築利用特殊工程向內移動約 70 公尺。
+        弘前城本丸 (ひろさきじょう ほんまる / Hirosaki-jō Honmaru） 位於 弘前公園內的中央偏北位置，弘前城天守就坐落在本丸。我們走上本丸 看被移動的 天守) 東側的石垣 (<a class="ext-link" href="https://www.hirosakipark.jp/map.html">地図でみる弘前公園</a>)，過去就已經發現有向外凸起的情況。由於有倒塌的危險，因此決定將石垣拆除後進行修復 (<a class="ext-link" href="https://www.hirosaki-kanko.or.jp/edit.html?id=ishigaki">弘前城本丸石牆修理</a>)。為了施工，2015 年將天守 (てんしゅ，tenshu )整座建築利用特殊工程向內移動約 70 公尺。
         我們參訪時 2026.11.11 天守 正在進行 回遷活動 封閣 不能進。</p>
       <p>因為天候不佳，弘前城西邊的 岩木山（いわきさん，Iwaki-san）山頭 被 雲層遮蔽，本丸西南的四角亭上 看不到 這座別名 津輕富士（つがるふじ，Tsugaru Fuji）的山頭</p>
       <p>午餐是法式料理 <a class="ext-link" href="https://chezange.com">Chez Ange</a>, 小小的餐廳。全程和餐廳員工說法文，我只會2句，兩句綽綽有餘 <strong>bon appétit</strong>/開動/Itadakimasu (いただきます or 頂きます) 和 <strong>merci</strong>/謝謝/Arigatō (ありがとう). 離開時，主廚和工作人員照例在餐廳外揮手相送 。</p>
       <p>午後前往青森機場，搭乘日本航空國內線 <strong>JL146</strong>，15:05 起飛 16:25 降落東京羽田機場。在青森機場 買東北限定的伴手禮 和  日本製 青森snoopy手帕。氣溫回升至 <strong>13 度</strong>，我們從北國山林瞬間切換回繁華璀璨的東京灣岸。</p>
-      <p>入住豐洲的 <strong>東京灣 LA VISTA</strong>後，跟導遊 阿偉 坐捷運2站到 <strong>LaLaport 豐洲</strong> 自由覓食。我們選 <a class="ext-link" href="https://kaneko-hannosuke.com/shop/?id=0020011">金子半之助</a> 的天婦羅蓋飯. A, B, C, S 四種選擇都各來一份（<a class="ext-link" href="https://www.tendon.kingoshou.com">台灣</a>， <a class="ext-link" href="https://tempura-kaneko-hannosuke.com">US</a> 也有店）飯後 他們要逛 台灣到處都是的 Uniqlo,因為銷售的產品一樣，我零興趣便逛超市買鹽昆布。後來在超市遇見大寶，她也買昆布鹽。<br>
-        飯店 <strong>14 樓高空景觀溫泉大浴場</strong>（內湯為天然溫泉），都是人 感覺悶 有點窒息，很快就撤了。</p>
+      <p>入住豐洲 （とよす / Toyosu）的 <strong>東京灣 LA VISTA</strong>後，跟導遊 阿偉 坐捷運2站到 <strong>LaLaport 豐洲</strong> 自由覓食。我們選 <a class="ext-link" href="https://kaneko-hannosuke.com/shop/?id=0020011">金子半之助</a> （かねこはんのすけ / Kaneko Hannosuke） 的天婦羅蓋飯. A, B, C, S 四種選擇都各來一份（<a class="ext-link" href="https://www.tendon.kingoshou.com">台灣</a>， <a class="ext-link" href="https://tempura-kaneko-hannosuke.com">US</a> 也有店）飯後 他們要逛 台灣到處都是的 Uniqlo,因為銷售的產品一樣，我零興趣便逛超市買鹽昆布。後來在超市遇見大寶，她也買昆布鹽。<br>
+        飯店 <strong>14 樓高空景觀溫泉大浴場</strong>， 內湯（うちゆ / Uchiyu ， 室內浴場的意思 ）為天然溫泉，都是人 感覺悶 有點窒息，很快就撤了。</p>
       <p>東京灣 LA VISTA 房間的夜景 無敵棒!</p>
     </div>
     <div class="cultural-note">
@@ -845,6 +1017,9 @@
         </ul>
         有天守的城:例如：姬路城、松本城、弘前城。<br>
         沒有現存天守的城 例如：江戶城。江戶城原本有天守，但在1657年明曆大火後燒毀，後來沒有重建。</p>
+      <br>
+      <h4>本丸</h4>
+      「本丸」讀 ほんまる（honmaru），指城堡最核心的主郭，也就是城的中心部。
     </div>
     <div class="cultural-note">
     <h4>「○○富士」</h4>
@@ -878,11 +1053,11 @@
     </div>
 
     <div class="narrative">
-      <p>旅程的最後一天，在享用和洋自助早餐後展開。走訪緊鄰東京灣的<strong>濱離宮恩賜庭園</strong> — 這座江戶時代德川將軍家的庭園 - 古典的松林與背後摩天大樓群的天際線同框。「潮入之池」是以引海水入池的人工池塘，池塘與大海之間設有人工水閘（水門），用來調節海水的進出與控制水位。</p>
+      <p>旅程的最後一天，在享用和洋自助早餐後展開。走訪緊鄰東京灣的<strong>濱離宮恩賜庭園</strong> (はまりきゅうおんしていえん Hama-rikyū Onshi Teien) — 這座江戶時代德川將軍家的庭園 - 古典的松林與背後摩天大樓群的天際線同框。「潮入之池」(しおいりのいけ / Shioiri no Ike) 是以引海水入池的人工池塘，池塘與大海之間設有人工水閘（水門），用來調節海水的進出與控制水位。</p>
       <p>
         <strong>潮入之池</strong>: 因引入東京灣的海水，以鯔魚爲首的小鱸魚,鰕虎魚,鰻魚 等海水魚棲息於此。<br>
-        <strong>鷹狩</strong>: 放鷹捕獵水鳥與野禽. 濱離宮恩賜庭園的前身「濱御殿」原本是一片蘆葦叢生的海濱濕地，是德川將軍家專門用來進行鷹狩的「御鷹場」。</p>
-      <p>為避免塞車 提早離開東京都 到 成田機場旁的 Aeon Mall 午餐。途經銀座看到 <a class="ext-link" href="https://www.kabuki-za.co.jp">歌舞伎座</a>（Kabukiza）人潮準備入場（早場 11:00AM, 3:41PM 結束）有很多是穿制服的學生。<a class="ext-link" href="https://www.kabuki-bito.jp">歌舞伎</a>在「<a class="ext-link" href="https://zh.wikipedia.org/zh-hant/國寶_(電影)">国宝</a>」這部2025年上映的日本歌舞伎劇情電影上演後 翻紅 重新進入大眾視野。 原來想去看，但是演出時間不配合且要團體行動而作罷.<br>
+        <strong>鷹狩</strong> (たかが / Takagari): 放鷹捕獵水鳥與野禽. 濱離宮恩賜庭園的前身「濱御殿」原本是一片蘆葦叢生的海濱濕地，是德川將軍家專門用來進行鷹狩的「御鷹場」。</p>
+      <p>為避免塞車 提早離開東京都 到 成田機場旁的 Aeon Mall 午餐。途經銀座看到 <a class="ext-link" href="https://www.kabuki-za.co.jp">歌舞伎座</a>（Kabukiza）人潮準備入場（早場 11:00AM, 3:41PM 結束）有很多是穿制服的學生。<a class="ext-link" href="https://www.kabuki-bito.jp">歌舞伎</a>在「<a class="ext-link" href="https://zh.wikipedia.org/zh-hant/國寶_(電影)">国宝</a>」(こくほう / ko-ku-hō) 這部2025年上映的日本歌舞伎 （かぶき / Kabuki）劇情電影上演後 翻紅 重新進入大眾視野。 原來想去看，但是演出時間不配合且要團體行動而作罷.<br>
        Aeon Mall 很多在地平價商店, 大寶和小阿姨要吃 超市便當，午餐就是 便當+養樂多1000. 其他台灣旅行社 也是先 到Aeon Mall吃飯 再去機場.</p>
       <p>機場退稅: 新制 2026.11.01 上路，唯一退稅品表飛鳴 在 大寶的收據，所以她和小阿姨一起去退稅<br>
         我們搭 <a class="ext-link" href="https://www.jal.co.jp/jp/en/inter/baggage/selfbaggagedrop/">日航</a>，可以使用自助機（KIOSK）check-in 及印 行李條碼，自行將行行李條碼綁貼在行李上，然後前往自助行李託運/Self-service check-in kiosk and Self Baggage Drop. <br>
@@ -893,14 +1068,42 @@
         帶著小阿姨 一路過關斬將，是第二組到達登機門的團員。<br>
         搭乘 <strong>JL809</strong>，18:05 起飛 於 21:15 平安返抵桃園國際機場。正如松尾芭蕉所言，歲月與我們皆是旅人，而這場 2026 年深秋的「東北紅葉狩」，已成過往跟我說再見。</p>
     </div>
+    <div class="spot-grid">
+      <div class="spot-card">
+        <h4><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1.4em" height="1.4em" style="vertical-align:-0.3em" role="img" aria-label="Kabuki">
+  <rect width="100" height="100" rx="18" fill="#2b2565"/>
+  <circle cx="50" cy="14" r="7" fill="#111"/>
+  <path d="M43 16 Q32 10 28 17 Q36 20 44 19Z" fill="#111"/>
+  <path d="M22 58 Q20 24 50 20 Q80 24 78 58 L68 58 Q70 32 62 27 Q58 38 50 38 Q42 38 38 27 Q30 32 32 58Z" fill="#111"/>
+  <path d="M32 30 Q50 22 68 30 Q70 62 58 78 Q50 86 42 78 Q30 62 32 30Z" fill="#fff"/>
+  <path d="M31 54 L39 60 L47 58 L47 64" fill="none" stroke="#e3272d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M69 54 L61 60 L53 58 L53 64" fill="none" stroke="#e3272d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33 72 Q42 70 45 63 Q47 60 48 64" fill="none" stroke="#e3272d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M67 72 Q58 70 55 63 Q53 60 52 64" fill="none" stroke="#e3272d" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 42 L47 52 Q49 47 46 44 Q44 50 36 46Z" fill="#111"/>
+  <path d="M66 42 L53 52 Q51 47 54 44 Q56 50 64 46Z" fill="#111"/>
+  <path d="M37 54 Q42 50 46 55 Q41 58 37 54Z" fill="#111"/>
+  <path d="M63 54 Q58 50 54 55 Q59 58 63 54Z" fill="#111"/>
+  <path d="M47 67 Q50 65 53 67" fill="none" stroke="#111" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M43 74 Q50 72 57 74" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M58 92 L52 72 Q72 58 90 70 L82 92 Q70 86 58 92Z" fill="#e3272d"/>
+  <path d="M70 88 L62 68 M72 87 L72 64 M75 88 L82 66" stroke="#2b2565" stroke-width="1.6"/>
+</svg> 歌舞伎（かぶき，Kabuki）</h4>
+        <p>是日本一種傳統戲劇，結合了戲劇表演、舞蹈、音樂、華麗服裝和誇張妝容。<br>
+現代歌舞伎通常由男性演員演出，連女性角色也常由專門扮演女性的男演員「女形（おんながた，onnagata）」飾演。電影《國寶》講的正是歌舞伎演員的一生。<br>
+三個漢字表面上可理解為：
+   <ul>
+    <li>歌：歌唱</li>
+    <li>舞：舞蹈</li>
+    <li>伎：技藝</li>
+   </ul>
 
+所以常被解釋為「歌唱與舞蹈的藝術」，不過這其實是後來配上的漢字寫法；「かぶき」原本源自表示奇裝異服、行為出格的古語。</p>
+      </div>
+    </div>
     <div class="cultural-note">
       <h4>成田機場 Narita Airport</h4>
       出境 Departure <a class="ext-link" href="https://www.narita-airport.jp/en/airportguide/inter-dep/">International flights</a>
-      <h4>🍁 旅遊小筆記：日文「紅葉（こうよう）」vs「紅葉（もみじ）」</h4>
-      <p>「紅葉名所」（日文：紅葉の名所，讀作 こうようのめいしょ / Kōyō no Meisho）: 是指「觀賞秋天紅葉的著名景點」或「賞楓勝地」. 「紅葉（こうよう） 泛指秋季所有樹葉轉紅、轉黃的景觀（包含楓樹、銀杏、山毛櫸等）</p>
-      <p>
-        若特指掌狀葉片的「楓葉」，日文則讀作 <strong>もみじ（Momiji）</strong>。了解這個小區別，下次在秋日造訪日本名園時，更能體會日本人對四季色彩細膩入微的鑑賞力。</p>
     </div>
 </article>
 
