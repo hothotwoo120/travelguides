@@ -536,6 +536,18 @@
   .lang-switch a, .lang-switch span { padding:0.28rem 0.8rem; font-size:0.9rem; font-weight:700; text-decoration:none; }
   .lang-switch .lang-current { background:#263d30; color:#fff; }
   .lang-switch a { color:#263d30; background:#fff8ec; }
+
+  .map-figure img {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+    cursor: zoom-in;
+    transition: width 0.25s ease;
+  }
+  .map-figure img.full-size {
+    width: 100%;
+    cursor: zoom-out;
+  }
 </style>
 </head>
 <body>
@@ -1879,6 +1891,12 @@
       }
     });
   });
+</script>
+<script>
+document.querySelectorAll('.map-figure img').forEach(function (img) {
+  img.title = img.title || 'Click to enlarge / 點擊放大';
+  img.addEventListener('click', function () { img.classList.toggle('full-size'); });
+});
 </script>
 </body>
 </html>
